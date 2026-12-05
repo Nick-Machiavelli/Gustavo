@@ -1,5 +1,61 @@
 [
     {
+        "id": "7066eca5a0",
+        "title_fa": "ویکتور دیویس هانسون: جنگ در ایران \"به عنوان یک جنگ متوقف شده است\"",
+        "title_en": "Victor Davis Hanson: War in Iran has ‘ceased as a war’",
+        "summary": [
+            "Hoover Institution senior fellow Victor Davis Hanson discusses the war in Iran, President Donald Trump’s calls for U.S."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "fox",
+        "url": "https://www.fox.com/watch/clip/6409298157112/victor-davis-hanson-war-in-iran-has-ceased-as-a-war",
+        "clean_url": "https://www.fox.com/watch/clip/6409298157112/victor-davis-hanson-war-in-iran-has-ceased-as-a-war",
+        "image": "https://www.bing.com/th?id=ONUT.R-p-uCW7_cgvkhkyxXhPQw",
+        "timestamp": 1796443037.9562845
+    },
+    {
+        "id": "0464718fde",
+        "title_fa": "توافق موقت برای تمدید آتش‌بس و مذاکرات هسته‌ای",
+        "title_en": "U.S. and Iranian negotiators reach tentative deal to extend ceasefire and launch nuclear talks",
+        "summary": [
+            "ایالات متحده و ایران به توافقی برای افزودن ۶۰ روز به آتش‌بس فعلی رسیدند.",
+            "مذاکرات هسته‌ای پس از تمدید آتش‌بس آغاز می‌شود.",
+            "ایران ملزم به حذف مین‌های استراتژیک از تنگه هرمز در ۳۰ روز است."
+        ],
+        "impact": "ممکن است فشار نظامی کاهش یابد و فضای دیپلماتیک برای مذاکرات هسته‌ای باز شود.",
+        "tag": "سیاست",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "spectrumlocalnews",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/28/shaky-ceasefire-in-iran-war-is-challenged-again-as-kuwait-faces-a-missile-attack",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/28/shaky-ceasefire-in-iran-war-is-challenged-again-as-kuwait-faces-a-missile-attack",
+        "image": "https://s7d2.scene7.com/is/image/TWCNews/strait_of_hormuz_AP_26124419258830_NAT_0504",
+        "timestamp": 1796440620.0
+    },
+    {
+        "id": "bc3debff76",
+        "title_fa": "ترامپ جنگ را هزینه سیاسی کم می‌داند",
+        "title_en": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+        "summary": [
+            "ترامپ گفت هزینه سیاسی جنگ با ایران «قیمت کمی» است.",
+            "او به‌طور غیرمستقیم به امکان حمله تمام‌عیار اشاره کرد.",
+            "این سخنرانی فشار روانی بر رهبری ایران را تقویت می‌کند.",
+            "پیام او می‌تواند واکنش‌های نظامی همسایگان را تحریک کند."
+        ],
+        "impact": "احتمال تشدید عملیات نظامی و افزایش تنش‌های منطقه‌ای بالا می‌رود.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF",
+        "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1796440316.0
+    },
+    {
         "id": "44a16f216b",
         "title_fa": "ترامپ پس از انتخابات، جنگ با ایران را می‌پذیرد",
         "title_en": "Trump strongly defends war with Iran even after midterms drubbing",
@@ -55,6 +111,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1796434896.0
+    },
+    {
+        "id": "859c77f88f",
+        "title_fa": "ترامپ می‌گوید که ایالات متحده در انتظار ایران است و ادعا می‌کند محاصره بیش از 30 میلیارد دلار از درآمد نفتی تهران را به همراه داشته است",
+        "title_en": "Trump says US ‘waiting’ on Iran, claims blockade cost Tehran more than $30 billion in oil revenue",
+        "summary": [
+            "Trump says US ‘waiting’ on Iran, claims blockade cost Tehran more than $30 billion in oil revenue The Jerusalem Post"
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZHBNTlRHTmZpMmVBT24xbDVfbi1PM0Nfa2oxdl9LdUI1MXk5YVlieDd6UjFPaXpsc3ZzbkpSdW5rRG1oeGxZLXkwS19QQkFoaWJsTHVTbUoxUDA3N3RyYTFfSzZZQnV3Vnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZHBNTlRHTmZpMmVBT24xbDVfbi1PM0Nfa2oxdl9LdUI1MXk5YVlieDd6UjFPaXpsc3ZzbkpSdW5rRG1oeGxZLXkwS19QQkFoaWJsTHVTbUoxUDA3N3RyYTFfSzZZQnV3Vnc",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1796433084.0
     },
     {
         "id": "b13d4a4640",
@@ -872,6 +945,24 @@
         "clean_url": "https://www.iranintl.com/en/202612041235",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/49246d96e06e9e6dee9d6c3de00706a4aa675629-679x452.jpg?rect=0,48,679,356&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1796334360.0
+    },
+    {
+        "id": "23ab2d213f",
+        "title_fa": "قیمت سهام DJT در وال استریت ژورنال",
+        "title_en": "Trump Media & Technology Group Corp.",
+        "summary": [
+            "وال استریت ژورنال قیمت روزانه سهام Trump Media را منتشر کرد.",
+            "تحلیل‌گران بازار به نوسان شدید پس از اخبار سیاسی اشاره کردند."
+        ],
+        "impact": "سرمایه‌گذاران می‌توانند تصمیم‌گیری کوتاه‌مدت در خرید یا فروش سهام DJT را تنظیم کنند.",
+        "tag": "بازار",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/djt",
+        "clean_url": "https://www.wsj.com/market-data/stock/djt",
+        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1796329500.0
     },
     {
         "id": "399e8b17ae",
@@ -5498,103 +5589,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hHU2czOGRUamdRUjFwNks5M3E4M3pPNFFsSDU1Z3oyUFZ3R3VndXZ6QkRLaldGU0tMeEhvcS1WV000MUZkQ3lidzE0MndtZWV6Z0I2Zl9nazJqdnFqc2hEb0RkOTZyWkNvWF82OWczOUR1UnBJdHJZZWJhZWhfWlp4eFBXNHNP0gGIAUFVX3lxTE1XLWY0XzNCS044aWJ1UmpfZXpMQU13OUV1bGljb2lvQ1dTLWFJT0RRbkNVYjFTS0dwWnV3Mnl5WXRDaTFzWjdvTFRjOTg1azhicmZVWDN3bmRaVUtwTHJ1M1BLaUZiV0t3eUtrSUN4RkVlSV9FTTI4dTZmcFp6NWFsTzF1NnpvZ2M",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1795772382.0
-    },
-    {
-        "id": "3e7c653c53",
-        "title_fa": "آمریکا کشتی تجاری را در بلوکاد خنثی کرد",
-        "title_en": "Iran live updates: US military disables vessel while enforcing blockade",
-        "summary": [
-            "نیروی دریایی آمریکا با موشک‌های دقیق کشتی تجاری را هدف گرفت",
-            "این عملیات در چارچوب بلوکاد اقتصادی علیه ایران انجام شد",
-            "کشتی مجبور به توقف و تخلیه شد"
-        ],
-        "impact": "تشدید فشار اقتصادی بر تجارت ایران در خلیج",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "ABC News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-live-updates-us-military-disables-vessel-while-enforcing-blockade/ar-AA2i2ecW",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-us-military-disables-vessel-while-enforcing-blockade/ar-AA2i2ecW",
-        "image": "http://www.bing.com/th?id=ONUT.S9K97Jf5B-j3QWS1v0428Q&pid=News",
-        "timestamp": 1795770978.0
-    },
-    {
-        "id": "f7eee124b9",
-        "title_fa": "ترامپ به‌صورت مستقیم ایران را تهدید کرد",
-        "title_en": "Images show mystery site near Pickaxe Mountain as Trump makes Iran threat",
-        "summary": [
-            "تصویر سایت مرموز نزدیک کوه پیککس پس از اظهارات ترامپ منتشر شد",
-            "ترامپ اعلام کرد ایالات متحده آماده حمله به زیرساخت‌های هسته‌ای ایران است",
-            "این پیام می‌تواند تنش‌های نظامی را در خاورمیانه تشدید کند"
-        ],
-        "impact": "احتمال افزایش فشار نظامی آمریکا بر ایران",
-        "tag": "تهدید",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "Newsweek on MSN",
-        "url": "https://www.msn.com/en-us/news/other/images-show-mystery-site-near-pickaxe-mountain-as-trump-makes-iran-threat/ar-AA2inNa0",
-        "clean_url": "https://www.msn.com/en-us/news/other/images-show-mystery-site-near-pickaxe-mountain-as-trump-makes-iran-threat/ar-AA2inNa0",
-        "image": "http://www.bing.com/th?id=ONUT.b1BV16nd_3EMjuRP5NU6yg&pid=News",
-        "timestamp": 1795770716.0
-    },
-    {
-        "id": "6a00388927",
-        "title_fa": "قیمت‌های گاز؛ راه‌حل‌نگاری برای انرژی",
-        "title_en": "How to fix our broken energy system",
-        "summary": [
-            "نویسنده به افزایش بی‌سابقهٔ قیمت گاز در بازار جهانی اشاره کرد",
-            "او معتقد است سیستم انرژی داخلی نیاز به بازنگری اساسی دارد",
-            "فشار بر خانوارها و صنایع به‌سرعت در حال تشدید است",
-            "بدون اصلاحات، نارضایتی عمومی می‌تواند به تظاهرات تبدیل شود"
-        ],
-        "impact": "نارضایتی عمومی از قیمت انرژی می‌تواند به اعتراضات گسترده منجر شود",
-        "tag": "اقتصاد",
-        "urgency": 2,
-        "sentiment": -0.4,
-        "source": "This is Money on MSN",
-        "url": "https://www.msn.com/en-au/money/economy/how-to-fix-our-broken-energy-system-and-what-to-do-to-cut-bills-now-octopus-boss-greg-jackson/ar-AA2ilEMA?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-au/money/economy/how-to-fix-our-broken-energy-system-and-what-to-do-to-cut-bills-now-octopus-boss-greg-jackson/ar-AA2ilEMA",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1795769804.0569344
-    },
-    {
-        "id": "f68356a32d",
-        "title_fa": "ترامپ ادعا می‌کند ارتش ایران در نوامبر نابود شد",
-        "title_en": "Trump Appears to Mix Up Israel and Iran, Claims ‘Their Military Is Decimated’ in November Remarks",
-        "summary": [
-            "ترامپ در مصاحبه‌ای گفت ارتش ایران در نوامبر «نابود» شده است",
-            "احتمال دارد اسرائیل و ایران را با هم اشتباه گرفته باشد",
-            "این اظهارات بدون سند و در تضاد با گزارش‌های مستقل است",
-            "انتشار چنین ادعاها می‌تواند تنش‌های سیاسی را تشدید کند"
-        ],
-        "impact": "بی‌پایه‌سازی ادعای ترامپ می‌تواند روابط آمریکا‑ایران را بیشتر خراب کند",
-        "tag": "سیاست",
-        "urgency": 4,
-        "sentiment": -0.6,
-        "source": "Kyiv Post",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GN0ZzM2o2QXBkMy1XR1VvSERGUVRFaldaWkNpVFpIN0dveVkwd2pwaHpQdmFXcGtnWllSSGpHRVR2XzNSY0QxRTZTNA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GN0ZzM2o2QXBkMy1XR1VvSERGUVRFaldaWkNpVFpIN0dveVkwd2pwaHpQdmFXcGtnWllSSGpHRVR2XzNSY0QxRTZTNA",
-        "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1795767331.0
-    },
-    {
-        "id": "bd3810ce56",
-        "title_fa": "کویت سفیر ایران را پس از حمله پهپادی احضار کرد",
-        "title_en": "کویت در پی حمله مرگبار پهپادی به خاک خود، سفیر ایران را احضار کرد",
-        "summary": [
-            "کویت حمله پهپادی مرگبار به تأسیسات خود را متهم به ایران کرد.",
-            "دو شهروند ایتالیایی کشته و چندین نفر دیگر زخمی شدند.",
-            "سفیر ایران به‌صورت رسمی احضار و یادداشت اعتراض دریافت کرد.",
-            "این رخداد فشار دیپلماتیک بر روابط ایران‑کویت را افزایش می‌دهد."
-        ],
-        "impact": "احضار سفیر می‌تواند منجر به کاهش همکاری‌های اقتصادی و نظامی بین دو کشور شود.",
-        "tag": "دیپلماتیک",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "رادیو فردا",
-        "url": "https://www.radiofarda.com/a/kuwait-says-summoned-iran-ambassador/33907119.html",
-        "clean_url": "https://www.radiofarda.com/a/kuwait-says-summoned-iran-ambassador/33907119.html",
-        "image": "http://www.bing.com/th?id=ONUT.tTQMy59yIHIKqikmQuwKzA&pid=News",
-        "timestamp": 1795765200.0
     }
 ]
