@@ -38,6 +38,25 @@
         "timestamp": 1796579544.0
     },
     {
+        "id": "00d9640347",
+        "title_fa": "ایران آمادگی بازگشت به دیپلماسی با آمریکا را اعلام کرد",
+        "title_en": "US-Iran War Live Updates: Tanker hit by unknown projectile off UAE coast, UK maritime says crew safe",
+        "summary": [
+            "وزیر خارجه عراقی گفت ایران می‌خواهد مذاکرات دوباره با واشنگتن را آغاز کند",
+            "شرط شامل هفت تقاضای تهران برای رفع تحریم‌ها و بازگشت به تنگه هرمز است",
+            "پذیرش این خواسته‌ها می‌تواند فشار خلیج فارس را کاهش دهد"
+        ],
+        "impact": "اگر توافق حاصل شود، تحریم‌ها سبک می‌شود و ناوبری در تنگه هرمز تسهیل می‌گردد",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.3,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-tehran-fm-defends-attacks-on-arab-trump-warns-strikes-f16-crash-hormuz-shipping-india-oil-prices-10993452/",
+        "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-tehran-fm-defends-attacks-on-arab-trump-warns-strikes-f16-crash-hormuz-shipping-india-oil-prices-10993452",
+        "image": "https://images.indianexpress.com/2026/12/US_de3c74.jpg?w=1024",
+        "timestamp": 1796574900.0
+    },
+    {
         "id": "9a3ef80d8c",
         "title_fa": "وزیر خارجه: تحریم‌ها هزینهٔ حاکمیت است",
         "title_en": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
@@ -337,6 +356,26 @@
         "timestamp": 1796512668.0
     },
     {
+        "id": "7ef0eb3202",
+        "title_fa": "نقش ایران در روایت‌سازی اسرائیل بازنگری شد",
+        "title_en": "A cornered animal",
+        "summary": [
+            "مقاله به تاریخچه تحریف روایت آمریکا‑اسرائیل درباره دفاع‌پذیری می‌پردازد",
+            "نویسنده می‌گوید ایران به عنوان دشمن جدید جایگزین فلسطین شده است",
+            "تاکید می‌کند توافق هسته‌ای ۲۰۱۵ نشان داد دیپلماسی امکان‌پذیر است اما پس از ۲۰۱۸ رها شد",
+            "انتقاد از نقش غرب در تقویت ائتلاف ضد ایران نیز مطرح می‌شود"
+        ],
+        "impact": "تحلیل می‌تواند افکار عمومی را نسبت به سیاست‌های خاورمیانه و نقش ایران در آن تغییر دهد",
+        "tag": "سیاست",
+        "urgency": 3,
+        "sentiment": -0.4,
+        "source": "Tehran Times",
+        "url": "https://www.tehrantimes.com/news/532891/A-cornered-animal",
+        "clean_url": "https://www.tehrantimes.com/news/532891/A-cornered-animal",
+        "image": "http://www.bing.com/th?id=ONUT.qp3uqwt0O2JnB6WTZLVMpg&pid=News",
+        "timestamp": 1796512260.0
+    },
+    {
         "id": "030c705562",
         "title_fa": "حمله IRGC به ۵ تانکر در تنگه هرمز",
         "title_en": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
@@ -471,6 +510,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1796498520.0
+    },
+    {
+        "id": "625081b446",
+        "title_fa": "برج فیصالیه ریاض توسط حوثی‌ها هدف حمله شد",
+        "title_en": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+        "summary": [
+            "حوثی‌ها ادعای ضربه به برج فیصالیه در ریاض را کردند",
+            "حمله با پهپاد یا موشک انجام شد و خسارت جزئی گزارش شد",
+            "این اولین هدف مستقیم بر یک ساختمان بلند در پایتخت سعودی است",
+            "تهدیدهای قبلی حوثی‌ها به آرمان‌کُو و آرماکو به واقعیت نزدیک شد"
+        ],
+        "impact": "حمله نشانگر گسترش توان حوثی‌ها به اهداف شهری است و فشار امنیتی سعودی را بالا می‌برد",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "The Mercury News",
+        "url": "https://www.mercurynews.com/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis/",
+        "clean_url": "https://www.mercurynews.com/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+        "image": "https://www.bing.com/th?id=ONUT.VXHktS2B4hSmCt7UuKG8VQ",
+        "timestamp": 1796497524.0
     },
     {
         "id": "e03df1a4e2",
@@ -5537,63 +5596,5 @@
         "clean_url": "https://www.fool.com/investing/2026/11/28/new-inflation-data-worrisome-news-donald-trump-economy-and-ai-fueled-stock-market",
         "image": "https://www.bing.com/th?id=ONUT.0Jj4Sl1yTIPKosxh-N1jcA",
         "timestamp": 1795859709.0297701
-    },
-    {
-        "id": "455090247f",
-        "title_fa": "درپ‌های ایرانی در لکن‌هیتس تهدیدی جدی",
-        "title_en": "Video: Iran says sites used to attack it are legitimate targets",
-        "summary": [
-            "در 13 نوامبر در نزدیکی پایگاه هوایی لکن‌هیتس، دراپ‌های شناسایی شده توسط سامانه‌های ضددرپ آمریکا رد شد.",
-            "عدم بازیابی دراپ‌ها امکان حمل سلاح یا تجهیزات جاسوسی را زنده می‌کند.",
-            "این رخداد نشان می‌دهد ایران توانایی انجام عملیات هوایی در سرزمین‌های غربی را دارد."
-        ],
-        "impact": "افزایش هشدارهای امنیتی برای پایگاه‌های آمریکایی در اروپا",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611280836",
-        "clean_url": "https://www.iranintl.com/en/202611280836",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1795857900.0
-    },
-    {
-        "id": "2e75095140",
-        "title_fa": "اسرائیل برنامهٔ بزرگ هدف‌گیری زیرساخت‌های آب و انرژی ایران",
-        "title_en": "Israel considers large-scale plan to target Iran’s water and energy facilities",
-        "summary": [
-            "اطلاعاتی نشان می‌دهد اسرائیل در حال برنامه‌ریزی برای حملات گسترده به تأسیسات آب و انرژی ایران است.",
-            "هدف این عملیات تخریب زیرساخت‌های حیاتی و ایجاد فشار روانی بر رهبری ایرانی است.",
-            "چنین برنامه‌ای می‌تواند به‌سرعت به بحران انرژی و آب در ایران منجر شود."
-        ],
-        "impact": "تهدید جدی به تأمین آب و برق، احتمال بروز ناآرامی‌های داخلی",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "AzerNews",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16UUxmQjJhZjY4aGVsc2txWlVJVVJXdi1pZWhnUWZwcGFKVGNQZXBKQ2Z5YjE5eXFabmprRDBpVDZWR2pJcnNid2hFWnhpeWFINlhONg?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16UUxmQjJhZjY4aGVsc2txWlVJVVJXdi1pZWhnUWZwcGFKVGNQZXBKQ2Z5YjE5eXFabmprRDBpVDZWR2pJcnNid2hFWnhpeWFINlhONg",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1795857480.0
-    },
-    {
-        "id": "bbd947c75b",
-        "title_fa": "رِیال ایران به رکورد ۳ میلیون نزدیک شد",
-        "title_en": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-        "summary": [
-            "نرخ ارز به ۲٫۹۹۹٫۰۰۰ ریال برای هر دلار رسید؛ مرز روانشناختی ۳ میلیون نزدیک شد",
-            "تورم بالا و تحریم‌های سخت‌گیرانه آمریکا باعث فشار شدید بر بازار ارز شد",
-            "کاهش ارزش پول ملی هزینه‌های زندگی را دوچندان کرده و اعتراضات اقتصادی را تشدید می‌کند",
-            "بانک مرکزی هنوز راه‌حل مؤثری برای تثبیت نرخ ارائه نکرده"
-        ],
-        "impact": "کاهش قدرت خرید شهروندان و تشدید فشار بر دولت برای رفع تحریم‌ها",
-        "tag": "ارز",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
-        "clean_url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28",
-        "image": "http://www.bing.com/th?id=ONUT.b3vmDBVzbAQHmZtBY7iyTw&pid=News",
-        "timestamp": 1795856520.0
     }
 ]
