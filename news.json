@@ -1,5 +1,62 @@
 [
     {
+        "id": "7872bccadf",
+        "title_fa": "اقتصاد رشوه: فساد روزمره در ایران",
+        "title_en": "The Bribe Economy: How Everyday Corruption Keeps the Islamic Republic Running",
+        "summary": [
+            "فساد در سطوح مختلف از مدارس تا پلیس به کسب‌وکار شخصی تبدیل شده",
+            "رسمی‌ها ادعا می‌کنند موارد جداگانه‌اند اما مردم تجربهٔ گستردگی را دارند",
+            "بار مالی بر شهروندان افزایش یافته و اعتماد به نهادها کاهش یافته"
+        ],
+        "impact": "کاهش سرمایه‌گذاری و تشدید نارضایتی عمومی",
+        "tag": "فساد",
+        "urgency": 4,
+        "sentiment": -0.7,
+        "source": "IranWire",
+        "url": "https://iranwire.com/en/features/161382-the-bribe-economy-how-everyday-corruption-keeps-the-islamic-republic-running/",
+        "clean_url": "https://iranwire.com/en/features/161382-the-bribe-economy-how-everyday-corruption-keeps-the-islamic-republic-running",
+        "image": "https://www.bing.com/th?id=ONUT.fFN3b7ltAiQG4Czskz7LHw",
+        "timestamp": 1796899257.3268485
+    },
+    {
+        "id": "4588c9ea3d",
+        "title_fa": "ایالات متحده پیروزی‌های جزئی اما جنگ با ایران ادامه دارد",
+        "title_en": "US has won battles but not the war with Iran, veterans of CIA and Pentagon say",
+        "summary": [
+            "نیروهای آمریکایی در برخی عملیات موفق شدند اما هدف کلی جنگ ثابت نمانده",
+            "تحلیل‌گران می‌گویند ایران همچنان توان مقاومت در برابر فشارهای نظامی و اقتصادی را دارد",
+            "ادامهٔ محاصرهٔ دریایی و تحریم‌ها نشان می‌دهد جنگ به‌صورت طولانی ادامه می‌یابد"
+        ],
+        "impact": "ادامه فشار اقتصادی و نظامی آمریکا بر ایران",
+        "tag": "جنگ",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612091481",
+        "clean_url": "https://www.iranintl.com/en/202612091481",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/0f26626f2f9a8675c6f36674b6a9dbb6a2998a1e-1677x942.png?rect=2,0,1675,942&w=768&h=432&q=90&fit=max&auto=format",
+        "timestamp": 1796896140.0
+    },
+    {
+        "id": "9dadea27ab",
+        "title_fa": "پناهنده ایرانی به کنیست اسرائیل می‌پیوندد",
+        "title_en": "She Fled Iran As A Child. Now She’s In Israel’s Knesset",
+        "summary": [
+            "دختری که کودکی از ایران فرار کرد، امروز به مجلس اسرائیل رسیده",
+            "حضور او صدای مخالفان ایرانی را در صحنهٔ بین‌المللی تقویت می‌کند",
+            "نماد قدرت دیاسپورای ایرانی در برابر رژیم است"
+        ],
+        "impact": "تقویت صدای مخالفان ایرانی در سطح جهانی",
+        "tag": "سیاست",
+        "urgency": 2,
+        "sentiment": -0.2,
+        "source": "i24NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkRGWGR2OE1uRHhtQ3d3Vk1wbVFDU1dJX1FpYjlCeVNyS3hFMFYzWFQ3OFNvb1RValhjeXRFYzJhcTFmU0d3THpMNUN4OU9GbXk3Q3ZHVFZPTVRGOGVLbUtJMkV0Z1RaSWdIak9vakx2RnVMTDJkMDE3cW9BTHBpSkZSdzlTNWVPcnZCMXFiMmdvR2lUdEp3UkgwLXpocEFjclYwbEIxM2R3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkRGWGR2OE1uRHhtQ3d3Vk1wbVFDU1dJX1FpYjlCeVNyS3hFMFYzWFQ3OFNvb1RValhjeXRFYzJhcTFmU0d3THpMNUN4OU9GbXk3Q3ZHVFZPTVRGOGVLbUtJMkV0Z1RaSWdIak9vakx2RnVMTDJkMDE3cW9BTHBpSkZSdzlTNWVPcnZCMXFiMmdvR2lUdEp3UkgwLXpocEFjclYwbEIxM2R3dw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1796895060.0
+    },
+    {
         "id": "cd6593b48a",
         "title_fa": "فدرال رزرو ۲۵ پایه‌نقطه‌ای نرخ بهره را افزایش داد",
         "title_en": "Fed hikes, yields fall",
@@ -93,6 +150,80 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHk3bVh0U1k4dVNqa2U4X20tTS1WTElVZXgybHJweVRHM2huX3VndFdhMkstVVhrbGdGMkJ6bHR0SEM3aXk2UFNjM0V1d2FDMmx0RVVhLThZYVdXVHkySTU3YS14a1hZbElwSFQwa095NWo1enhOb1F1U21SWWFiclhmY0d5Uk9MbGhFQzVFRXBTQdIBlwFBVV95cUxOZDQzckducmVJTjVUY3VFRWIzbjNQdFpWRWZOS0EtTElqWloyMFA2X1hjMGVsYnJocHVwTUoybFpyakxrNEpyRmlKVkJIZDNKZm80NkttUDJrYlN4eHZNazM5ZFRFVTl3OG5CUzhNUHB1cUxMblJfU1dlWmF6akhNZFktV3c1cERjZnhvZFE5eG9ualNXVU40",
         "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1796874600.0
+    },
+    {
+        "id": "1698b074f2",
+        "title_fa": "ایران یک روز تعطیل برای مقابله با آنفلوآنزا",
+        "title_en": "Why Iran’s Government Shut Down for a Day",
+        "summary": [
+            "دولت برای مهار شیوع آنفلوآنزا و صرفه‌جویی در گاز گرمایی شهرها را تعطیل کرد",
+            "این اقدام نشانگر فشارهای اقتصادی ناشی از تحریم‌های طولانی‌مدت است",
+            "بخش‌های کلیدی مانند بانک‌ها و نیروهای امنیتی به‌کار ادامه می‌دهند"
+        ],
+        "impact": "اختلال کوتاه‌مدت در خدمات عمومی",
+        "tag": "بهداشت",
+        "urgency": 3,
+        "sentiment": -0.3,
+        "source": "TIME",
+        "url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/",
+        "clean_url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak",
+        "image": "http://www.bing.com/th?id=ONUT.umOeNSoeaeBxSaAwuE1-sw&pid=News",
+        "timestamp": 1796868900.0
+    },
+    {
+        "id": "652f9bac98",
+        "title_fa": "ایران به سمت موشک هسته‌ای بین‌قاره‌ای پیش می‌رود",
+        "title_en": "Iran Marches Toward Developing Nuclear Missile That Could Hit US",
+        "summary": [
+            "بحث‌های داخلی به توسعه سلاح هسته‌ای با برد هزاران مایل منجر شده",
+            "تحریم‌های آمریکا ممکن است تهران را به تکمیل برنامهٔ موشکی سوق دهد",
+            "قابلیت تحویل بمب هسته‌ای به سرزمین آمریکا به‌سرعت در حال شکل‌گیری است"
+        ],
+        "impact": "افزایش خطر جنگ هسته‌ای با آمریکا",
+        "tag": "موشک",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/iran-marches-toward-developing-nuclear-missile-that-could-hit-us-12800915",
+        "clean_url": "https://www.newsweek.com/iran-marches-toward-developing-nuclear-missile-that-could-hit-us-12800915",
+        "image": "http://www.bing.com/th?id=ONUT._OiYmlWpwiTJy-rm6gkl7g&pid=News",
+        "timestamp": 1796868000.0
+    },
+    {
+        "id": "3fb6e5c64e",
+        "title_fa": "اتفاق ائتلاف ایزنکوت: مقابله با هسته‌ای ایران",
+        "title_en": "Eisenkot coalition deal vows to thwart nuclear Iran, repair international ties",
+        "summary": [
+            "دولت جدید اسرائیل قول داده به جلوگیری از برنامه هسته‌ای تهران",
+            "تلاش برای بازسازی روابط با آمریکا و کشورهای دیگر در دستور کار است",
+            "سیاست‌های قبلی نتانیان به‌نظر می‌رسد که تغییر می‌کند"
+        ],
+        "impact": "تقویت فشار بین‌المللی بر تهران",
+        "tag": "سیاست",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "The Times of Israel",
+        "url": "https://www.msn.com/en-us/news/other/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/ar-AA2jeiWz",
+        "clean_url": "https://www.msn.com/en-us/news/other/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/ar-AA2jeiWz",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-09-at-4.49.43-PM.jpeg",
+        "timestamp": 1796861614.0
+    },
+    {
+        "id": "d2ee89b8d9",
+        "title_fa": "دولت آینده آیزنکوت وعده تغییر در سیاست های اسرائیل را می‌دهد",
+        "title_en": "Eisenkot's incoming government pledges shifts in Israel's policies",
+        "summary": [
+            "The coalition agreement sets new goals for Israel's policy on Iran, the West Bank and Gaza. It also calls for rebuilding relations with the United States and other countries."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "Mezha",
+        "url": "https://mezha.net/eng/news/mezha-49ab764e3635dcb773b341bc_eisenkot-s_incoming_government/",
+        "clean_url": "https://mezha.net/eng/news/mezha-49ab764e3635dcb773b341bc_eisenkot-s_incoming_government",
+        "image": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/10/eisenkot-s-incoming-government-vows-f882618ef34d.webp",
+        "timestamp": 1796854980.0
     },
     {
         "id": "083aa4e1f5",
@@ -5509,131 +5640,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZzktTjlER05GOS12T1lGdDZMWGQ4b1cwdkJ6Q1Vaa0gzclM0RTNwSU12cTBZY0lrek5VbUdIM1JYYXhHa2xzZmRScDB5czdoWDNETENZVjVfS3dWSWFQM3M5SmwyRmE2QWFrbUlDS3Vzb2JQLWJZQmpQT3VJbkxYVmpPS0pYeWhtYUpMQTltV3FWaWRpbXNoLWlZMmp2ZlZDazRIYTJFbmlCbXZTYkdBSVV2TU95Z1Q4Vzcw",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1796163953.0
-    },
-    {
-        "id": "88d5324d0a",
-        "title_fa": "ترامپ می‌گوید می‌تواند جنگ ایران را هر زمان پایان دهد",
-        "title_en": "Trump says he can end Iran war whenever he wants, but looking for long-term solution",
-        "summary": [
-            "ترامپ گفت می‌تواند جنگ ایران را هر زمان که بخواهد خاتمه دهد.",
-            "او تأکید کرد هدف یافتن راه‌حل بلندمدت برای تهدیدات ایران است."
-        ],
-        "impact": "اظهار نظر ترامپ درباره پایان جنگ می‌تواند انتظارات داخلی و بین‌المللی را به هم بریزد.",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-can-end-iran-war-whenever-he-wants-but-looking-for-long-term-solution/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-can-end-iran-war-whenever-he-wants-but-looking-for-long-term-solution",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26335596889281.jpg",
-        "timestamp": 1796151660.0
-    },
-    {
-        "id": "8a46b4cdd4",
-        "title_fa": "حمایت هوایی حوثی‌ها؛ تهدید به واکنش ایران",
-        "title_en": "Iran vows to counter US naval blockade, with actions coming 'soon'",
-        "summary": [
-            "حوثی‌ها ادعا کردند برج مخابراتی در هودی‌ده را هدف حمله هوایی کردند.",
-            "ایران وعده داد اقدام‌ها سریع برای مقابله با محاصره دریایی آمریکا انجام دهد."
-        ],
-        "impact": "حمله هوایی حوثی‌ها به زیرساخت‌های بحرانی می‌تواند تنش‌های دریایی خلیج‌فارس را تشدید کند.",
-        "tag": "حمله",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "The New Arab",
-        "url": "https://www.newarab.com/news/iran-says-counter-us-naval-blockade-soon",
-        "clean_url": "https://www.newarab.com/news/iran-says-counter-us-naval-blockade-soon",
-        "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2307087117.jpeg?itok=JGuceELV",
-        "timestamp": 1796148780.0
-    },
-    {
-        "id": "12a95af03f",
-        "title_fa": "ایزنه‌کوت رد درخواست حمله به ایران؛ ایران آماده شکستن محاصره",
-        "title_en": "US Iran War Live Updates: Eisenkot refused to join Netanyahu's calls to strike Iran",
-        "summary": [
-            "ایزنه‌کوت از پیوستن به حمله اسرائیل به ایران خودداری کرد.",
-            "سخن‌پرداز امنیتی ایران اعلام کرد آماده شکست محاصره دریایی آمریکا است."
-        ],
-        "impact": "اعلام آمادگی ایران برای شکستن محاصره می‌تواند عملیات نیابتی آمریکا را تحت فشار قرار دهد.",
-        "tag": "بحرانی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685/",
-        "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685",
-        "image": "https://images.indianexpress.com/2026/12/US-10.jpg?w=1024",
-        "timestamp": 1796145900.0
-    },
-    {
-        "id": "8debc4923b",
-        "title_fa": "گوترش دبیرکل سازمان ملل متحد می‌گوید حمله ترامپ به ایران اشتباه محاسباتی بود",
-        "title_en": "UN chief Guterres says Trump attack on Iran was miscalculation",
-        "summary": [
-            "United Nations Secretary-General Antonio Guterres on Tuesday said the decision by U.S. President Donald Trump to attack Iran in February a \"clear miscalculation\".\"I think that the attack on Iran was a clear miscalculation and should not have taken place,"
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "P.M. News",
-        "url": "https://www.msn.com/en-xl/news/news/un-chief-guterres-says-trump-attack-on-iran-was-miscalculation/ar-AA2iDSSz",
-        "clean_url": "https://www.msn.com/en-xl/news/news/un-chief-guterres-says-trump-attack-on-iran-was-miscalculation/ar-AA2iDSSz",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1796145672.0
-    },
-    {
-        "id": "1fd469275a",
-        "title_fa": "جمهوری‌خواهان آمریکا برای محدود کردن جنگ ایران با دمکرات‌ها مذاکره می‌کنند",
-        "title_en": "Republicans Negotiating With Democrats On Iran War Restrictions",
-        "summary": [
-            "سناتورهای جمهوری‌خواه و دمکرات در حال تنظیم بندهای محدود کننده عملیات نظامی علیه ایران در لایحه بودجه هستند",
-            "هدف جلوگیری از بروز جنگ ناخواسته و حفظ منابع مالی دولت است",
-            "این مذاکرات ممکن است به تأخیر یا تغییر سیاست‌های نظامی آمریکا نسبت به ایران منجر شود"
-        ],
-        "impact": "احتمال کاهش فشار نظامی فوری آمریکا بر ایران و تأخیر در تصمیم‌گیری‌های استراتژیک افزایش می‌یابد",
-        "tag": "سیاست",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/iran-war-funding-democrats-trump-administration_n_6b107752e4b0d2eeb43609ea",
-        "clean_url": "https://www.huffpost.com/entry/iran-war-funding-democrats-trump-administration_n_6b107752e4b0d2eeb43609ea",
-        "image": "http://www.bing.com/th?id=ONUT.qsWeuyz2xmc6And6SfAQZA&pid=News",
-        "timestamp": 1796140800.0
-    },
-    {
-        "id": "ef2111968e",
-        "title_fa": "تهدید حمله به دیتاسنترها؛ ادعای رکود بزرگ",
-        "title_en": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
-        "summary": [
-            "رضاىٔی ادعا کرد تخریب دیتاسنترهای خلیج می‌تواند بازارهای مالی آمریکا را به سقوط بکشاند.",
-            "تحلیل‌گران می‌گویند اثرات محلی خواهد بود؛ شبکه‌های جهانی و اقتصاد آمریکا کمتر تحت فشار خواهد بود."
-        ],
-        "impact": "اگر دیتاسنترها هدف شوند، اختلالات موقت در خدمات دیجیتال خلیج و فشار محدود بر اقتصاد آمریکا ایجاد می‌شود.",
-        "tag": "سایبر",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/02/middleeast/iran-us-threat-mohsen-rezaei-analysis-intl",
-        "clean_url": "https://www.cnn.com/2026/12/02/middleeast/iran-us-threat-mohsen-rezaei-analysis-intl",
-        "image": "http://www.bing.com/th?id=ONUT.GTUchKt7VnQayQZ0SNPxnA&pid=News",
-        "timestamp": 1796140800.0
-    },
-    {
-        "id": "3a09756337",
-        "title_fa": "عملیات تحریمی ۱۰۰ روزه؛ سقوط ریال ایران",
-        "title_en": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-        "summary": [
-            "پس از صد روز تحریم، نرخ ارز به ۳ میلیون ریال برای هر دلار رسید.",
-            "اسکات بسنت در توییت خود به سقوط ریال به عنوان \"دستاورد تاریخی\" اشاره کرد."
-        ],
-        "impact": "سقوط ریال باعث تورم شدید و کاهش توان خرید خانوارهای ایرانی می‌شود.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/us/articles/trump-operation-economic-outcast-100-060206197.html",
-        "clean_url": "https://www.yahoo.com/news/us/articles/trump-operation-economic-outcast-100-060206197.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/01f54a16f4ec5e14dc0cc0ba863da1c915de869f9125138070bd432cf6d4732e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2Ff2f31b619fa32b55ae28094bebe97bc9.jpg",
-        "timestamp": 1796140800.0
     }
 ]
