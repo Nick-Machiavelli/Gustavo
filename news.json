@@ -1,5 +1,65 @@
 [
     {
+        "id": "9abc179071",
+        "title_fa": "جنگ ایران در چارچوب کشمکش‌های خاورمیانه",
+        "title_en": "The Iran War Cannot Be Separated from the Middle East's Numerous Conflicts",
+        "summary": [
+            "تحلیلگر NIAC می‌گوید جنگ ایران پس از حملات حماس به اسرائیل شکل گرفته",
+            "ایالات متحده برای حمایت از اسرائیل و مقابله با تهدیدات منطقه‌ای عمل می‌کند",
+            "این جنگ بخشی از تلاش برای هژمونی منطقه‌ای است",
+            "تداوم درگیری‌ها می‌تواند فشار بر اقتصاد و امنیت ایران را افزاش دهد"
+        ],
+        "impact": "تشدید فشارهای نظامی و اقتصادی بر ایران",
+        "tag": "ژئوپلیتیک",
+        "urgency": 4,
+        "sentiment": -0.4,
+        "source": "DAWN",
+        "url": "https://dawnmena.org/the-iran-war-cannot-be-separated-from-the-middle-easts-numerous-conflicts/",
+        "clean_url": "https://dawnmena.org/the-iran-war-cannot-be-separated-from-the-middle-easts-numerous-conflicts",
+        "image": "https://www.bing.com/th?id=ONUT.W2IMJthbRH1Y57SAmFADIg",
+        "timestamp": 1797551214.0979497
+    },
+    {
+        "id": "456de91bc2",
+        "title_fa": "ترامپ ادعا کرد ایران را «برد» و مذاکرات را رد کرد",
+        "title_en": "The U.S. and Iran are playing with fire – and Trump isn’t paying attention",
+        "summary": [
+            "ترامپ گفت «ما جنگ را بردیم» در حالی که هیچ پیروزی‌ای نیست",
+            "او مذاکرات را «به هیچ وجه» رد کرد",
+            "بی‌توجهی به خطر تشدید تنش در خلیج فارس را افزایش می‌دهد",
+            "احتمال ارتقای نظامی بدون پیش‌دستی آمریکا بالا است"
+        ],
+        "impact": "افزایش خطر جنگ تمام‌عیار در خلیج فارس",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "ms",
+        "url": "https://www.ms.now/opinion/trump-iran-war-naval-blockade-escalation",
+        "clean_url": "https://www.ms.now/opinion/trump-iran-war-naval-blockade-escalation",
+        "image": "https://www.bing.com/th?id=ONUT.TLoI5KzbQPyffRSc7g_wdg",
+        "timestamp": 1797551214.0962813
+    },
+    {
+        "id": "196b9589cf",
+        "title_fa": "ایران میلیاردها دلار طلا برای دور زدن تحریم‌ها می‌فرستد",
+        "title_en": "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report",
+        "summary": [
+            "گزارش می‌گوید ایران برای حفظ ذخایر مالی طلا به مقاصد خارجی می‌فرستد",
+            "این کار به‌منظور دور زدن محدودیت‌های بانکی انجام می‌شود",
+            "انتقال میلیاردها دلار طلا می‌تواند فشار بر ارز را کاهش دهد",
+            "اما ریسک‌های قانونی و بین‌المللی برای ایران به‌وجود می‌آورد"
+        ],
+        "impact": "کاهش فشار فوری بر ارز اما افزایش ریسک تحریم‌های جدید",
+        "tag": "طلا",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "New York Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWNSTkpnWWxVcnJsc1NsYUEzS2V5ckw3SXMydWdhTWhrS0VGUTd5bXI2QjRmRjltWTliY3o3UEI1RGtQMFhzeWljM2NkZVViX2dmOW9xYVVuRUZGbVNHX081dVcwMU0zNV8tWFZNOTh5OTgzbWxGN2RadDhFUHVneFRCZDdoNG02SXBuN2h3UDUzZFpvWUtucTRLRVFfV1F6dkNGZzViMW1EZHNJWU9jQldweXo?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWNSTkpnWWxVcnJsc1NsYUEzS2V5ckw3SXMydWdhTWhrS0VGUTd5bXI2QjRmRjltWTliY3o3UEI1RGtQMFhzeWljM2NkZVViX2dmOW9xYVVuRUZGbVNHX081dVcwMU0zNV8tWFZNOTh5OTgzbWxGN2RadDhFUHVneFRCZDdoNG02SXBuN2h3UDUzZFpvWUtucTRLRVFfV1F6dkNGZzViMW1EZHNJWU9jQldweXo",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797548220.0
+    },
+    {
         "id": "ffc9851f54",
         "title_fa": "نقدی بر رفتار ترامپ در زمان جنگ ایران",
         "title_en": "If your father started acting like this president, you’d be worried about him",
@@ -38,6 +98,46 @@
         "clean_url": "https://www.theepochtimes.com/opinion/the-uns-perfect-war-terrorists-choose-the-battlefield-6138430",
         "image": "https://www.bing.com/th?id=ONUT.1ToLOeHMHVcX3c6psx04rQ",
         "timestamp": 1797540711.9565935
+    },
+    {
+        "id": "20185b622f",
+        "title_fa": "کنگره آمریکا در تنگنا برای تصویب بودجه نظامی",
+        "title_en": "Why can’t Congress manage to pass its annual military spending bill – and what happens next?",
+        "summary": [
+            "کنگره نتوانسته بودجه دفاعی سالانه را تصویب کند",
+            "اختلافات حزبی و فشارهای مالی باعث تاخیر شده",
+            "عدم تصویب به‌سرعت می‌تواند برنامه‌های خرید سلاح را به تعویق بیندازد",
+            "این وضعیت ممکن است بر توانمندی‌های نظامی آمریکا در خاورمیانه تأثیر بگذارد"
+        ],
+        "impact": "تأخیر در تأمین سلاح‌های جدید برای نیروهای آمریکایی",
+        "tag": "هزینه_نظامی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFBIVk45UTdSYXFDT3I4eW5VYks0a3k1VFRDdks4dlJQZGVnUXlDRy00aGxkcC1HZVhqX2ZmbGtaM1FNZ3VWS0pGSzdwaG4tVEY5TDlyNGNuY2ZROUc1bHFZd1NIbUZpM3BhM1Y1QkRvMlVhbjFkbkNORmxZR21ZeEdXNkF6c0JlT3V2M3NmbTRsZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFBIVk45UTdSYXFDT3I4eW5VYks0a3k1VFRDdks4dlJQZGVnUXlDRy00aGxkcC1HZVhqX2ZmbGtaM1FNZ3VWS0pGSzdwaG4tVEY5TDlyNGNuY2ZROUc1bHFZd1NIbUZpM3BhM1Y1QkRvMlVhbjFkbkNORmxZR21ZeEdXNkF6c0JlT3V2M3NmbTRsZw",
+        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797538980.0
+    },
+    {
+        "id": "6caf76e6c7",
+        "title_fa": "جنگ اقتصادی خطرناک‌تر از درگیری نظامی",
+        "title_en": "Economic war ‘more dangerous, more complex’ than military conflict amid US sanctions: Iranian president",
+        "summary": [
+            "رئیس‌جمهور ایران می‌گوید جنگ اقتصادی اثرات عمیق‌تری دارد",
+            "تحریم‌های آمریکا به‌صورت چندجانبه بر صنایع کلیدی فشار می‌آورد",
+            "اثر این جنگ بر ارز و تورم به‌وضوح دیده می‌شود",
+            "راه‌حل‌های دیپلماتیک هنوز در دسترس نیستند"
+        ],
+        "impact": "تشدید تورم و فشار بر ارز ملی",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGZqYlU2SlZwSTlvbGo1V2tlMWdZbHd1REhrNjNlZEVZRkVPRFdhbDg2RFZESmdrVVN5bFNvc3NmNUpwdEp0SlV0QS1yS3pvb0ltTWJ1V0xZSUpRNUhVWmJmZG1lX0FJVFpaa20zZ3E2UDBXbm1YZjdzTlJnSnR0UEtvUmdSUkdheGd4ZDNMTWRFT3NHelNGcC0wNTg4WjRPbDVic1BKaXpOcmU3YjlRbEJNMXlSbmhvNDBvbF9wRzE1Ym1nV0xYVUlWWk1GejJxdmdSRg?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGZqYlU2SlZwSTlvbGo1V2tlMWdZbHd1REhrNjNlZEVZRkVPRFdhbDg2RFZESmdrVVN5bFNvc3NmNUpwdEp0SlV0QS1yS3pvb0ltTWJ1V0xZSUpRNUhVWmJmZG1lX0FJVFpaa20zZ3E2UDBXbm1YZjdzTlJnSnR0UEtvUmdSUkdheGd4ZDNMTWRFT3NHelNGcC0wNTg4WjRPbDVic1BKaXpOcmU3YjlRbEJNMXlSbmhvNDBvbF9wRzE1Ym1nV0xYVUlWWk1GejJxdmdSRg",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797538646.0
     },
     {
         "id": "6ddc7ad02a",
@@ -321,6 +421,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1loMUM0TGlhUDNJZ2VucHVnSkxCY2RFaEJNaGRNYmw0NllzNUEyY1NDNlIwXzVGVDRsR3JMV0RwRzg2REs2T3lyREM5Wkh1TlpJU0t6T2hsMzhBd1lsNy16NGZ1S285X2EweUV0OThOcU0zN3VadlpVZlJCUEVhcjVuTkJXc25na1pMM1JyVmhrUG1WRlRjUlBfenZ1dUE",
         "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797513499.0
+    },
+    {
+        "id": "ad911e0e56",
+        "title_fa": "ایران: مذاکرات جدی با آمریکا وجود ندارد",
+        "title_en": "Iran says no serious negotiation process with US underway",
+        "summary": [
+            "وزیر خارجه ایران گفت پیام‌های تبادل شده اما مذاکرات جدی نیست",
+            "تنش‌ها بدون پیشرفت دیپلماتیک ادامه دارد",
+            "احتمال ادامه تحریم‌ها و فشار اقتصادی بالا است",
+            "آمریکا هنوز راه‌حل دیپلماتیک ارائه نکرده"
+        ],
+        "impact": "تحریم‌های اقتصادی بدون پیشرفت مذاکرات ادامه می‌یابند",
+        "tag": "مذاکرات",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Reuters on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-says-no-serious-negotiation-process-with-us-underway/ar-AA2jNTAD",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-says-no-serious-negotiation-process-with-us-underway/ar-AA2jNTAD",
+        "image": "http://www.bing.com/th?id=ONUT.HOLwQO0dAg3DwGLjOQ_SnA&pid=News",
+        "timestamp": 1797510181.0
     },
     {
         "id": "6b50fd97f5",
@@ -890,6 +1010,26 @@
         "clean_url": "https://yalibnan.com/2026/12/17/a-guide-to-eisenkots-policy-vision-for-israel",
         "image": "https://yalibnan.com/wp-content/uploads/2026/11/image-64-e1794365050872.png",
         "timestamp": 1797465600.0
+    },
+    {
+        "id": "c0ad2e3e0e",
+        "title_fa": "آمریکا می‌کوشد مرزهای ایران را ببندد",
+        "title_en": "Tehran says US trying to close Iran’s borders with neighbouring countries",
+        "summary": [
+            "وزیر خارجه ایران ادعا کرد وزارت خزانه‌داری آمریکا تیمی به کشورهای همسایه فرستاده",
+            "هدف فشار بر تجارت مرزی و ایجاد محاصره اقتصادی است",
+            "ایران مرزهای زمینی و مسیرهای دریایی خزر را باز نگه داشته است",
+            "این رقابت می‌تواند به کاهش واردات اساسی منجر شود"
+        ],
+        "impact": "کاهش دسترسی به کالاهای ضروری و تشدید تحریم‌ها",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Roya News English",
+        "url": "https://en.royanews.tv/news/77350/Tehran-says-US-trying-to-close-Iran’s-borders-with-neighbouring-countries",
+        "clean_url": "https://en.royanews.tv/news/77350/Tehran-says-US-trying-to-close-Iran’s-borders-with-neighbouring-countries",
+        "image": "https://www.bing.com/th?id=ONUT.Z9JuWI_qPH2HKhTBEbZZ4g",
+        "timestamp": 1797464804.0
     },
     {
         "id": "40be730935",
@@ -5456,139 +5596,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/looks-like-the-dems-effort-to-cut-off-iran-war-funding-has-gone-pffft/ar-AA2jhnyk",
         "image": "http://www.bing.com/th?id=ONUT.y6JSe59ZyT-TXaeOLVIFWQ&pid=News",
         "timestamp": 1796889047.0
-    },
-    {
-        "id": "cd6593b48a",
-        "title_fa": "فدرال رزرو ۲۵ پایه‌نقطه‌ای نرخ بهره را افزایش داد",
-        "title_en": "Fed hikes, yields fall",
-        "summary": [
-            "فدرال رزرو پس از پیش‌بینی بازار، نرخ بهره را ۲۵ پایه‌نقطه‌ای ارتقا داد",
-            "این اقدام فشار بر ارزهای نوظهور، به‌ویژه تومان، را تقویت می‌کند",
-            "بازارهای اوراق قرضه آمریکا پس از خبر، بازده‌ها را کاهش داد"
-        ],
-        "impact": "قیمت دلار ایران تحت فشار بیشتر و هزینه‌های استقراض داخلی بالا می‌رود",
-        "tag": "اقتصاد",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "FXStreet",
-        "url": "https://www.fxstreet.com/analysis/fed-hikes-yields-fall-202612100712",
-        "clean_url": "https://www.fxstreet.com/analysis/fed-hikes-yields-fall-202612100712",
-        "image": "https://www.bing.com/th?id=ONUT.RZ7CxhuxmIaUDREMhs5QMQ",
-        "timestamp": 1796888693.820926
-    },
-    {
-        "id": "11e61c6a8e",
-        "title_fa": "رئیس CENTCOM پیش‌بینی شکست قیام اسرائیلی‑پشتیبانی در ایران",
-        "title_en": "CENTCOM chief warned Trump's aides Israeli-backed uprising in Iran unlikely to succeed - report",
-        "summary": [
-            "رئیس CENTCOM به معاونان ترامپ گفت هر قیام اسرائیلی‑پشتیبانی در ایران با موانع جدی مواجه است.",
-            "او بر آمادگی نظامی آمریکا و توان بازدارندگی منطقه‌ای تأکید کرد.",
-            "این اظهارات نشان‌دهنده تردید واشنگتن از موفقیت عملیات مخفی تغییر رژیم است.",
-            "ممکن است هماهنگی‌های نزدیک‌تر آمریکا‑اسرائیل تنش‌های دیپلماتیک را با تهران تشدید کند."
-        ],
-        "impact": "احتمال مداخله نظامی خارجی در ایران کاهش می‌یابد، اما تنش‌های دیپلماتیک افزایش می‌یابد.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY2dwcjVHYWlUSlAzRGRfQjR0V0xWNzRZUkdfcnExdDJDTVp2TDlHNWxDV2NvcHBKenpPRkVpVHB1TVdycUw3OEFYQ29HVU1TcmFOUEQ1UjZvV0ZyaEw1dVpWaW40ZmlURWc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY2dwcjVHYWlUSlAzRGRfQjR0V0xWNzRZUkdfcnExdDJDTVp2TDlHNWxDV2NvcHBKenpPRkVpVHB1TVdycUw3OEFYQ29HVU1TcmFOUEQ1UjZvV0ZyaEw1dVpWaW40ZmlURWc",
-        "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1796885540.0
-    },
-    {
-        "id": "8c79d0cccf",
-        "title_fa": "فرمانده کل ارتش آمریکا به مشاوران ترامپ هشدار داد",
-        "title_en": "Top US commander warned Trump aides of 'Israeli-touted' Iran war plan",
-        "summary": [
-            "فرمانده ارشد نظامی ایالات متحده برنامه جنگی اسرائیل علیه ایران را به مشاوران ترامپ نشان داد",
-            "این هشدار نشان می‌دهد برنامه‌ریزی نظامی پیش از تصمیم‌گیری سیاسی در جریان است"
-        ],
-        "impact": "اگر برنامه اجرایی شود، خطر جنگ گسترده در خاورمیانه به‌سرعت می‌افزاید",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.1,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1796883719.0
-    },
-    {
-        "id": "0d90b5bcc8",
-        "title_fa": "موج مرگ‌ومیر ناشی از الکل‌نامشروع در ایران",
-        "title_en": "Iran grapples with wave of alcohol-related deaths and hospitalizations despite strict ban",
-        "summary": [
-            "بین 31 اکتبر تا 8 دسامبر، 87 کشته و 1,325 نفر مسموم شدند.",
-            "اکثریت قربانیان از بازار سیاه خریدند؛ کیفیت الکل غیرقابل اطمینان است.",
-            "این مرگ‌ها فشار بر دولت برای اصلاح ممنوعیت و نظارت بر فروش الکل می‌آورد."
-        ],
-        "impact": "هزینه‌های درمانی بالا و کاهش نیروی کار، دولت را مجبور به بازنگری قوانین الکل می‌کند.",
-        "tag": "بهداشت",
-        "urgency": 5,
-        "sentiment": -0.85,
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/news/iran-alcohol-deaths-hospitalizations-amid-us-war/",
-        "clean_url": "https://www.cbsnews.com/news/iran-alcohol-deaths-hospitalizations-amid-us-war",
-        "image": "http://www.bing.com/th?id=ONUT.A2BUXdp_jCJVQ-XcVZJ-0g&pid=News",
-        "timestamp": 1796883120.0
-    },
-    {
-        "id": "579411632e",
-        "title_fa": "فیلم تازه نشان می‌دهد امید مردم به تغییر نظام",
-        "title_en": "New film inside of Iran: People ‘still hoping for regime change’",
-        "summary": [
-            "مستند جدید با تصاویر داخل ایران، صدای اعتراضات مردمی را به تصویر می‌کشد.",
-            "مصاحبه‌ها نشان می‌دهند که امید به سقوط حکومت هنوز زنده است، هرچند فشارها شدید.",
-            "انتشار فیلم می‌تواند بین‌المللی‌ها را به حمایت از فشارهای دیپلماتیک سوق دهد.",
-            "دولت ممکن است واکنش سرکوبگرانه‌ای به نمایش این امیدها داشته باشد."
-        ],
-        "impact": "افزایش فشار بین‌المللی بر رژیم و احتمال تشدید سرکوب داخلی.",
-        "tag": "اجتماعی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZzFib0pXV0RWaW5odmJCaDhQU3d6cFAyZUdVUEsyeDE3SHIzNjRDSjJQdnZaWjhuTU9LLUZaZXFyM2pIaEhhVXEtaHJoYnYzcms5cWxzcE9halhaN3FmM1c0N1ZWNDBFaF9JTWJEWFltZ9IBd0FVX3lxTE5VQlZ6NFpnNi0zRHlXcFZ4OGZNMEMtbmNtRWlIX04xT1cySmF3SU1VbFRibFU4RU9rMmZaQkFGdF9wWldaRUxzczJDYWJwNUxaYkRwRjAtT1dVRVZvaTJQcFlkUWFNNzNJZmsxMWpNR0xFRFB1UEJJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZzFib0pXV0RWaW5odmJCaDhQU3d6cFAyZUdVUEsyeDE3SHIzNjRDSjJQdnZaWjhuTU9LLUZaZXFyM2pIaEhhVXEtaHJoYnYzcms5cWxzcE9halhaN3FmM1c0N1ZWNDBFaF9JTWJEWFltZ9IBd0FVX3lxTE5VQlZ6NFpnNi0zRHlXcFZ4OGZNMEMtbmNtRWlIX04xT1cySmF3SU1VbFRibFU4RU9rMmZaQkFGdF9wWldaRUxzczJDYWJwNUxaYkRwRjAtT1dVRVZvaTJQcFlkUWFNNzNJZmsxMWpNR0xFRFB1UEJJ",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1796878529.0
-    },
-    {
-        "id": "bdd4d8a024",
-        "title_fa": "جایزه صلح فیفا به تاخیر می‌افتد",
-        "title_en": "آینده نامعلوم جایزه جنجالی اینفانتینو؛ جایزه صلح فیفا امسال اهدا نمی‌شود",
-        "summary": [
-            "کمیته مسئولیت اجتماعی فیفا تصمیم گرفت جایزه صلح را تا 2027 به تعویق بندازد",
-            "انتقادات گسترده به اعطای جایزه به دونالد ترامپ منجر شد",
-            "اعضای شورا خواستار حذف سیاست‌پذیری این جایزه هستند"
-        ],
-        "impact": "کاهش اعتبار فیفا در حوزه مسئولیت اجتماعی",
-        "tag": "ورزشی",
-        "urgency": 1,
-        "sentiment": 0.0,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202612109361",
-        "clean_url": "https://www.iranintl.com/202612109361",
-        "image": "http://www.bing.com/th?id=ONUT.u3eLq62Ok23gbKcTCu3o3g&pid=News",
-        "timestamp": 1796877240.0
-    },
-    {
-        "id": "25c10a0ea4",
-        "title_fa": "ترامپ دربارهٔ حضور آکوآسیک در سنا اظهار نظر کرد",
-        "title_en": "What President Trump said about Alexandria Ocasio-Cortez running for Senate",
-        "summary": [
-            "ترامپ به پیشینهٔ بارمن‌داری آکوآسیک اشاره کرد و او را تحسین کرد",
-            "این اظهار نظر نشان می‌دهد ترامپ به رقیب‌های دموکراتیک توجه دارد",
-            "ممکن است حمایت او از آکوآسیک به تقویت پایهٔ او در انتخابات آینده کمک کند"
-        ],
-        "impact": "تقویت تصویر مثبت ترامپ نسبت به رقیب دموکراتیک",
-        "tag": "سیاست",
-        "urgency": 2,
-        "sentiment": 0.2,
-        "source": "NBC New York",
-        "url": "https://www.nbcnewyork.com/news/politics/what-trump-said-alexandria-ocasio-cortez-running-senate/6583761/",
-        "clean_url": "https://www.nbcnewyork.com/news/politics/what-trump-said-alexandria-ocasio-cortez-running-senate/6583761",
-        "image": "https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-56-1.jpg?quality=85&strip=all&resize=1200%2C675",
-        "timestamp": 1796876005.0
     }
 ]
