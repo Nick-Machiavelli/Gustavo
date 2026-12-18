@@ -1,5 +1,42 @@
 [
     {
+        "id": "9261727d1b",
+        "title_fa": "جایزه‌گیری خدمهٔ حمل‌ونقل هوایی برای حمله به هسته‌ای ایران",
+        "title_en": "Air Mobility Command Approves 17 Flying Crosses for Iran Nuclear Raid Tanker Crews",
+        "summary": [
+            "اعطای ۱۷ صلیب پروازی به خدمهٔ تانکرهای حمله نشانگر ارتقای روحیهٔ نیروی هوایی آمریکا پس از عملیات هدف‌گیری هسته‌ای است.",
+            "این اقدام پیام واضحی به ایران می‌دهد: توانایی انجام حملات دقیق و پاداش‌دادن به نیروهای عملیاتی حفظ می‌شود و احتمال تشدید تنش‌ها بالا می‌رود."
+        ],
+        "impact": "تقویت توان نظامی آمریکا و افزایش فشار روانی بر ایران؛ خطر واکنش نظامی یا نیابتی ایران در پی می‌آید",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The SOFX Report",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSG9TVDBqbnVuYXFrSFJuWHRTNm5oUDJXbjJwY3BoM2hla3o5c3pKNkpDOWhsSG1iMVlPY3RWUHZXS01tZjlqMlkzVlpDRENjOVRYYVdja240cWotS1VfVTFiNWdiemRsLWRvYXBKZlMtMmU0c2pUdWRDOGZQTUJuYW9BY2pZZnYzMUhEbl9CNFhIeTF3VzV6QktqT2NmOWZuWDM2bDgzaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSG9TVDBqbnVuYXFrSFJuWHRTNm5oUDJXbjJwY3BoM2hla3o5c3pKNkpDOWhsSG1iMVlPY3RWUHZXS01tZjlqMlkzVlpDRENjOVRYYVdja240cWotS1VfVTFiNWdiemRsLWRvYXBKZlMtMmU0c2pUdWRDOGZQTUJuYW9BY2pZZnYzMUhEbl9CNFhIeTF3VzV6QktqT2NmOWZuWDM2bDgzaw",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797568034.0
+    },
+    {
+        "id": "53029e4e47",
+        "title_fa": "اقتصاد ایران ۱۰٫۸٪ در شش ماه سقوط کرد",
+        "title_en": "Iran's economy shrinks 10.8% in six months amid war",
+        "summary": [
+            "تولید و صادرات نفت به دلیل محاصرهٔ نیروی دریایی آمریکا ۷٫۷ درصد از کاهش کل تولید ناخالص داخلی را تشکیل داد.",
+            "تولید ناخالص داخلی به‌جز نفت ۴٪ کاهش یافت؛ صادرات کالا و خدمات ۳۸٫۳٪ و واردات ۲۳٫۴٪ افت داشتند.",
+            "صنعت و معدن ۱۷٫۴٪ و خدمات ۳٫۸٪ کاهش یافتند؛ فشار شدید بر درآمدهای دولتی و احتمال بروز ناآرامی‌های اجتماعی."
+        ],
+        "impact": "کاهش شدید درآمدهای دولتی، فشار بر بودجهٔ دفاعی و احتمال تشدید ناآرامی‌های داخلی",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612181737",
+        "clean_url": "https://www.iranintl.com/en/202612181737",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/0c1dbbd44536bc7a880ea572e5abea9f461895cc-1280x853.png?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797558300.0
+    },
+    {
         "id": "c14e366f45",
         "title_fa": "ملی‌بند بریتانیا به برلین برای مذاکرات ایران می‌رود",
         "title_en": "Britain's Miliband to visit Berlin for Iran talks",
@@ -5551,44 +5588,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/a-rabid-cornered-and-badly-wounded-animal-that-could-lash-out-the-trump-administration-has-thoughts-on-iran/ar-AA2jizlZ",
         "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Iran-Missiles-Test-Firing.jpg",
         "timestamp": 1796930100.0
-    },
-    {
-        "id": "60b2f19d0d",
-        "title_fa": "تعطیلات عمومی برای صرفه‌جویی در سوخت؛ بحران انرژی تشدید",
-        "title_en": "Iran declares another public holiday as authorities fight energy shortages",
-        "summary": [
-            "دولت برای صرفه‌جویی در سوخت، شنبه را روز تعطیل ملی اعلام کرد؛ این اقدام قبلاً چهارشنبه نیز انجام شد.",
-            "تعطیلات باعث بسته شدن ادارات، مدارس و مراکز عمومی شد و مصرف انرژی را حدود 10٪ کاهش می‌دهد.",
-            "کمبود سوخت با جنگ در اسرائیل و تحریم‌های بین‌المللی تشدید شده و مردم را به سرکوب اقتصادی می‌کشاند."
-        ],
-        "impact": "کاهش تولید صنعتی و خدماتی، فشار بر اقتصاد و افزایش نارضایتی عمومی.",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "France 24",
-        "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-        "clean_url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-        "image": "http://www.bing.com/th?id=ONUT.eM0pngEqCcrQ4dr4LKXFPQ&pid=News",
-        "timestamp": 1796926080.0
-    },
-    {
-        "id": "1645da9fd6",
-        "title_fa": "نبیان: عراق باید حضور آمریکا را پایان دهد",
-        "title_en": "Iranian lawmaker urges Iraqis to end US presence, nationalize oil industry",
-        "summary": [
-            "نبیان از پارلمان ایران خواست عراق الگوی ایران را برای خروج نیروهای آمریکا بپذیرد",
-            "او همچنین بر ملی‌سازی صنعت نفت عراق تأکید کرد",
-            "شفیعیان در برنامه تلویزیونی گفت مذاکرات امکان‌پذیر است و باید به توافق برسیم",
-            "این اظهارات با انتقادات سخت‌گیران مواجه شد"
-        ],
-        "impact": "فشار سیاسی بر عراق برای تغییر سیاست‌های نفتی و نظامی افزایش یافت",
-        "tag": "عراق",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612103808",
-        "clean_url": "https://www.iranintl.com/en/202612103808",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/aa6d9483326adda8346685aa47030c730eb32872-1080x1026.png?rect=12,118,1057,793&amp;w=320&amp;h=240&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1796925780.0
     }
 ]
