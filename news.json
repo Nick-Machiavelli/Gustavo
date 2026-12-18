@@ -1,5 +1,100 @@
 [
     {
+        "id": "b90948ec10",
+        "title_fa": "ترامپ به دنبال عملیات نظامی در کوبا",
+        "title_en": "Why a Cuba operation may not be as clean as the Venezuela raid",
+        "summary": [
+            "پس از موفقیت ادعایی در وِنزوئلا، ترامپ می‌خواهد همان طرح را در کوبا اجرا کند",
+            "برنامه‌ریزی با نیروهای ویژه در حال انجام است؛ کوبا دفاع خود را تقویت کرده",
+            "شکست قبلی در ایران نشان می‌دهد ریسک سیاسی و عملیاتی این طرح بسیار بالا است"
+        ],
+        "impact": "افزایش تنش‌های نظامی آمریکا‑کوبا و احتمال واکنش منطقه‌ای",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
+        "clean_url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
+        "image": "https://www.bing.com/th?id=ONUT.rg6ZNzJKnz3BodDdw7kfBQ",
+        "timestamp": 1797638085.6359093
+    },
+    {
+        "id": "c4d5df3638",
+        "title_fa": "راه‌های سریع ایران برای دست‌یابی به سلاح هسته‌ای",
+        "title_en": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them",
+        "summary": [
+            "مؤلفان نشان می‌دهند ایران می‌تواند با خرید فناوری و مواد اولیه سلاح هسته‌ای بگیرد",
+            "این مسیر دور زدن تحریم‌ها و برنامه‌های نظارتی بین‌المللی است",
+            "خطر گسترش تسلیحات هسته‌ای در خاورمیانه به‌طور قابل‌توجهی افزایش می‌یابد"
+        ],
+        "impact": "افزایش فشار بر مذاکرات برجام و تهدید امنیت منطقه",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Hudson Institute",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797629732.0
+    },
+    {
+        "id": "5dda1cd3d4",
+        "title_fa": "به‌روزرسانی ناوگان حمل‌ونقل ایران – ۱۸ دسامبر ۲۰۲۶",
+        "title_en": "Iran Shipping Update – December 18, 2026",
+        "summary": [
+            "گزارش جدید نشان می‌دهد ایران با کشتی‌های غیرمستقیم صادرات نفت را ادامه می‌دهد",
+            "تحریم‌های بین‌المللی مسیرهای حمل‌ونقل را به‌سختی تغییر داده‌اند",
+            "برخی کشتی‌ها تحت نظارت سازمان‌های نظارتی بین‌المللی قرار دارند"
+        ],
+        "impact": "ادامه صادرات نفتی با روش‌های دور زدن تحریم‌ها",
+        "tag": "حمل‌ونقل",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "United Against Nuclear Iran | UANI",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM196Y29oeXc5ZFBkMnREbzhtblVoUmFVQU5pUkhuTjc0Q1RLaGZmMTBfYkttTThNUGc3RGpOX3VoTFo1VUxON1N4M2FNeWxadWtBd1RJREEtM0gwb0F3Z19hb1FVbS1sNzBLcHQ4amJxWERkekN5X3NsSlFKTG9tb0xxNDNXc004NG1zRHdBYXU?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM196Y29oeXc5ZFBkMnREbzhtblVoUmFVQU5pUkhuTjc0Q1RLaGZmMTBfYkttTThNUGc3RGpOX3VoTFo1VUxON1N4M2FNeWxadWtBd1RJREEtM0gwb0F3Z19hb1FVbS1sNzBLcHQ4amJxWERkekN5X3NsSlFKTG9tb0xxNDNXc004NG1zRHdBYXU",
+        "image": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797628964.0
+    },
+    {
+        "id": "68a6778085",
+        "title_fa": "پست‌های نظامی آمریکا در خاورمیانه",
+        "title_en": "US Basing and Force Posture in the Middle East",
+        "summary": [
+            "مقاله توزیع پایگاه‌های ایستگاهی آمریکا را در خاورمیانه بررسی می‌کند",
+            "تغییرات اخیر نشان می‌دهد نیروی نظامی آمریکا در حال بازنگری است",
+            "این بازنگری می‌تواند تعادل قدرت منطقه‌ای را تحت تأثیر قرار دهد"
+        ],
+        "impact": "تغییر موقعیت نیروهای آمریکایی، اثر بر حضور روسیه و چین",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": 0.0,
+        "source": "Middle East Institute",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EN2ZscGJ1VTRtRlk3RWVuTWowYUpCa2JucnFwLTBnQnBwd2laWWNTZ04temtoQzNLSC1aalBRUnd0MTItZHFQc0RDdElnRU9UVmdZVEpGZHB0WTZyUFFhUl9tOVQ2RlFUMGtTT0pLTXlOUS1fOENfeVRJY1FEQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EN2ZscGJ1VTRtRlk3RWVuTWowYUpCa2JucnFwLTBnQnBwd2laWWNTZ04temtoQzNLSC1aalBRUnd0MTItZHFQc0RDdElnRU9UVmdZVEpGZHB0WTZyUFFhUl9tOVQ2RlFUMGtTT0pLTXlOUS1fOENfeVRJY1FEQQ",
+        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797628863.0
+    },
+    {
+        "id": "713b906942",
+        "title_fa": "دیدار ترامپ‑آیزنکوت: سرنوشت خاورمیانه",
+        "title_en": "Iran, Gaza and US military aid: What's at stake in the Trump-Eisenkot meeting",
+        "summary": [
+            "ملاقات نخستین بین ترامپ و آیزنکوت می‌تواند مسیر سیاست خاورمیانه را تغییر دهد",
+            "موضوعات کلیدی شامل ایران، غزه و کمک‌های نظامی آمریکا است",
+            "انتخابات میانی آمریکا و اسرائیل باعث عدم قطعیت سیاسی می‌شود"
+        ],
+        "impact": "تصمیمات جدید می‌تواند حمایت نظامی آمریکا به اسرائیل یا ایران را تغییر دهد",
+        "tag": "دیپلماتیک",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "ynetnews",
+        "url": "https://www.ynetnews.com/opinions-analysis/article/hj8mfy7zmg",
+        "clean_url": "https://www.ynetnews.com/opinions-analysis/article/hj8mfy7zmg",
+        "image": "https://ynet-pic1.yit.co.il/cdn-cgi/image/format=auto/picserver6/crop_images/2026/12/18/rJyvC6GZme/rJyvC6GZme_0_0_850_479_0_x-large.jpg",
+        "timestamp": 1797627780.0
+    },
+    {
         "id": "5e824e912d",
         "title_fa": "آمریکا در دادگاه ونزوئلا به‌دستگیری مادرو را به نمایش می‌گذارد",
         "title_en": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
@@ -200,6 +295,25 @@
         "clean_url": "https://indianexpress.com/article/world/us-iran-israel-war-live-updates-tehran-shot-down-us-drone-trump-qeshm-island-hormuz-shipping-india-oil-prices-11010654",
         "image": "https://images.indianexpress.com/2026/12/US_3d1d0e.jpg?w=1024",
         "timestamp": 1797607860.0
+    },
+    {
+        "id": "1866851771",
+        "title_fa": "بحران اقتصادی تاریخی ایران تا ۲۰۲۷",
+        "title_en": "Iran’s economy could be on the brink of a historic crisis in 2027 as the naval blockade blocks oil exports",
+        "summary": [
+            "تحریم‌ها و محاصره دریایی صادرات نفت را به شدت محدود کرده",
+            "ده ماه جنگ زیرساخت‌ها را تخریب و تورم را به سطوح بحرانی رسانده",
+            "پیش‌بینی‌ها نشان می‌دهد اقتصاد ممکن است به رکود عمیق برسد"
+        ],
+        "impact": "کاهش درآمدهای نفتی، فشار شدید بر ارز و رفاه مردم",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-s-economy-could-be-on-the-brink-of-a-historic-crisis-in-2027-as-the-naval-blockade-blocks-oil-exports/ar-AA2jTlA8",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-economy-could-be-on-the-brink-of-a-historic-crisis-in-2027-as-the-naval-blockade-blocks-oil-exports/ar-AA2jTlA8",
+        "image": "http://www.bing.com/th?id=ONUT.t3k-ZeTPm1ppE9s4csUzHA&pid=News",
+        "timestamp": 1797605856.0
     },
     {
         "id": "04c1dae67f",
@@ -1198,6 +1312,25 @@
         "clean_url": "https://www.jpost.com/opinion/article-918026",
         "image": "https://www.bing.com/th?id=ONUT.wg1HXA6XFJTCOBotKBcNcA",
         "timestamp": 1797522019.2875185
+    },
+    {
+        "id": "26201822ad",
+        "title_fa": "ایران هشت تانکر نفتی را در ۲۴ ساعت هدف گرفت",
+        "title_en": "Iran hits at least eight oil tankers in a day, sources say",
+        "summary": [
+            "ایران در ۲۴ ساعت اخیر هشت تانکر نفتی را مورد حمله قرار داد",
+            "این حملات بزرگ‌ترین اقدام نیابتی از آغاز جنگ است",
+            "واکنش‌های بین‌المللی به افزایش خطر در خلیج فارس می‌رسد"
+        ],
+        "impact": "اختلال در حمل و نقل نفتی، افزایش هزینه‌های بیمه و تنش‌های دریایی",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "The News & Observer",
+        "url": "https://www.newsobserver.com/news/nation-world/world/article318604947.html",
+        "clean_url": "https://www.newsobserver.com/news/nation-world/world/article318604947.html",
+        "image": "http://www.bing.com/th?id=ONUT.V6hNcGEB2qOYvsMFZqxTcw&pid=News",
+        "timestamp": 1797520740.0
     },
     {
         "id": "3cb1094c1b",
@@ -5462,133 +5595,5 @@
         "clean_url": "https://www.thebulwark.com/p/bob-kagan-was-kash-patel-running",
         "image": "https://www.bing.com/th?id=ONUT.QnOEH5A-QhiHMcLJrCW-pw",
         "timestamp": 1797023722.204456
-    },
-    {
-        "id": "4beae57330",
-        "title_fa": "دموکرات‌های آمریکا: جلوگیری از تأمین مالی جنگ ایران",
-        "title_en": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-        "summary": [
-            "در آخرین جلسه کنگره، دموکرات‌ها سعی در قطع بودجه جنگ ایران داشتند",
-            "این اقدام در زمان بسته شدن دولت آمریکا انجام می‌شود"
-        ],
-        "impact": "اگر موفق شوند، توان مالی ایران برای حمایت از گروه‌های شبه‌نظامی محدود می‌شود",
-        "tag": "بودجه",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE",
-        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797018658.0
-    },
-    {
-        "id": "0c81b30e12",
-        "title_fa": "ایران کمک‌های انسانی آمریکا را رد کرد",
-        "title_en": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis",
-        "summary": [
-            "در میانه بحران بهداشتی، ایران پیشنهاد کمک‌های اضطراری آمریکا را نپذیرفت.",
-            "رد پیشنهاد نشانگر تنش‌های سیاسی عمیق و عدم اعتماد متقابل است.",
-            "این تصمیم می‌تواند فشار بین‌المللی بر ایران را افزایش دهد و مسیر دیپلماتیک را دشوارتر کند."
-        ],
-        "impact": "کاهش فضای دیپلماتیک و فشار بر روابط اقتصادی",
-        "tag": "انسانی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWkJSbFlBc21Dd2FUa2tIbDJZUE9mLWUzVXhuNC1MUVEza0JkVlBDai1LcmctaFFmR0VlQTFMcFB2b29iV25WU3ozSWJudmhQU1VmMjJmaDZ5andwMnNFS2pld0QtSGVZTVZTOEV1VXdZM2M?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWkJSbFlBc21Dd2FUa2tIbDJZUE9mLWUzVXhuNC1MUVEza0JkVlBDai1LcmctaFFmR0VlQTFMcFB2b29iV25WU3ozSWJudmhQU1VmMjJmaDZ5andwMnNFS2pld0QtSGVZTVZTOEV1VXdZM2M",
-        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797016906.0
-    },
-    {
-        "id": "0a6e80a100",
-        "title_fa": "انتخاب آیزنکوت می‌تواند اتحاد آمریکا و اسرائیل و جنگ ایران را تغییر دهد",
-        "title_en": "Eisenkot’s election could shift US-Israel alliance, Iran war",
-        "summary": [
-            "Eisenkot’s election could shift US-Israel alliance, Iran war NewsNation"
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnNCSTg2VTRuYXdOVDlaLVdWeVNtS1dES1Y0WmtGbmxWWk5NYkdjMG9tWThtdjV1NDBLWEJydmpuWTBmaVBsUUZ4ZDh6Ri01aE5tTU5EZEhPdDlwU3F3OFBIcy1WbHBTc093QlBpS2xFQ2t5cFVIZ21PdHE0VmlZdXQtOUFoUFZsYUtBNTE0VVZCeFBXNXfSAZsBQVVfeXFMTnJkQjFTbHFHWVR6S1I1SFh4bEVLMmZ0anR4X1MzUFUxdWVVMFVyMlJnWVFGZ3hYblU1YS1nNjZMa1Z6SEJqNGZyOGF4WWFIUXAyZWRmcUVsclVhOTctOGJ4ZS1LR2RDeDljTGN6NnJrR3BLU0RIVnNqQlVsSUJIVWhtSk1nRV9DR2VvWVdPUmhhUHZrWUU5cEpxVGs?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnNCSTg2VTRuYXdOVDlaLVdWeVNtS1dES1Y0WmtGbmxWWk5NYkdjMG9tWThtdjV1NDBLWEJydmpuWTBmaVBsUUZ4ZDh6Ri01aE5tTU5EZEhPdDlwU3F3OFBIcy1WbHBTc093QlBpS2xFQ2t5cFVIZ21PdHE0VmlZdXQtOUFoUFZsYUtBNTE0VVZCeFBXNXfSAZsBQVVfeXFMTnJkQjFTbHFHWVR6S1I1SFh4bEVLMmZ0anR4X1MzUFUxdWVVMFVyMlJnWVFGZ3hYblU1YS1nNjZMa1Z6SEJqNGZyOGF4WWFIUXAyZWRmcUVsclVhOTctOGJ4ZS1LR2RDeDljTGN6NnJrR3BLU0RIVnNqQlVsSUJIVWhtSk1nRV9DR2VvWVdPUmhhUHZrWUU5cEpxVGs",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797015036.0
-    },
-    {
-        "id": "0d24d3b0a1",
-        "title_fa": "آ.او.سی مخالف استقرار گارد ملی در نیویورک",
-        "title_en": "AOC rejects Trump’s National Guard proposal, addresses sentences in fatal subway beating",
-        "summary": [
-            "نماینده الکساندر اوکاسیو‑کورتس طرح ترامپ برای اعزام گارد ملی به نیویورک را رد کرد",
-            "او همچنین به احکام مربوط به قتل در مترو اشاره کرد و خواست عدالت سریع‌تر"
-        ],
-        "impact": "طرح ترامپ برای استفاده از گارد ملی در شهرهای بزرگ متوقف می‌شود",
-        "tag": "گارد",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/video/6409584488112",
-        "clean_url": "https://www.foxnews.com/video/6409584488112",
-        "image": "http://www.bing.com/th?id=ONUT.vOueuiID1IZhu33BAamTjw&pid=News",
-        "timestamp": 1797012300.0
-    },
-    {
-        "id": "13ccd57170",
-        "title_fa": "ایالات متحده و اسرائیل با خطر هسته‌ای بازی می‌کنند",
-        "title_en": "The US and Israel are playing with nuclear fire in their war against Iran",
-        "summary": [
-            "ایالات متحده و اسرائیل به‌صورت همزمان به تهدید هسته‌ای علیه ایران پرداخته‌اند.",
-            "ریسک استفاده از سلاح‌های غیرقابل‌قابول‌سازی، به‌ویژه در چارچوب جنگ‌های نیابتی، به‌سرعت بالا رفته است."
-        ],
-        "impact": "افزایش خطر جنگ هسته‌ای می‌تواند منطقه را به بحران جدی بکشاند.",
-        "tag": "هسته‌ای",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "ZNetwork",
-        "url": "https://www.msn.com/en-us/news/other/the-us-and-israel-are-playing-with-nuclear-fire-in-their-war-against-iran/ar-AA2jmTjy",
-        "clean_url": "https://www.msn.com/en-us/news/other/the-us-and-israel-are-playing-with-nuclear-fire-in-their-war-against-iran/ar-AA2jmTjy",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jnb5R.img?w=300&h=200&m=6",
-        "timestamp": 1797009050.0
-    },
-    {
-        "id": "0adf5b07ad",
-        "title_fa": "کنگره آمریکا بودجه جنگ ایران را مسدود نکرد",
-        "title_en": "Defying voters, Congress fails to block Iran war funding",
-        "summary": [
-            "سنا لایحه‌ای برای قطع بودجه جنگ ایران تصویب نکرد؛ ۸۵ رای به پیشبرد آن دادند.",
-            "مخالفان، از جمله چند سناتور دموکرات و جمهوری‌خواه، هنوز فشار برای پایان فوری جنگ را ادامه می‌دهند."
-        ],
-        "impact": "جریان مالی جنگ برای مدت کوتاه بدون محدودیت باقی می‌ماند.",
-        "tag": "سیاست-آمریکا",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/defying-voters-congress-fails-block-223655974.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/defying-voters-congress-fails-block-223655974.html",
-        "image": "http://www.bing.com/th?id=ONUT.c1ceIprnWgTAH1HwjiGD6w&pid=News",
-        "timestamp": 1796999760.0
-    },
-    {
-        "id": "1f08a01a94",
-        "title_fa": "ایستاکوت: در دوره انتقالی هیچ مهلتی برای دشمنان نیست",
-        "title_en": "Eisenkot says no grace period for Israel's enemies during power transition",
-        "summary": [
-            "ایستاکوت اعلام کرد در دوره انتقالی دولت، هیچ مهلتی برای دشمنان وجود ندارد",
-            "این بیانیه نشان می‌دهد اسرائیل قصد دارد فشار خود را بر ایران و حامیانش حفظ کند",
-            "واکنش‌های داخلی به این حرف‌ها می‌تواند به تقویت موضع سخت‌گیرانه منجر شود",
-            "برخی منتقدان این رویکرد را خطرآفرین می‌دانند"
-        ],
-        "impact": "ایستاکوت ممکن است اقدام‌ها پیشگیرانه علیه ایران را تسریع کند",
-        "tag": "اسرائیل",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYR3lkWkt3anRIZWQ3dzhQeWVTWHJ3QjNBWDdyU3hwY0YtMWRLLUtUNGtGYjlKUmtuMG5tTXJTeWx6bGhoY2xvbWxXWjg?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYR3lkWkt3anRIZWQ3dzhQeWVTWHJ3QjNBWDdyU3hwY0YtMWRLLUtUNGtGYjlKUmtuMG5tTXJTeWx6bGhoY2xvbWxXWjg",
-        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1796999723.0
     }
 ]
