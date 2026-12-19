@@ -1,5 +1,59 @@
 [
     {
+        "id": "64b3688e72",
+        "title_fa": "مارکو روبیویو و فشار بر کوبا برای انتخابات",
+        "title_en": "Estados Unidos. ¿Por qué Marco Rubio necesita una acción en Cuba?",
+        "summary": [
+            "مارکو روبیویو برای تقویت رزومه سیاسی خود به‌سرعت اقدام علیه کوبا می‌طلبد",
+            "شکست جنگ ایران برای او فشار می‌آورد تا موضوع کوبا را به‌عنوان کارت انتخابی استفاده کند"
+        ],
+        "impact": "فشار بر سیاست خارجی آمریکا در کارائیب ممکن است افزایش یابد",
+        "tag": "کوبا",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "Resumen Latinoamericano",
+        "url": "https://www.resumenlatinoamericano.org/2026/12/18/estados-unidos-por-que-marco-rubio-necesita-una-accion-en-cuba/",
+        "clean_url": "https://www.resumenlatinoamericano.org/2026/12/18/estados-unidos-por-que-marco-rubio-necesita-una-accion-en-cuba",
+        "image": "https://www.bing.com/th?id=ONUT.fvPbWhdve7wEcmgasGeB7A",
+        "timestamp": 1797639330.6635969
+    },
+    {
+        "id": "ff3cd3c992",
+        "title_fa": "قیمت سوخت هواپیما فشار بر بهای بلیط اندونزی",
+        "title_en": "Analysis: Stuck at the top: Indonesia's inflexible airfares",
+        "summary": [
+            "قیمت سوخت جت در سال جاری از 95 تا 155 دلار در بشکه افزایش یافت",
+            "دولت اندونزی قصد دارد سقف کرایه هواپیما را بازنگری کند تا هزینه‌ها را انعکاس دهد"
+        ],
+        "impact": "هزینه بلیط‌های داخلی ممکن است به‌صورت چشم‌گیری بالا رود",
+        "tag": "هواپیما",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "The Jakarta Post",
+        "url": "https://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+        "clean_url": "https://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+        "image": "https://www.bing.com/th?id=ONUT.emvh7DY37KR3yi_vR1orCQ",
+        "timestamp": 1797639330.6632705
+    },
+    {
+        "id": "c95b5e0d43",
+        "title_fa": "هشدار ایران از جنگ اقتصادی خطرناک آمریکا",
+        "title_en": "Iran warns of 'dangerous' US economic war",
+        "summary": [
+            "ایران اعلام کرد اقدام‌ها اقتصادی آمریکا به‌صورت جنگی خطرناک برای اقتصاد ملی است",
+            "این تهدید می‌تواند منجر به تقویت روابط تجاری با چین و روسیه شود"
+        ],
+        "impact": "تحریم‌های جدید آمریکا فشار بر صنایع کلیدی ایران را افزایش می‌دهد",
+        "tag": "تحریم",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WWE9MaVlDNTVyaUxXeEVuNnZuaEtSZE80V1hhVU9TalJTYUpRY1JPU0VUaG9GYVdOT3Z4VzNTRUtwallpTmI3U0U1Z2l5UmdVOG1uVlBqdHljaVRmUTVPZEZwcVNVcUhDdjNFT2dXTE0zLXBRdXJJQy1QWGFQUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WWE9MaVlDNTVyaUxXeEVuNnZuaEtSZE80V1hhVU9TalJTYUpRY1JPU0VUaG9GYVdOT3Z4VzNTRUtwallpTmI3U0U1Z2l5UmdVOG1uVlBqdHljaVRmUTVPZEZwcVNVcUhDdjNFT2dXTE0zLXBRdXJJQy1QWGFQUQ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797638154.0
+    },
+    {
         "id": "b90948ec10",
         "title_fa": "ترامپ به دنبال عملیات نظامی در کوبا",
         "title_en": "Why a Cuba operation may not be as clean as the Venezuela raid",
@@ -17,6 +71,24 @@
         "clean_url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
         "image": "https://www.bing.com/th?id=ONUT.rg6ZNzJKnz3BodDdw7kfBQ",
         "timestamp": 1797638085.6359093
+    },
+    {
+        "id": "e508f59b92",
+        "title_fa": "اسرائیل: مردم ایران هم‌پیمان واقعی",
+        "title_en": "Europe is faltering—Israel’s true ally is the Iranian people",
+        "summary": [
+            "روزنامه اسرائیلی اعلام کرد مردم ایران، نه دولت، هم‌پیمان واقعی اسرائیل هستند",
+            "این بیانیه در واکنش به کاهش حمایت اروپا از اسرائیل منتشر شد"
+        ],
+        "impact": "روابط عمومی اسرائیل‑ایران ممکن است به‌صورت غیررسمی تقویت شود",
+        "tag": "روابط",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1JqZjhtalRORm5xaEZsdzQ4aVVTSUJ4QlU2a0UtUEZSUWZTSFVwMEFzSTBwU3BGQ3Q2U3oxNTFZcE5LaDRUVFpFSXN4UkxhZF9vWU9zeVpJU2dKcGdPVUY2LVJKWGltaGNENGsxOVlNU01ETWFBUU9pZUtxS2R0VlFKUG1JU2xQblZyWjFnRUNHNkhZT0Vv?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1JqZjhtalRORm5xaEZsdzQ4aVVTSUJ4QlU2a0UtUEZSUWZTSFVwMEFzSTBwU3BGQ3Q2U3oxNTFZcE5LaDRUVFpFSXN4UkxhZF9vWU9zeVpJU2dKcGdPVUY2LVJKWGltaGNENGsxOVlNU01ETWFBUU9pZUtxS2R0VlFKUG1JU2xQblZyWjFnRUNHNkhZT0Vv",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797632340.0
     },
     {
         "id": "c4d5df3638",
@@ -5523,77 +5595,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797053634.0
-    },
-    {
-        "id": "efa10d53da",
-        "title_fa": "ترامپ به احتمال حملات جدید علیه ایران اشاره کرد",
-        "title_en": "Trump weighs additional strikes as Iran war passes 9-month mark",
-        "summary": [
-            "ترامپ گفت ممکن است حملات بیشتری به ایران انجام دهد",
-            "این اظهارات در نهمین ماه جنگ بین آمریکا و ایران می‌آید و می‌تواند فشار دیپلماتیک را تقویت کند"
-        ],
-        "impact": "احتمال تشدید تنش‌های نظامی و افزایش تحریم‌ها",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnBjeU55Uk4wNnJjY1BnUUN0R1VsakZBMGZfRGlHdmpjakdTWGd4em9GSEFzeVhxQXRPQWRwX21ackdjMi1yUDZPQ3FyQ2V2Q2JDWTkzQ1EwOE8tYmdiaGJPWGJR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnBjeU55Uk4wNnJjY1BnUUN0R1VsakZBMGZfRGlHdmpjakdTWGd4em9GSEFzeVhxQXRPQWRwX21ackdjMi1yUDZPQ3FyQ2V2Q2JDWTkzQ1EwOE8tYmdiaGJPWGJR",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797052663.0
-    },
-    {
-        "id": "4855fe21a0",
-        "title_fa": "ایران کمک پزشکی ۳۰۰ میلیونی آمریکا را رد کرد",
-        "title_en": "Iran turns down $300 million US medicine aid, calls proposal an 'insult'",
-        "summary": [
-            "ایران پیشنهاد ۳۰۰ میلیون دلار دارو از آمریکا را به‌عنوان توهین برچسب زد",
-            "این رد باعث تشدید کمبود داروهای حیاتی و فشار بر نظام بهداشتی می‌شود"
-        ],
-        "impact": "بدتر شدن بحران دارویی و تضعیف روابط انسانی",
-        "tag": "بهداشت",
-        "urgency": 4,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGRk1BYUwxYkxhRERnX1RZVmNqWXJZQmZxTnF1anJMZEVVVF9qUWtBWlZ1WFVoREdtV1BEZF8tZ2pYMi1HeXdoWm5hZkJGdjI0bTJCMmZVd3lxU0gxYUtNcFdyVEdfMXVRRHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGRk1BYUwxYkxhRERnX1RZVmNqWXJZQmZxTnF1anJMZEVVVF9qUWtBWlZ1WFVoREdtV1BEZF8tZ2pYMi1HeXdoWm5hZkJGdjI0bTJCMmZVd3lxU0gxYUtNcFdyVEdfMXVRRHc",
-        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797050174.0
-    },
-    {
-        "id": "b284ad0971",
-        "title_fa": "آمریکا ایرانی-آمریکایی را به‌دلیل ۲٫۳ میلیون دلار کارت هدیه زندانی کرد",
-        "title_en": "US jails Iranian-American for sending $2.3 million in gift cards to Iran",
-        "summary": [
-            "دادگاه فدرال ایالات متحده متهم را به‌دلیل ارسال هدایا به ایران محکوم کرد.",
-            "نیتن‌یاهو در توییت از حمایت مردم ایران سخن گفت و به مبارزه با رژیم اشاره کرد."
-        ],
-        "impact": "تشدید فشار مالی آمریکا بر ایران و تقویت روایت حمایت اسرائیل از مخالفان.",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612125934",
-        "clean_url": "https://www.iranintl.com/en/202612125934",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/9d9953f8ba5ad07a03061daf7be8fd0718a98b8f-6000x4000.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1797036600.0
-    },
-    {
-        "id": "7703a4f821",
-        "title_fa": "کاش پاتل و سفر مرموز به روسیه؛ خطر حمله به ناتو؟",
-        "title_en": "Bob Kagan: Was Kash Patel Running an Errand for Trump?",
-        "summary": [
-            "بوب کاگان می‌گوید پاتل ممکن است پیام پوتین به ترامپ را رسانده باشد",
-            "پوتین به‌نظر می‌رسد قصد تست اراده آمریکا با حمله به متحد ناتو را دارد"
-        ],
-        "impact": "اگر چنین سناریویی رخ دهد، امنیت اروپا به‌سرعت در خطر خواهد بود",
-        "tag": "ناتو",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The Bulwark",
-        "url": "https://www.thebulwark.com/p/bob-kagan-was-kash-patel-running",
-        "clean_url": "https://www.thebulwark.com/p/bob-kagan-was-kash-patel-running",
-        "image": "https://www.bing.com/th?id=ONUT.QnOEH5A-QhiHMcLJrCW-pw",
-        "timestamp": 1797023722.204456
     }
 ]
