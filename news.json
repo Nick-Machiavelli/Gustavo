@@ -298,6 +298,24 @@
         "timestamp": 1797687658.0
     },
     {
+        "id": "2cfc6e24da",
+        "title_fa": "جان مک‌نتی، کارمند پیشین ترامپ، جنگ ایران را «خطای بزرگ» خواند",
+        "title_en": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’",
+        "summary": [
+            "در کنفرانس TPUSA، مک‌نتی به صراحت گفت جنگ ایران اشتباه اساسی بود",
+            "اظهارات او نشان می‌دهد که برخی جمهوری‌خواهان آماده‌اند علیه سیاست‌های نظامی ترامپ بایستند"
+        ],
+        "impact": "تشویق جناح محافظه‌کار به نقد سیاست‌های نظامی و احتمال ایجاد شکاف‌های داخلی در حزب",
+        "tag": "نقد",
+        "urgency": 3,
+        "sentiment": -0.5,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/tpusa-crowd-roars-ex-trump-203733065.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/tpusa-crowd-roars-ex-trump-203733065.html",
+        "image": "http://www.bing.com/th?id=ONUT.8hCeOIlv372tAFQPqotW9w&pid=News",
+        "timestamp": 1797683820.0
+    },
+    {
         "id": "7d58a69b48",
         "title_fa": "دفاع‌پذیرِ میدان: دختر جوان در استادیوم تهران",
         "title_en": "Netanyahu warns Eisenkot government could undo Israeli gains against Iran",
@@ -462,6 +480,24 @@
         "clean_url": "https://www.iranintl.com/en/202612194979",
         "image": "http://www.bing.com/th?id=ONUT.OUYXXxoz5fbXZph7RIZVZA&pid=News",
         "timestamp": 1797676260.0
+    },
+    {
+        "id": "6aac2c5f5b",
+        "title_fa": "مجلس نمایندگان لزوماً قطعیت تصویب قطع‌قدرت جنگ ایران را رد کرد",
+        "title_en": "House narrowly rejects Iran war powers resolution in early test of Trump's strategy",
+        "summary": [
+            "مجلس با 212-219 رأی، قطع‌قدرت جنگ ایران را رد کرد و نشان داد که نظارت قانون اساسی بر تصمیمات نظامی در حال تقویت است",
+            "این رد، نشانه‌ای از نارضایتی برخی نمایندگان از تصمیمات یک‌جانبه رئیس‌جمهور است"
+        ],
+        "impact": "کاهش احتمال ادامه عملیات نظامی بدون تصویب قانون اساسی و تقویت نقش کنگره در تصمیم‌گیری‌های جنگی",
+        "tag": "قانون‌گذاری",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "image": "http://www.bing.com/th?id=ONUT.3lhDE-GlTCqmgb-hV_L4XA&pid=News",
+        "timestamp": 1797672660.0
     },
     {
         "id": "bcbc10213e",
@@ -899,6 +935,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0R5UWVlVlVFaTRwWURNeVBkQ1FjZlpub21kYTd5Zk5GRUFRSHIybEwyMTZTdHljSndCbmx6aVVuMlRwRExwWC1LNFk5MGJsbW1hc1NUY3E2RzVyMF9hTW1qeFhxVWcyel9hWkFmNjZGdk1neEN2MGQycnpYdkstRVYwYnQ3M3ZUcGl1cFM5WQ",
         "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797639460.0
+    },
+    {
+        "id": "7c452464a5",
+        "title_fa": "هزاران حامی نتانیاهو در اسرائیل به خیابان‌ها آمدند",
+        "title_en": "Thousands of Netanyahu supporters take to streets across Israel in largest protest since PM’s ouster",
+        "summary": [
+            "بزرگ‌ترین تظاهرات ضد‌دولت پس از برکناری نتانیاهو در شب شنبه برگزار شد",
+            "مردم با شعارهای مخالف دولت و درخواست برگزاری انتخابات جدید به خیابان‌ها رفتند"
+        ],
+        "impact": "افزایش فشار مردمی برای تغییر رهبری و احتمال برگزاری انتخابات زودهنگام",
+        "tag": "اعتراض",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "New York Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/thousands-of-netanyahu-supporters-take-to-streets-across-israel-in-largest-protest-since-pm-s-ouster/ar-AA2jWpVm?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-us/news/other/thousands-of-netanyahu-supporters-take-to-streets-across-israel-in-largest-protest-since-pm-s-ouster/ar-AA2jWpVm",
+        "image": "https://www.bing.com/th?id=ONUT.ehoyblQ3_EbatPE_3x9umw",
+        "timestamp": 1797639363.0
     },
     {
         "id": "64b3688e72",
@@ -1550,6 +1604,24 @@
         "clean_url": "https://finance.yahoo.com/economy/articles/irans-economy-shrinks-10-8-212112847.html",
         "image": "http://www.bing.com/th?id=ONUT.9Qdw_nW7VUUKTh9pqoNBSA&pid=News",
         "timestamp": 1797600060.0
+    },
+    {
+        "id": "e49b72d9d3",
+        "title_fa": "ارنست به خطاهای هگست در جنگ ایران انتقاد کرد",
+        "title_en": "Exiting Sen. Joni Ernst blasts Pete Hegseth's 'blunders' in Iran war",
+        "summary": [
+            "سناتور جونی ارنست، که از مجلس سنا کناره‌گیری کرده، به اشتباهات پی هگست در مدیریت جنگ ایران اشاره کرد",
+            "این انتقاد نشان می‌دهد که حتی درون حزب جمهوری‌خواه، اختلافات جدی درباره استراتژی‌های نظامی وجود دارد"
+        ],
+        "impact": "تقویت فشار داخلی بر رهبری جمهوری‌خواه برای بازنگری در سیاست‌های نظامی",
+        "tag": "سیاسی",
+        "urgency": 2,
+        "sentiment": -0.4,
+        "source": "The Des Moines Register",
+        "url": "https://www.desmoinesregister.com/story/news/politics/2026/12/18/sen-joni-ernst-pete-hegseth-iran-war-blunders/93295467007/",
+        "clean_url": "https://www.desmoinesregister.com/story/news/politics/2026/12/18/sen-joni-ernst-pete-hegseth-iran-war-blunders/93295467007",
+        "image": "http://www.bing.com/th?id=ONUT.BSwJdQU1hbOcBzblyJZ02Q&pid=News",
+        "timestamp": 1797599280.0
     },
     {
         "id": "228a4ba35d",
@@ -5572,75 +5644,5 @@
         "clean_url": "https://www.nydailynews.com/2026/12/14/readers-sound-off-on-israel-after-netanyahu-n-y-health-act-and-santas-laugh",
         "image": "https://www.bing.com/th?id=ONUT.a6AGRpPf86aFMUR_LMHm3w",
         "timestamp": 1797235758.6000772
-    },
-    {
-        "id": "6e769f6439",
-        "title_fa": "ترامپ: موضع ایزنکوت نسبت به ایران شبیه نتانیاهو است",
-        "title_en": "Trump says Israel’s new premier Eisenkot's attitude on Iran 'similar' to Netanyahu",
-        "summary": [
-            "ترامپ اظهار کرد که سیاست جدید اسرائیل در قبال ایران، همانند رویکرد نتانیاهو سخت‌گیرانه است",
-            "این بیانیه می‌تواند فشار دیپلماتیک بر اسرائیل برای ادامه حمایت از مواضع سخت‌گیرانه را تقویت کند"
-        ],
-        "impact": "اظهار نظر ترامپ می‌تواند فشار دیپلماتیک بر اسرائیل را تقویت کند",
-        "tag": "سیاست",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHloejkxQ3RORmpwcVpISmJ2SFpsbzVmYXJsQWdPMFQwUjBiLW56ZjBsdXQwUFNMR01yOTlpbkh6YVlBWTFzM3RIR0lQTTF2aXJDaEtzTDVZMlZ0eEMwRU9DOEpVOXFJa094OFZTZnM0ZUVDS0YxaGpVT2ZjVWhhUlV2a3FNUHFPZ3lOeVZtczBrUEFmLW02ZW5kUXF3aWF6MHlSNC11N1dyTGtacGtzVDJ4c0s?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHloejkxQ3RORmpwcVpISmJ2SFpsbzVmYXJsQWdPMFQwUjBiLW56ZjBsdXQwUFNMR01yOTlpbkh6YVlBWTFzM3RIR0lQTTF2aXJDaEtzTDVZMlZ0eEMwRU9DOEpVOXFJa094OFZTZnM0ZUVDS0YxaGpVT2ZjVWhhUlV2a3FNUHFPZ3lOeVZtczBrUEFmLW02ZW5kUXF3aWF6MHlSNC11N1dyTGtacGtzVDJ4c0s",
-        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797234750.0
-    },
-    {
-        "id": "f0f9d73b5c",
-        "title_fa": "جنگ ایران و اوکراین، رقابت چین‑آمریکا در اجلاس G20",
-        "title_en": "Iran War, Ukraine Conflict, and US-China Rivalry Dominate G20 Summit in Florida",
-        "summary": [
-            "اجلاس G20 در فلوریدا به بررسی تأثیر جنگ‌های ایران و اوکراین بر اقتصاد جهانی می‌پردازد",
-            "رقابت چین‑آمریکا بر سر نقش‌های ژئوپلیتیک در نشست برجسته می‌شود"
-        ],
-        "impact": "تصمیمات G20 می‌تواند مسیر تحریم‌ها و حمایت‌های نظامی را شکل دهد",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Kurdistan24",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmJLRy1PdU1PZUJNbnNhM2tlUk1DMDlBU1RSQi16OExjMkZXaFpMeGVWUzJaX0xmYnMyMWhLTmpmZUxrbU52VzY2cGZiemI3NEhNcDN6Y1RvR2FfNnN2NmtXT1BzcTZkNW4wcklFcnMtTmJlZHlaU3RrbHdjNUhRbUpyZUp6aDNPYnpoc1YyQ3pkT3RKMXFhRXZ6ZVpIbHdLMmlPOWlTN2l4cHF4TV8xclpXNmhsdWFVTlBXSzR3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmJLRy1PdU1PZUJNbnNhM2tlUk1DMDlBU1RSQi16OExjMkZXaFpMeGVWUzJaX0xmYnMyMWhLTmpmZUxrbU52VzY2cGZiemI3NEhNcDN6Y1RvR2FfNnN2NmtXT1BzcTZkNW4wcklFcnMtTmJlZHlaU3RrbHdjNUhRbUpyZUp6aDNPYnpoc1YyQ3pkT3RKMXFhRXZ6ZVpIbHdLMmlPOWlTN2l4cHF4TV8xclpXNmhsdWFVTlBXSzR3",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797233940.0
-    },
-    {
-        "id": "909133415a",
-        "title_fa": "پس از گزارش حمله به پایگاه آمریکایی، کویت دوباره وارد درگیری با ایران شد",
-        "title_en": "Kuwait drawn back into Iran conflict after reported US base strike",
-        "summary": [
-            "Kuwait drawn back into Iran conflict after reported US base strike The Arab Weekly"
-        ],
-        "impact": "...",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "The Arab Weekly",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797233562.0
-    },
-    {
-        "id": "f4368e951c",
-        "title_fa": "اطلاعات ناکافی درباره اظهارات ترامپ",
-        "title_en": "Trump Signals US Could Resume Attacks on Iran, Says Israel Will Decide on Strikes: how 7 outlets framed it",
-        "summary": [
-            "متن خبر حاوی جزئیات کافی برای تحلیل نیست"
-        ],
-        "impact": "عدم توانایی ارزیابی اثرات احتمالی اظهارات",
-        "tag": "نامشخص",
-        "urgency": 1,
-        "sentiment": 0.0,
-        "source": "NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmRTYl9rUjlBdWlVNEZ6Z0lRTTBfYlpQOFJaQ2xJV21abEpvc0d1b1dKLUF4VXRXeUJJTmxHM0I4MFcxTmQ2SW1fZ1dkZXNQOXM0ZldndjFiRG81UlN2QnhFY2Y4N3c4ejEzSnh3Q1lESHB2cm4wdV9CRTY2TWlBSjJ5cHdUYVhwbDl2Vy1Pc3hQMkV6OXFkRkxaQW1fSzhXQUtZNG94a051eS1rMlhKcFpRUkMyOVAwa0Flc1gwM2RvTExJa3p2QWVOd2ZXdlk?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmRTYl9rUjlBdWlVNEZ6Z0lRTTBfYlpQOFJaQ2xJV21abEpvc0d1b1dKLUF4VXRXeUJJTmxHM0I4MFcxTmQ2SW1fZ1dkZXNQOXM0ZldndjFiRG81UlN2QnhFY2Y4N3c4ejEzSnh3Q1lESHB2cm4wdV9CRTY2TWlBSjJ5cHdUYVhwbDl2Vy1Pc3hQMkV6OXFkRkxaQW1fSzhXQUtZNG94a051eS1rMlhKcFpRUkMyOVAwa0Flc1gwM2RvTExJa3p2QWVOd2ZXdlk",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797225606.0
     }
 ]
