@@ -464,6 +464,24 @@
         "timestamp": 1797773400.0
     },
     {
+        "id": "2df14b5e1a",
+        "title_fa": "دولت ترامپ ۷ میلیارد دلار سلاح به اسرائیل می‌فرستد؛ سنا به بررسی می‌پردازد",
+        "title_en": "Trump Admin To Send Israel Nearly $7 Billion In Arms, Senate Will Probe Trump’s War In Iran: Live Updates",
+        "summary": [
+            "فروش سلاح‌های پیشرفته به اسرائیل، فشار بر ایران را تقویت می‌کند",
+            "سناتور کیم از مقامات تجاری می‌خواهد استعفا دهند"
+        ],
+        "impact": "تقویت توان نظامی اسرائیل، تشدید تنش‌های منطقه‌ای",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
+        "clean_url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
+        "image": "http://www.bing.com/th?id=ONUT.GsYxJVJ26cdyqFddxLHV7g&pid=News",
+        "timestamp": 1797772980.0
+    },
+    {
         "id": "f96cf07849",
         "title_fa": "ایران یک‌روز تعطیلی دولت برای صرفه‌جویی در سوخت اعلام کرد",
         "title_en": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
@@ -481,6 +499,24 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-orders-one-day-government-shutdown-to-conserve-fuel-amid-us-blockade/ar-AA2jZJra",
         "image": "http://www.bing.com/th?id=ONUT.wR5J6iKMQqn-jXzMXCdhBA&pid=News",
         "timestamp": 1797772422.0
+    },
+    {
+        "id": "0cf0d7714e",
+        "title_fa": "تیم ایزنتکوفت اسناد خالی دفتر نخست‌وزیر اسرائیل را کشف کرد",
+        "title_en": "Eisenkot's team discovers empty files, formatted hard disk drivers in PM's office — TV",
+        "summary": [
+            "هارد دیسک‌های فرمت‌شده و پوشه‌های خالی پس از استعفای نتانیاهو شناسایی شد",
+            "مخالفان ادعا می‌کنند این کار نقض قانون آرشیو است"
+        ],
+        "impact": "احتمال پیگرد قانونی و فشار سیاسی بر دولت جدید",
+        "tag": "اسرائیل",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2238553",
+        "clean_url": "https://tass.com/world/2238553",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797771360.0
     },
     {
         "id": "285831128b",
@@ -806,6 +842,42 @@
         "timestamp": 1797743400.0
     },
     {
+        "id": "62cc1aad37",
+        "title_fa": "ایران جنگ تانکرها را اعلام کرد: هدف شکستن محاصره نیروی دریایی آمریکا",
+        "title_en": "Iran Isn’t Messing Around: Tehran Drops the Hammer and Declared a Tanker War to Break the US Navy’s Blockade",
+        "summary": [
+            "ایران حملات به تانکرهای تجاری را گسترش داد؛ نیروی دریایی آمریکا تحت محاصره است",
+            "شرکت‌های کشتیرانی از عبور در خلیج هراس دارند"
+        ],
+        "impact": "اختلال در حمل و نقل نفت جهانی، افزایش قیمت انرژی",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-isn-t-messing-around-tehran-drops-the-hammer-and-declared-a-tanker-war-to-break-the-us-navy-s-blockade/ar-AA2jZ7Cj",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-isn-t-messing-around-tehran-drops-the-hammer-and-declared-a-tanker-war-to-break-the-us-navy-s-blockade/ar-AA2jZ7Cj",
+        "image": "http://www.bing.com/th?id=ONUT.8MiSUCVpbKPKrh9emJqtPg&pid=News",
+        "timestamp": 1797741280.0
+    },
+    {
+        "id": "0a08b97b1b",
+        "title_fa": "بحران انرژی ایران در زمستان: رئیس‌جمهور خواستار صرفه‌جویی",
+        "title_en": "How severe is Iran’s energy crisis as winter sets in?",
+        "summary": [
+            "دمای زیر صفر در چندین استان، مصرف برق به اوج رسید",
+            "رئیس‌جمهور از مردم درخواست کاهش مصرف در ساعت اوج می‌کند"
+        ],
+        "impact": "کاهش بار شبکه برق، خطر قطعی‌های گسترده",
+        "tag": "انرژی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Al Jazeera on MSN",
+        "url": "https://www.msn.com/en-us/news/other/how-severe-is-iran-s-energy-crisis-as-winter-sets-in/ar-AA2jYouS",
+        "clean_url": "https://www.msn.com/en-us/news/other/how-severe-is-iran-s-energy-crisis-as-winter-sets-in/ar-AA2jYouS",
+        "image": "http://www.bing.com/th?id=ONUT.pbev8eYmLSLE9_BPpzh3kg&pid=News",
+        "timestamp": 1797739686.0
+    },
+    {
         "id": "5474935e1f",
         "title_fa": "سنا آمریکا برنامه تحقیق درباره جنگ ایران ترامپ را اعلام کرد",
         "title_en": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
@@ -1011,6 +1083,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemwtUVN5a1JrcmRlV3RZWWpMZWRkNFJ2R1hDQ1QzTVRQekl0aU5YVmlFZWtXQXNtYVY4Tmc2WDF1SGp6WlNvU09xZndkRFZfY1ZPMEUwb2UwVmtlMUZ5VFhXdVppLWtCZFduY25jUTZPSUJGZ0JXTDktTGZpWm9uaHY2YVFmYVFER0hPN29iUzBvdDkwVmVB0gGcAUFVX3lxTE9MUTRGd1ljTlVOeEJJTXJIZkdaeXZBVXJ0cThGWW4wclk1SEpIX1cyTmhSeWY1V0ZDWDBBZ2pzSEZ1ZGVxZE5fcXhvaUVlTFkzcVBkWmNyNEVTbkxfRWFnelJEY2pNSDZSTm9KVHQzUnAtSGJjYmtxRVBBdWRROU5kbkZHdHRLYWRselZ1RDQ3WEVvSlpYc3NVSVZySw",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797724625.0
+    },
+    {
+        "id": "1da07b6733",
+        "title_fa": "سنا آمریکا پیش از تعطیلات چند لایحه کلان تصویب کرد",
+        "title_en": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+        "summary": [
+            "لایحه‌های مالی و زیرساختی در ساعت آخر جلسه سنا پاس شد",
+            "قانون‌گذاران به فشارهای اقتصادی داخلی واکنش نشان دادند"
+        ],
+        "impact": "تسریع اجرای برنامه‌های هزینه‌بر دولت، فشار بر بودجه",
+        "tag": "آمریکا",
+        "urgency": 2,
+        "sentiment": 0,
+        "source": "USA TODAY",
+        "url": "https://www.usatoday.com/story/news/politics/2026/12/20/senate-final-sprint-college-sports-health-care/93315634007/",
+        "clean_url": "https://www.usatoday.com/story/news/politics/2026/12/20/senate-final-sprint-college-sports-health-care/93315634007",
+        "image": "https://www.bing.com/th?id=ONUT.4IkrSUecECiHm8K-bLTqIA",
+        "timestamp": 1797720683.0
     },
     {
         "id": "8abf055105",
@@ -5570,99 +5660,5 @@
         "clean_url": "https://www.msn.com/en-au/money/general/iran-how-war-and-poverty-are-militarizing-classrooms/ar-AA2jHayu",
         "image": "http://www.bing.com/th?id=ONUT.B-MmDpIz_9CnIYtXts1tpw&pid=News",
         "timestamp": 1797402660.0
-    },
-    {
-        "id": "693aac9010",
-        "title_fa": "قانون‌گذار ایرانی رئیس آژانس هسته‌ای را تهدید کرد",
-        "title_en": "Iranian lawmaker threatens IAEA chief over reports that could prompt new attacks",
-        "summary": [
-            "قانون‌گذار مجلس به رئیس آژانس بین‌المللی انرژی اتمی تهدید کرد تا گزارش‌های انتقادی را متوقف کند",
-            "این حرکت نشان‌دهنده فشار داخلی ایران برای جلوگیری از هر گونه اقدام جدید علیه برنامه هسته‌ای است",
-            "تهدید می‌تواند مذاکرات هسته‌ای را پیچیده‌تر کند و ریسک تنش‌های دیپلماتیک را بالا ببرد"
-        ],
-        "impact": "احتمال افزایش فشار بین‌المللی بر مذاکرات هسته‌ای و خطر تشدید تنش‌ها",
-        "tag": "هسته‌ای",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612163019",
-        "clean_url": "https://www.iranintl.com/en/202612163019",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/acca4e710579672c40c83b10457113b58ec8d9bf-1280x853.jpg?rect=170,111,948,711&w=576&h=432&q=90&fit=max&auto=format",
-        "timestamp": 1797402540.0
-    },
-    {
-        "id": "9a157ce4be",
-        "title_fa": "بلاکاد ترامپ بر ایران نزدیک مهلت بحرانی",
-        "title_en": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-        "summary": [
-            "بلاکاد تجاری ترامپ علیه ایران به مهلت دسامبر نزدیک می‌شود",
-            "درآمد نفتی ایران تا پایان سال تمام می‌شود",
-            "کارشناسان می‌گویند میلیاردها دلار ذخیره در حساب‌های خارجی می‌تواند تا بهار بحران را تا حدی کم کند",
-            "این فشار اقتصادی هدف کاهش توان مالی رژیم است"
-        ],
-        "impact": "کاهش نقدینگی دولت ایران، احتمال تضعیف توان مالی در بهار",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Fox News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-s-iran-blockade-nears-crucial-deadline-as-tehran-scrambles-to-keep-regime-afloat/ar-AA2jGFXx",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-s-iran-blockade-nears-crucial-deadline-as-tehran-scrambles-to-keep-regime-afloat/ar-AA2jGFXx",
-        "image": "http://www.bing.com/th?id=ONUT.rgJKedr3W4u3wZ8Gjkxz2g&pid=News",
-        "timestamp": 1797401748.0
-    },
-    {
-        "id": "fa6af4930d",
-        "title_fa": "اسرائیل زیر رهبری آیزنکوت حملات به ایران را سر می‌گیرد",
-        "title_en": "Israel likely to resume Iran attacks under Eisenkot, security expert warns",
-        "summary": [
-            "تحلیل‌گر امنیتی اسرائیل پیش‌بینی می‌کند که تحت فرماندهی آیزنکوت حملات هوایی به اهداف ایرانی از سر می‌گیرد",
-            "این تصمیم پس از کاهش فشارهای دیپلماتیک و ادامه تهدیدات هسته‌ای ایران است",
-            "احتمال واکنش نظامی متقابل ایران و تشدید تنش‌های خاورمیانه افزایش می‌یابد"
-        ],
-        "impact": "افزایش خطر برخورد هوایی و تشدید تنش‌های منطقه‌ای",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS29yS0w0MS1EZWJIOEhXckV5aDUtY2t3Mzllc2dzRjNMYnhuZFBPYVpFM2YtYVdMRHoxaVNvMURxT19LWUdhQ3Z1UUkxUGNKRVJleUNlRVpFZ3dKRmJta3R0STZOUllNTm81b0lwWEdjNVBEdEZBaHZlVkIyRFAyT1NveFRjSnlieEV5cnJTS184eWJmUnhNLXFwVXRLeVAyQjdHOHkzdDFuVDhPelVBS0FTOS1BVzM5dHU3Z3oxTUY0dy1iMnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS29yS0w0MS1EZWJIOEhXckV5aDUtY2t3Mzllc2dzRjNMYnhuZFBPYVpFM2YtYVdMRHoxaVNvMURxT19LWUdhQ3Z1UUkxUGNKRVJleUNlRVpFZ3dKRmJta3R0STZOUllNTm81b0lwWEdjNVBEdEZBaHZlVkIyRFAyT1NveFRjSnlieEV5cnJTS184eWJmUnhNLXFwVXRLeVAyQjdHOHkzdDFuVDhPelVBS0FTOS1BVzM5dHU3Z3oxTUY0dy1iMnc",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797401648.0
-    },
-    {
-        "id": "5cd743d419",
-        "title_fa": "تلبانی از کشاندن کردهای عراقی به جنگ ایران هشدار می‌دهد",
-        "title_en": "Talabani warns against drawing Iraqi Kurds into Iran conflict",
-        "summary": [
-            "تلبانی می‌گوید دخالت کردهای عراقی در مناقشه ایران می‌تواند به گسترش درگیری منجر شود",
-            "او خواستار حفظ بی‌طرفی کردها و جلوگیری از تبدیل منطقه به میدان جنگ است"
-        ],
-        "impact": "اگر کردها درگیر شوند، می‌تواند خطوط جبهه‌های منطقه را پیچیده و خطرات امنیتی را بالا ببرد",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Middle East Online",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1FTdFRlN3l5REFGdFdZcjdLNllRMkkwYTlEa1h0MjNkQTZQX1NEd19pdExJUWNGNDJhbzY5dUE0NHRYQ2lJSU1SeGEzb2Q3NDYyV29DcVRybzlLZU9IMXdTNmwwZmxjTXlVYk9VSmU3NldscUd1SFlJUHFLRnFLMG0tcG9OaS1SU2VTM2pyRU45UVlx?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1FTdFRlN3l5REFGdFdZcjdLNllRMkkwYTlEa1h0MjNkQTZQX1NEd19pdExJUWNGNDJhbzY5dUE0NHRYQ2lJSU1SeGEzb2Q3NDYyV29DcVRybzlLZU9IMXdTNmwwZmxjTXlVYk9VSmU3NldscUd1SFlJUHFLRnFLMG0tcG9OaS1SU2VTM2pyRU45UVlx",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797400223.0
-    },
-    {
-        "id": "3f359a6b5a",
-        "title_fa": "ایران گام‌های عملی برای شکستن تحریم‌های آمریکا می‌گیرد",
-        "title_en": "Iran Taking Concrete Steps to Break US Blockade, Still Open to Talks",
-        "summary": [
-            "دولت ایران برنامه‌های عملی برای عبور از تحریم‌های دریایی آمریکا اجرا می‌کند، از جمله استفاده از ناوگان غیرمستقیم",
-            "در عین حال دیپلماسی باز باقی می‌ماند و ایران آماده مذاکرات برای کاهش تنش‌هاست"
-        ],
-        "impact": "شکستن تحریم‌ها می‌تواند جریان نفت ایرانی را به‌صورت مستقیم به بازارهای جهانی بازگرداند",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "ASHARQ AL-AWSAT English",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVNEX0dNT01EMFEza093YjZzdng3T3Y1bVBHTnVfMENvZXJpTF9SNnRHN21yZ05yY3ljdmlIZkx4MTJQN1B4UENFUnMwck1qRXR3d3d3b1RkRjVUdDBvOGhPQnN6b0dZWG1BaGgyWUdzOEdUX3doalZlNHFNd1pBS3hZUWdwVXZFTnNrSUl2T2MzTlRsSjZZblQ5akFxZThwM0ZyWA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVNEX0dNT01EMFEza093YjZzdng3T3Y1bVBHTnVfMENvZXJpTF9SNnRHN21yZ05yY3ljdmlIZkx4MTJQN1B4UENFUnMwck1qRXR3d3d3b1RkRjVUdDBvOGhPQnN6b0dZWG1BaGgyWUdzOEdUX3doalZlNHFNd1pBS3hZUWdwVXZFTnNrSUl2T2MzTlRsSjZZblQ5akFxZThwM0ZyWA",
-        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797399467.0
     }
 ]
