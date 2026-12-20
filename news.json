@@ -1,5 +1,78 @@
 [
     {
+        "id": "715b013657",
+        "title_fa": "مالزی با تهدیدهای سایبری رو به رشد مواجه است",
+        "title_en": "Malaysia faces growing cyber threats. Cyber defence alone is not enough",
+        "summary": [
+            "حملات سایبری دیگر هشدار نیستند؛ نیاز به استراتژی ملی دارد",
+            "دو ستون اصلی استراتژی پیشنهادی: تاب‌آوری و توان عملیاتی"
+        ],
+        "impact": "بدون برنامه ملی، زیرساخت‌های حیاتی مالزی در معرض نفوذ مداوم می‌مانند",
+        "tag": "سایبری",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "SoyaCincau on MSN",
+        "url": "https://www.msn.com/en-my/lifestyle/other/malaysia-faces-growing-cyber-threats-cyber-defence-alone-is-not-enough/ar-AA2jXqbd?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-my/lifestyle/other/malaysia-faces-growing-cyber-threats-cyber-defence-alone-is-not-enough/ar-AA2jXqbd",
+        "image": "https://www.bing.com/th?id=ONUT.yOBHizjkIfAqCMWQqNt9ww",
+        "timestamp": 1797744339.1164896
+    },
+    {
+        "id": "5474935e1f",
+        "title_fa": "سنا آمریکا برنامه تحقیق درباره جنگ ایران ترامپ را اعلام کرد",
+        "title_en": "US Senate plans inquiry into Trump's Iran war; Israel faces greater scrutiny",
+        "summary": [
+            "کمیته جدید سنا قصد بررسی تصمیمات نظامی ترامپ در قبال ایران دارد",
+            "این بررسی می‌تواند فشار بین‌المللی بر ایالات متحده برای شفاف‌سازی سیاست‌های جنگی را افزایش دهد",
+            "ایران و اسرائیل تحت نظارت بیشتری قرار می‌گیرند"
+        ],
+        "impact": "نتایج ممکن است منجر به تغییر یا محدودسازی اقدام‌ها نظامی آینده آمریکا در خاورمیانه شود",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": -0.1,
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xSF95ZDgwc2JPMkk2dDdTU0J3cUQxdHAyR05QSHdxZGMxM0tnekxwYUhBTF9OaEZRLWhPMGJ6dnZKNHBseC1lUjdUS0tSN3I0dXpQOF93?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xSF95ZDgwc2JPMkk2dDdTU0J3cUQxdHAyR05QSHdxZGMxM0tnekxwYUhBTF9OaEZRLWhPMGJ6dnZKNHBseC1lUjdUS0tSN3I0dXpQOF93",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797738031.0
+    },
+    {
+        "id": "6d201e6ec4",
+        "title_fa": "رئیس جدید کمیته سنا به جنگ ایران نگاه می‌کند",
+        "title_en": "Incoming Senate committee chair sets his sights on Iran war",
+        "summary": [
+            "Incoming Senate committee chair sets his sights on Iran war Israel National News"
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "Israel National News",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hNFZpbTRjeEs1bFJNS25tZlNaUzBFR1dXNGZuOENudjl2UFhFN2Q3cmdtaGxCRWVsZUh3RTBNTkVTUWFsNXhXUVZYSW9Udld3SFdCQlJBbkREUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hNFZpbTRjeEs1bFJNS25tZlNaUzBFR1dXNGZuOENudjl2UFhFN2Q3cmdtaGxCRWVsZUh3RTBNTkVTUWFsNXhXUVZYSW9Udld3SFdCQlJBbkREUQ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797734355.0
+    },
+    {
+        "id": "a4d9d90dbf",
+        "title_fa": "هکرهای مرتبط با ایران به اسرائیل نرم‌افزار مخرب UEFI می‌فرستند",
+        "title_en": "Iran-Linked Hackers Target Israel With UEFI Wiper",
+        "summary": [
+            "نرم‌افزار مخرب می‌تواند بوت‌فریم‌ویر را پاک کرده و سیستم‌ها را غیرقابل استفاده کند",
+            "هدف‌گیری از زیرساخت‌های حیاتی اسرائیل نشان‌دهنده ارتقای توان سایبری است",
+            "هکرها به‌نظر می‌رسد از روش‌های حذف دائمی برای ایجاد اختلال طولانی‌مدت استفاده می‌کنند"
+        ],
+        "impact": "اگر موفق شوند، اختلال گسترده در سامانه‌های نظامی و مدنی اسرائیل رخ خواهد داد",
+        "tag": "سایبری",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "BankInfoSecurity",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWWgyZFR0dllFTG02ZEN4aGt3cFNnekktWVdJT3FhRDI1eW9sOW12SUhidlRoa2ZWcEZSWTNPTmpQMzlsRkFCUzd2SFEtb2w3clMyUFY4RTRrR295UjVhS2dEZVZnbWRBUjk3U25vbWN3aFRoOEM5R01WbU9VMGg2MlNsRUtzUHowdVJqQ0l3?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWWgyZFR0dllFTG02ZEN4aGt3cFNnekktWVdJT3FhRDI1eW9sOW12SUhidlRoa2ZWcEZSWTNPTmpQMzlsRkFCUzd2SFEtb2w3clMyUFY4RTRrR295UjVhS2dEZVZnbWRBUjk3U25vbWN3aFRoOEM5R01WbU9VMGg2MlNsRUtzUHowdVJqQ0l3",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797732503.0
+    },
+    {
         "id": "2771461a69",
         "title_fa": "کایا کالاس در نشست شورای امور خارجه اظهار نظر کرد",
         "title_en": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival",
@@ -164,6 +237,25 @@
         "timestamp": 1797711415.0
     },
     {
+        "id": "27803d25b3",
+        "title_fa": "ارتش لبنان برای جلوگیری از خونریزی پیش از تجمع حزب‌الله آماده است",
+        "title_en": "Lebanese army seeks to avoid bloodshed ahead of Iran-backed Hezbollah rally",
+        "summary": [
+            "وزیر اطلاعات لبنان تأکید کرد که نیروهای امنیتی به اجتناب از درگیری می‌پردازند",
+            "تقویت امنیت در بیروت پیش از تجمع در میدان رئاد السولح",
+            "حزب‌الله برنامه‌ریزی برای پخش سخنرانی نایم قاسم و انتقال حامیان از خارج شهر دارد"
+        ],
+        "impact": "اگر تنش‌ها به درگیری تبدیل شود، خطر گسترش ناآرامی در کل منطقه افزایش می‌یابد",
+        "tag": "لبنان",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612207384",
+        "clean_url": "https://www.iranintl.com/en/202612207384",
+        "image": "http://www.bing.com/th?id=ONUT.8hYjRkX9M8ItzhEja5AW5g&pid=News",
+        "timestamp": 1797707880.0
+    },
+    {
         "id": "1eecb4d47e",
         "title_fa": "ایران دامنهٔ حملات خود را در خلیج فارس گسترش داد",
         "title_en": "Embattled Iran expands range of strikes in Gulf",
@@ -259,6 +351,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797697304.0
+    },
+    {
+        "id": "8104abd869",
+        "title_fa": "ایران حملات به کشتی‌های تجاری در تنگه هرمز را تشدید کرد",
+        "title_en": "Report: Iran escalates attacks on commercial ships as talks stall",
+        "summary": [
+            "۱۴ کشتی از یکشنبه تا امروز هدف حملات شدند",
+            "حملات شامل ناوگان چینی و کشتی‌های سعی‌کننده دور زدن محاصره آمریکا است",
+            "آمار حملات: ۳۷ در اکتبر، ۳۳ در نوامبر، ۲۳ از اوایل دسامبر"
+        ],
+        "impact": "تجارت دریایی در خلیج فارس با خطر جدی مواجه شده و هزینه‌های حمل و نقل افزایش می‌یابد",
+        "tag": "دریایی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Israel National News",
+        "url": "https://www.israelnationalnews.com/news/439064",
+        "clean_url": "https://www.israelnationalnews.com/news/439064",
+        "image": "http://www.bing.com/th?id=ONUT.UWqef8EPbhG7lrJOxkU0ag&pid=News",
+        "timestamp": 1797696000.0
     },
     {
         "id": "3a7ae0a7ec",
@@ -5534,117 +5645,6 @@
         "url": "https://www.msn.com/en-us/news/other/trump-shows-off-doral-resort-as-g20-leaders-raise-global-concerns/ar-AA2jy0UQ?ocid=BingNewsVerp",
         "clean_url": "https://www.msn.com/en-us/news/other/trump-shows-off-doral-resort-as-g20-leaders-raise-global-concerns/ar-AA2jy0UQ",
         "image": "https://www.bing.com/th?id=ONUT.YbTXVi2f2Xb_GG49a3scbg",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "b78a503bbd",
-        "title_fa": "ایران به جبههٔ آفریقا می‌پیوندد",
-        "title_en": "Iran courts Africa’s military juntas, thanks them for support against Israel and US",
-        "summary": [
-            "وزیر خارجه ایران با مقامات نظامی مالی، بورکینافاسو و نیجر دیدار کرد",
-            "تهدیدهای آمریکا و اسرائیل را «تهاجم غیرقانونی» نامید و از حمایت‌های ساهل تشکر کرد",
-            "تقویت روابط اقتصادی با این کشورها می‌تواند دسترسی ایران به منابع طبیعی را گسترش دهد"
-        ],
-        "impact": "ایران می‌تواند از طریق تجارت با جبههٔ ساهل، تحریم‌های مالی را تا حدی دور بزند",
-        "tag": "دیپلوماسی",
-        "urgency": 5,
-        "sentiment": 0.4,
-        "source": "ynetnews",
-        "url": "https://www.ynetnews.com/article/bkuoycclqe",
-        "clean_url": "https://www.ynetnews.com/article/bkuoycclqe",
-        "image": "https://www.bing.com/th?id=ONUT.om_AZ5eyRTwfEnIm4wMtEQ",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "eab54e2ac5",
-        "title_fa": "ایران ادعا می‌کند پهپادهای Red Dragon آمریکا را ربوده",
-        "title_en": "Iran beweert Amerikaanse Red Dragon-drones te hebben gekaapt waarin de Verenigde Staten recent miljoenen dollars investeerden",
-        "summary": [
-            "سپاه پاسداران می‌گوید توانسته است پهپادهای پیشرفتهٔ آمریکایی را به‌دست آورد",
-            "این ادعا می‌تواند نشانگر پیشرفت توانایی‌های الکترونیکی ایران باشد",
-            "واکنش واشنگتن هنوز رسمی نیست؛ اما احتمال پاسخ نظامی بالا است"
-        ],
-        "impact": "اگر ادعا صحت داشته باشد، فشارهای نظامی و اقتصادی آمریکا بر ایران شدت می‌گیرد",
-        "tag": "پهپاد",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Business AM on MSN",
-        "url": "https://www.msn.com/nl-be/technologie/luchtvaart/iran-beweert-amerikaanse-red-dragon-drones-te-hebben-gekaapt-waarin-de-verenigde-staten-recent-miljoenen-dollars-investeerden/ar-AA2jBhfU?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/nl-be/technologie/luchtvaart/iran-beweert-amerikaanse-red-dragon-drones-te-hebben-gekaapt-waarin-de-verenigde-staten-recent-miljoenen-dollars-investeerden/ar-AA2jBhfU",
-        "image": "https://www.bing.com/th?id=ONUT.wX9lcGyMHUHKRko9aXfq0g",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "3ec0e046e5",
-        "title_fa": "ترامپ انرژی و هوش مصنوعی را در G20 پیش می‌برد",
-        "title_en": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
-        "summary": [
-            "ترامپ قصد دارد رهبران را به افزایش تولید انرژی و سرمایه‌گذاری در هوش مصنوعی تشویق کند",
-            "این پیام می‌تواند به‌عنوان فشار برای رفع کمبود انرژی در کشورهای عضو عمل کند"
-        ],
-        "impact": "تاکید بر انرژی و AI ممکن است سرمایه‌گذاری‌های جدید را به سمت این حوزه‌ها جذب کند",
-        "tag": "انرژی",
-        "urgency": 3,
-        "sentiment": 0.2,
-        "source": "The Mercury News",
-        "url": "https://www.mercurynews.com/2026/12/15/trump-g20-summit-ai/",
-        "clean_url": "https://www.mercurynews.com/2026/12/15/trump-g20-summit-ai",
-        "image": "https://www.bing.com/th?id=ONUT.tTV012ec7062E9d6pVwIgQ",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "a1937cfcc3",
-        "title_fa": "پیش‌بینی رشد ۷٫۱٪ اقتصاد خلیج در ۲۰۲۷",
-        "title_en": "GCC economy forecast to grow 7.1% in 2027",
-        "summary": [
-            "سازمان ICAEW پیش‌بینی می‌کند اقتصادهای خلیج فارس پس از رکود ۴٫۱٪ امسال، سال ۲۰۲۷ رشد ۷٫۱٪ داشته باشد",
-            "بهبود رشد می‌تواند به‌دلیل افزایش سرمایه‌گذاری در انرژی و زیرساخت‌ها باشد"
-        ],
-        "impact": "رشد مثبت می‌تواند جذب سرمایه‌های خارجی و کاهش بیکاری را تسریع کند",
-        "tag": "اقتصاد",
-        "urgency": 2,
-        "sentiment": 0.5,
-        "source": "bne IntelliNews on MSN",
-        "url": "https://www.msn.com/en-us/news/other/gcc-economy-forecast-to-grow-71-in-2027/ar-AA2jBwUL?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-us/news/other/gcc-economy-forecast-to-grow-71-in-2027/ar-AA2jBwUL",
-        "image": "https://www.bing.com/th?id=ONUT.GyjXI0caPS0WA35dWNBHlw",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "0fce329f8b",
-        "title_fa": "صفحه‌های اول روزنامه‌های سه‌شنبه",
-        "title_en": "Tuesday's newspaper front pages",
-        "summary": [
-            "لینک ارائه‌شده خطا دارد و محتوای متنی قابل دسترسی نیست",
-            "به‌دلیل عدم وجود اطلاعات، تحلیل‌گران نمی‌توانند وضعیت را ارزیابی کنند"
-        ],
-        "impact": "اطلاعات محدود، ارزیابی خطرات و فرصت‌ها دشوار می‌شود",
-        "tag": "اطلاع‌رسانی",
-        "urgency": 1,
-        "sentiment": 0.0,
-        "source": "Sky",
-        "url": "https://news.sky.com/story/thursdays-newspaper-front-pages-12427754",
-        "clean_url": "https://news.sky.com/story/thursdays-newspaper-front-pages-12427754",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797254586.0
-    },
-    {
-        "id": "5e14504bf8",
-        "title_fa": "جنگ‌پهپادی در ۲۵٪ کشورها در ۲۰۲۶",
-        "title_en": "Drone warfare hit a quarter of countries worldwide in 2026",
-        "summary": [
-            "استفاده از پهپادها در سال ۲۰۲۶ ۸۶٪ رشد کرد و به یک‌چهارم کشورها رسید",
-            "افزایش چشمگیر پهپادها تهدید جدیدی برای دفاع هوایی ملی‌ها ایجاد می‌کند",
-            "رقابت فناوری‌های بدون‌پایدار می‌تواند تعادل نظامی منطقه‌ای را دگرگون سازد"
-        ],
-        "impact": "کشورها مجبور به تقویت سامانه‌های ضدپهپاد می‌شوند و هزینه‌های دفاعی بالا می‌رود",
-        "tag": "دروپ",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Amazon S3 on MSN",
-        "url": "https://www.msn.com/en-gb/news/other/drone-warfare-hit-a-quarter-of-countries-worldwide-in-2026/vi-AA2jALAV?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-gb/news/other/drone-warfare-hit-a-quarter-of-countries-worldwide-in-2026/vi-AA2jALAV",
-        "image": "https://www.bing.com/th?id=ONUT.OD1NuwRhzVRa4HRM2MRuoQ",
         "timestamp": 1797254586.0
     }
 ]
