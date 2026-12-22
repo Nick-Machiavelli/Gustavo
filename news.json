@@ -1,5 +1,24 @@
 [
     {
+        "id": "896a774042",
+        "title_fa": "چکی: جهان در عطف؛ جنگ خلیج قیمت‌ها را بالا برد",
+        "title_en": "Czech analyst Bříza: world at a historic turning point, Iran, prices",
+        "summary": [
+            "قیمت‌های انرژی پس از جنگ خلیج به‌طور تاریخی بالا رفته‌اند",
+            "این فشار اقتصادی بر کشورهای اروپایی، به‌ویژه چک، را تشدید می‌کند",
+            "تحلیل‌گر جهان را در نقطه عطفی می‌داند که انرژی و ژئوپلیتیک به‌هم می‌پیوندند"
+        ],
+        "impact": "قیمت‌های گاز و نفت می‌توانند تورم و سیاست‌های انرژی را در اروپا تحت فشار قرار دهند",
+        "tag": "اقتصاد",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "Around Prague",
+        "url": "https://aroundprague.cz/en/news/world/analyst-briza-the-world-is-at-a-historic-turning-point-and-czechia-felt-it-in",
+        "clean_url": "https://aroundprague.cz/en/news/world/analyst-briza-the-world-is-at-a-historic-turning-point-and-czechia-felt-it-in",
+        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797963343.8470042
+    },
+    {
         "id": "96c1729ac6",
         "title_fa": "ایزنکووت و ترامپ: مسیر جدید سیاست اسرائیل",
         "title_en": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
@@ -146,6 +165,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nN1JlejllWjRlV0ExZ182TjBIbFZramRvQm1TcU5PQnRjY3hVV2poUmI1ZWtzU1BrSTlIT3p3ekw1TVdTTi1MTlk3cXJGeXZsME5xU003MjlrRWY1SF9ET3NrMFU0WTkyMjNyOGtn",
         "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797929903.0
+    },
+    {
+        "id": "81e139d323",
+        "title_fa": "ایزینکوت به ترامپ می‌گوید: تغییر مسیر از سرنگونی ایران",
+        "title_en": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+        "summary": [
+            "ایزینکوت می‌خواهد ترامپ از هدف سرنگونی ایران صرف‌نظر کند و تمرکز را بر جلوگیری از برنامه هسته‌ای بگذارد",
+            "درخواست تمدید ۵ ساله کمک نظامی ۳.۸ میلیارد دلاری آمریکا به اسرائیل مطرح شد",
+            "این تغییر می‌تواند روابط آمریکا‑اسرائیل‑ایران را به‌سوی دیپلماسی محدودتر سوق دهد"
+        ],
+        "impact": "ممکن است فشار نظامی بر ایران کاهش یابد و مذاکرات هسته‌ای تسریع شود",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": 0.3,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/eisenkot-pivot-iran-regime-change-153039990.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-pivot-iran-regime-change-153039990.html",
+        "image": "http://www.bing.com/th?id=ONUT.vpu1ytvjcbhdqmJrkpPcRw&pid=News",
+        "timestamp": 1797924600.0
     },
     {
         "id": "a61e3c11a8",
@@ -740,6 +778,25 @@
         "clean_url": "https://da.azadiradio.com/z/1090",
         "image": "https://da.azadiradio.com/Content/responsive/RFE/prs-AF/img/top_logo_news.png",
         "timestamp": 1797877500.0
+    },
+    {
+        "id": "285c9ef736",
+        "title_fa": "کشتار ۱۷ نفر در سنا؛ حوثی‌ها و عربستان متهم",
+        "title_en": "Houthis and Yemen government trade blame after strike kills 17",
+        "summary": [
+            "هر دو طرف حمله را به دیگری نسبت می‌دهند؛ جنگ اطلاعاتی تشدید می‌شود",
+            "هدف یک کمپ غیرنظامی بود؛ کشته شدن کودکان فشار بین‌المللی بر عربستان را بالا می‌برد",
+            "ممکن است حملات هوایی سعودی در سنا ادامه یابد"
+        ],
+        "impact": "احتمال تشدید حملات هوایی سعودی و افزایش فشار دیپلماتیک بر عربستان",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.9,
+        "source": "BBC",
+        "url": "https://www.bbc.com/news/articles/crz99pyd2xn3o",
+        "clean_url": "https://www.bbc.com/news/articles/crz99pyd2xn3o",
+        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+        "timestamp": 1797876937.0
     },
     {
         "id": "85ea321736",
@@ -1383,6 +1440,25 @@
         "clean_url": "https://www.msn.com/en-us/news/other/eisenkot-s-first-american-litmus-test/ar-AA2k1kAt",
         "image": "https://www.bing.com/th?id=ONUT.NOyCxS4Khw3aEi6TFCZwXA",
         "timestamp": 1797839566.735316
+    },
+    {
+        "id": "7cf807e5fd",
+        "title_fa": "رضایی: یک میلیون بشکه نفت روزانه به پالایشگاه‌های کوچک",
+        "title_en": "Iranian death toll in Iraq car explosion rises to three",
+        "summary": [
+            "رضایی پیشنهاد می‌کند یک میلیون بشکه نفت روزانه به بیش از ۱۵۰ پالایشگاه کوچک منتقل شود",
+            "اکثر این پالایشگاه‌ها توان پردازش نفت خام را ندارند؛ نیاز به تجهیزات پیشرفته دارند",
+            "اجرای این طرح ممکن است بازار داخلی را پر کند اما از نظر فنی ناممکن است"
+        ],
+        "impact": "اگر اجرا شود، ممکن است به کاهش صادرات نفت و نوسان قیمت‌های جهانی منجر شود",
+        "tag": "نفت",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612217769",
+        "clean_url": "https://www.iranintl.com/en/202612217769",
+        "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
+        "timestamp": 1797838800.0
     },
     {
         "id": "45c6256056",
@@ -5527,80 +5603,5 @@
         "clean_url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
         "image": "http://www.bing.com/th?id=ONUT.4xXinxjhIhulFYVX3BK5FQ&pid=News",
         "timestamp": 1797580140.0
-    },
-    {
-        "id": "ecd03f3aa0",
-        "title_fa": "جنگ ایران بحران خلیج را تشدید می‌کند",
-        "title_en": "Iran war deepens regional crisis as Gulf tensions and economic pressure mount",
-        "summary": [
-            "جنگ مداوم ایران با گروه‌های شبه‌نظامی خلیج، تنش‌های منطقه‌ای را تشدید کرده",
-            "فشار اقتصادی و نظامی بر خلیج، مسیرهای نفتی را در معرض خطر قرار می‌دهد",
-            "این بحران می‌تواند نوسان قیمت نفت جهانی را افزایش دهد"
-        ],
-        "impact": "بحران خلیج خطر نوسان شدید قیمت نفت و کاهش تدارکات نظامی را به همراه دارد",
-        "tag": "خلیج",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JMmExbVNITWtWQ2IyeldhSjVUYXJrVTJIbFBBblpXYkpKd2dnV1ZobDZXVjlmSmdFT0pr?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JMmExbVNITWtWQ2IyeldhSjVUYXJrVTJIbFBBblpXYkpKd2dnV1ZobDZXVjlmSmdFT0pr",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797578160.0
-    },
-    {
-        "id": "a9e4e50ae5",
-        "title_fa": "خبرهای کوتاه نصر ایران در ۱۸ دسامبر ۲۰۲۶",
-        "title_en": "Iran News in Brief – December 18, 2026 - National Council of Resistance of Iran",
-        "summary": [
-            "سازمان مقاومت ایران خلاصه‌ای از تحولات داخلی و بین‌المللی منتشر کرد",
-            "در گزارش به سرکوب‌های اخیر و فراخوان به اعتراضات مسالمت‌آمیز اشاره شد",
-            "اطلاع‌رسانی هدفمند برای جلب حمایت جهانی از مخالفان داخلی است"
-        ],
-        "impact": "افزایش آگاهی عمومی و فشار بین‌المللی بر رژیم می‌تواند به تقویت جنبش اپوزیسیون کمک کند",
-        "tag": "اپوزیسیون",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "National Council of Resistance of Iran - NCRI",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fUnhfT05IX004aEgwMzlHWk81X3duTFdZLXVjRHlmSlo1Y28zYmpvenBQZm5YNlJ5c0JrTUdObm5jdWhmcmM1RkN0M29yVThDRXVlYlR5RTY1Z0hxb1hHS1hVTmk2RGVsT1NFNVU2TDZwaHhMVVdscQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fUnhfT05IX004aEgwMzlHWk81X3duTFdZLXVjRHlmSlo1Y28zYmpvenBQZm5YNlJ5c0JrTUdObm5jdWhmcmM1RkN0M29yVThDRXVlYlR5RTY1Z0hxb1hHS1hVTmk2RGVsT1NFNVU2TDZwaHhMVVdscQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797576196.0
-    },
-    {
-        "id": "6181d9ce20",
-        "title_fa": "ترامپ تهدید به خروج نیروها از کره‌جنوبی می‌کند",
-        "title_en": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-        "summary": [
-            "ترامپ می‌گوید برای فشار بر تجارت با سئول، می‌تواند نیروها را عقب بکشد",
-            "این فشار نشان می‌دهد تمایل او به استفاده از ابزار نظامی برای مذاکرات تجاری است"
-        ],
-        "impact": "ممکن است فشار بر کره‌جنوبی باعث تجدید مذاکرات تجاری و تغییر استراتژی نظامی آمریکا شود",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "CNBCTV18",
-        "url": "https://www.cnbctv18.com/world/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea-20057406.htm",
-        "clean_url": "https://www.cnbctv18.com/world/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea-20057406.htm",
-        "image": "https://www.bing.com/th?id=ONUT.iWTFRTlScZ5UJe1jz_LC4w",
-        "timestamp": 1797572227.0
-    },
-    {
-        "id": "af606b6c49",
-        "title_fa": "تحلیل‌گران: رفع تحریم‌ها کافی نیست",
-        "title_en": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn",
-        "summary": [
-            "بازگشت به بازارهای بین‌المللی و درآمد نفتی برای ایران ضروری است",
-            "اما بدون اصلاحات ساختاری داخلی، اقتصاد ایران به‌سختی می‌تواند ریکاوری کند",
-            "مسدودسازی ناوگان تجاری توسط بلاکاد، فشارهای جدیدی به تولید داخلی وارد می‌کند"
-        ],
-        "impact": "نیاز به ترکیب سیاست‌های خارجی و اصلاحات داخلی برای جلوگیری از رکود عمیق",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612197497",
-        "clean_url": "https://www.iranintl.com/en/202612197497",
-        "image": "https://www.bing.com/th?id=ONUT.oHvTOYcQxzHYvZo6eAKmZA",
-        "timestamp": 1797572227.0
     }
 ]
