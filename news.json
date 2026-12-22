@@ -1,5 +1,45 @@
 [
     {
+        "id": "b3e988f36e",
+        "title_fa": "ترامپ با نخست‌وزیر جدید اسرائیل در مار‑آ‑لاگو ملاقات می‌کند",
+        "title_en": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza",
+        "summary": [
+            "ترامپ قصد دارد با گادی آیزنکوت روابط را پس از انتخابات اسرائیل بازنگری کند.",
+            "موضوعات کلیدی شامل ایران، غزه و کمک‌های نظامی سالانه ۳.۸ میلیارد دلاری است.",
+            "نشست می‌تواند فشار دیپلماتیک بر ایران را تقویت یا کاهش دهد.",
+            "حضور رهبر جدید اسرائیل نشان‌دهنده تغییر موضع نسبت به عملیات نظامی علیه ایران است."
+        ],
+        "impact": "ممکن است مذاکرات هسته‌ای ایران تحت فشار آمریکا و اسرائیل بازگشایی شود",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Reuters",
+        "url": "https://www.msn.com/en-us/news/other/trump-israels-new-leader-to-test-ties-in-first-talks-on-iran-gaza/ar-AA2k94MN",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-israels-new-leader-to-test-ties-in-first-talks-on-iran-gaza/ar-AA2k94MN",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8QTG.img?w=768&h=512&m=6&x=287&y=103&s=503&d=143",
+        "timestamp": 1797970209.0
+    },
+    {
+        "id": "10cf9d8aea",
+        "title_fa": "ترامپ دربارهٔ تغییر رژیم ایران ابراز تردید می‌کند",
+        "title_en": "Trump casts doubt on prospects for regime change in Iran",
+        "summary": [
+            "ترامپ می‌گوید حذف رهبران ایران لزوماً به رهبری معتدل منجر نمی‌شود.",
+            "او به‌جای «تغییر رژیم» یک «دولت جدید» نامشخص اشاره کرد.",
+            "این بیانیه نشان می‌دهد حمایت او از تغییر نظام در حال تضعیف است.",
+            "احتمال ادامه تنش‌های نظامی بدون برنامه‌ریزی سیاسی واضح افزایش می‌یابد."
+        ],
+        "impact": "کاهش اطمینان بین‌المللی به برنامه‌های تغییر رژیم آمریکا",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612225013",
+        "clean_url": "https://www.iranintl.com/en/202612225013",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/039ecd8fdee5f5811fae52381e5c1f93c4286a45-1280x853.png?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797967020.0
+    },
+    {
         "id": "896a774042",
         "title_fa": "چکی: جهان در عطف؛ جنگ خلیج قیمت‌ها را بالا برد",
         "title_en": "Czech analyst Bříza: world at a historic turning point, Iran, prices",
@@ -17,6 +57,46 @@
         "clean_url": "https://aroundprague.cz/en/news/world/analyst-briza-the-world-is-at-a-historic-turning-point-and-czechia-felt-it-in",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797963343.8470042
+    },
+    {
+        "id": "d1fcd87529",
+        "title_fa": "استراتژی جدید آمریکا‑اسرائیل: ترور هدف‌ها ایران را تضعیف می‌کند",
+        "title_en": "US-Israel shift to assassinations would put Iran at disadvantage",
+        "summary": [
+            "مقاله می‌گوید تمرکز آمریکا‑اسرائیل بر ترور هدف‌ها، ایران را در موقعیت نامساعد می‌گذارد.",
+            "این استراتژی می‌تواند واکنش‌های تلافی‌جویانه و تشدید تنش‌های منطقه‌ای را به دنبال داشته باشد.",
+            "حذف افراد کلیدی ممکن است به جای کاهش تهدید، رادیکالیزه‌سازی را تقویت کند.",
+            "چنین رویکردی ریسک‌های اطلاعاتی و قانونی بالایی دارد."
+        ],
+        "impact": "احتمال افزایش عملیات مخفیانه و واکنش‌های تلافی‌جویانه ایران",
+        "tag": "اطلاعات",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Responsible Statecraft",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qTDZJYXF1SzAzVHJpVjRzNzNKZ0o5NWsya1F0eUJ1d2R6OXdvOTJNNkR0a3NwcFExRkRtX3lHNUttc215ZFRPdmgyQkFTaUNIM1E0cjJRc2FkWFc5NFl1Q3hSN3ZWRG5qUGU3Q2tmZHk?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qTDZJYXF1SzAzVHJpVjRzNzNKZ0o5NWsya1F0eUJ1d2R6OXdvOTJNNkR0a3NwcFExRkRtX3lHNUttc215ZFRPdmgyQkFTaUNIM1E0cjJRc2FkWFc5NFl1Q3hSN3ZWRG5qUGU3Q2tmZHk",
+        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797963331.0
+    },
+    {
+        "id": "81af66b3ad",
+        "title_fa": "اسرائیل و آمریکا برنامهٔ حمله به ایران را بررسی می‌کنند",
+        "title_en": "Israel, US may decide on Iran strike plan after scientist killing, officials say",
+        "summary": [
+            "پس از کشته شدن یک دانشمند هسته‌ای، اسرائیل و آمریکا به بررسی برنامهٔ حمله به ایران می‌پردازند.",
+            "این خبر نشان می‌دهد احتمال عملیات نظامی پیش‌دستی در آینده نزدیک افزایش یافته است.",
+            "هدف ممکن است نابودی زیرساخت‌های هسته‌ای یا رهبری نظامی باشد.",
+            "چنین تصمیمی می‌تواند واکنش‌های شدید بین‌المللی و تحریم‌های جدید را به دنبال داشته باشد."
+        ],
+        "impact": "افزایش خطر حمله نظامی مستقیم به ایران و تشدید تنش‌های خاورمیانه",
+        "tag": "حمله",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NaWtTbklITk1uZ3FHSDFLYkxQSHVuSlFxelA2MWxmSmV1QmtqeTFKdnMxX0Y0NXcwQWpXbkl4QlI5WU9fd3diUmF1MWRIek9QRDhDOHlyVVlaZFFPQy03Q0RPS010VFBxZXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NaWtTbklITk1uZ3FHSDFLYkxQSHVuSlFxelA2MWxmSmV1QmtqeTFKdnMxX0Y0NXcwQWpXbkl4QlI5WU9fd3diUmF1MWRIek9QRDhDOHlyVVlaZFFPQy03Q0RPS010VFBxZXc",
+        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797962343.0
     },
     {
         "id": "96c1729ac6",
@@ -53,6 +133,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3VFMVREREVsWUdvUUhHSzlnOHJ4QWY5T0lmTGxybHMtUktmbkJNSE4yYmpYdWI0cFAtRlduWmIyLUFHajdEbkNTQTdVNXU3NGZDbUxHa2Zzd1lWWHRjNE5VUERWckItNHN0SWhUbzdPTk54VzN0V3BLbVJCbkhycmpZVVc4Q19ubzE1aXRla0xVN2FxRFdoanU3bWF1VmI0Z21ha01n0gGrAUFVX3lxTE0zc2ZMT2VBMnA2MzdQYV9pUm1uc0ZCcER6QW1WTEk1VjZOelVxU3R4b01ZUHpyLWN2Yzh5LWlBdVJkZmJZdkc3cGRMUzc5cW9ZYmVQdHkyZVhoZEQtRFViV1FKM1pJTGU4VUZHbFZ0WVJra0E5RU1LUWNsdHNEeEdydVEyZGl5MFhERm9nMHI2SkFhZ19CUEhra1BGeHh3Z1RIYUlkWno3Zy1JVQ",
         "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797947383.0
+    },
+    {
+        "id": "c8e3bfe8fe",
+        "title_fa": "ترامپ هزینهٔ نظامی آمریکا در اطراف ایران را ۱۸۶ میلیون می‌گوید",
+        "title_en": "Trump says military hanging around Iran despite $186M daily price tag",
+        "summary": [
+            "ترامپ هزینه حضور نظامی آمریکا در اطراف ایران را ۱۸۶ میلیون دلار روزانه اعلام کرد.",
+            "این رقم نشان‌دهنده هزینه سنگین استقرار نیروهای آمریکایی در منطقه است.",
+            "بیان او می‌تواند فشار اقتصادی بر ایران را در کنار هزینه‌های نظامی تقویت کند.",
+            "احتمال ادامه حضور نظامی با هزینه‌های بالا در کوتاه‌مدت بالا است."
+        ],
+        "impact": "هزینه‌های بالای حضور نظامی می‌تواند فشار مالی بر بودجه دفاعی آمریکا را افزایش دهد",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "Newsweek on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-says-military-hanging-around-iran-despite-186m-daily-price-tag/ar-AA2k90kh",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-says-military-hanging-around-iran-despite-186m-daily-price-tag/ar-AA2k90kh",
+        "image": "http://www.bing.com/th?id=ONUT.e9MKX3QHglxreiMIdNsbkA&pid=News",
+        "timestamp": 1797943213.0
     },
     {
         "id": "1b700acf90",
@@ -110,6 +210,26 @@
         "timestamp": 1797935874.0
     },
     {
+        "id": "5f9294409f",
+        "title_fa": "گلدبرگ می‌گوید دموکرات‌ها با بحران ایران مواجه‌اند",
+        "title_en": "Goldberg: Democrats are inheriting an absolute mess in Iran",
+        "summary": [
+            "گلدبرگ می‌گوید دموکرات‌ها با بحران ایران مواجه‌اند و باید از اشتباهات ترامپ دوری کنند.",
+            "او حمایت خود از تغییر رژیم را تأیید می‌کند اما روش‌های ترامپ را نقد می‌کند.",
+            "این دیدگاه می‌تواند فشار سیاسی داخلی آمریکا برای تغییر سیاست ایران را تقویت کند.",
+            "خطر تبدیل مسأله ایران به مسأله حزبی در کنگره وجود دارد."
+        ],
+        "impact": "تقویت جدال حزبی در واشنگتن دربارهٔ سیاست ایران",
+        "tag": "سیاست",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/goldberg-democrats-inheriting-absolute-mess-183000030.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/goldberg-democrats-inheriting-absolute-mess-183000030.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/db157b7189355c8268fc78c967dc8937ca1ff9c3fb50d3932177efd816074f40/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flos_angeles_times_opinion_902%2F6d7fe29b2fa92aa284be11f8545e940e.jpg_up.jpg",
+        "timestamp": 1797935400.0
+    },
+    {
         "id": "049d47d449",
         "title_fa": "ترامپ و ایزینکات: نشست با محور ایران و غزه",
         "title_en": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
@@ -146,6 +266,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8",
         "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797932361.0
+    },
+    {
+        "id": "e69b9c5b8f",
+        "title_fa": "خبر بین‌المللی — ترامپ به meet اسرائیل's new prime minister as ایران, غزه ten",
+        "title_en": "Trump to meet Israel's new prime minister as Iran, Gaza tensions dominate agenda",
+        "summary": [
+            "US President Donald Trump will meet Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate on Tuesday, in a meeting"
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "BizWatchNigeria.Ng",
+        "url": "https://bizwatchnigeria.ng/trump-to-meet-israels-new-prime-minister-as-iran-gaza-tensions-dominate-agenda/",
+        "clean_url": "https://bizwatchnigeria.ng/trump-to-meet-israels-new-prime-minister-as-iran-gaza-tensions-dominate-agenda",
+        "image": "https://bizwatchnigeria.ng/wp-content/uploads/2026/12/Gadi-Eisenkot.jpg",
+        "timestamp": 1797931140.0
     },
     {
         "id": "630d3e6e15",
@@ -555,6 +692,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw",
         "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797896210.0
+    },
+    {
+        "id": "36870baa8f",
+        "title_fa": "تانکر را به مین زد؛ پهپاد آمریکا را نابود کرد",
+        "title_en": "Iran’s army says tanker hits mine, troops down US drone east of Strait of Hormuz",
+        "summary": [
+            "ارتش ایران اعلام کرد یک تانکر در آب‌های هورموز به مین برخورد کرد.",
+            "همان روز نیروی زمینی یک پهپاد MQ‑1 آمریکایی را نابود کرد.",
+            "ایران ادعا می‌کند این اقدام‌ها در پاسخ به تخلفات ناوبری بوده.",
+            "حادثه می‌تواند مسیر حمل‌ونقل نفت را تحت فشار قرار دهد."
+        ],
+        "impact": "افزایش خطر بسته شدن مسیر هورموز و تنگ‌شدن بازار نفت",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.3,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612226056",
+        "clean_url": "https://www.iranintl.com/en/202612226056",
+        "image": "http://www.bing.com/th?id=ONUT.bfwLMSQ4gTLTgwPD_jZf7g&pid=News",
+        "timestamp": 1797894360.0
     },
     {
         "id": "f468fb1078",
@@ -1168,6 +1325,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I",
         "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797859800.0
+    },
+    {
+        "id": "23ab2d213f",
+        "title_fa": "خبر بین‌المللی — ترامپ Media & Technology Group Corp.",
+        "title_en": "Trump Media & Technology Group Corp.",
+        "summary": [
+            "View the latest Trump Media & Technology Group Corp. (DJT) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/djt",
+        "clean_url": "https://www.wsj.com/market-data/stock/djt",
+        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1797857940.0
     },
     {
         "id": "8c99c089b0",
@@ -5435,173 +5609,5 @@
         "clean_url": "https://www.iranintl.com/en/202612182715",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/d13387cb1ffe969da70a5af78cd4399039669e5a-4032x3024.jpg?w=320&h=240&q=90&fit=max&auto=format",
         "timestamp": 1797588840.0
-    },
-    {
-        "id": "a6f19f0004",
-        "title_fa": "هشت تانکر نفتی توسط ایران هدف شدند",
-        "title_en": "Iran hits eight oil tankers in biggest assault since war began",
-        "summary": [
-            "ایران هشت تانکر نفتی را با پهپاد و موشک هدف گرفت",
-            "این بزرگ‌ترین اقدام نظامی علیه کشتی‌های تجاری از آغاز جنگ است",
-            "فشار بر مسیرهای حمل‌ونقل نفت خلیج به شدت افزایش یافت"
-        ],
-        "impact": "کاهش عبور نفت از خلیج، افزایش هزینه‌های حمل‌ونقل و تشدید تنش‌های نظامی",
-        "tag": "نفت",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The Independent on MSN",
-        "url": "https://www.msn.com/en-nz/news/other/iran-hits-eight-oil-tankers-in-biggest-assault-since-war-began/ar-AA2jSnYr",
-        "clean_url": "https://www.msn.com/en-nz/news/other/iran-hits-eight-oil-tankers-in-biggest-assault-since-war-began/ar-AA2jSnYr",
-        "image": "http://www.bing.com/th?id=ONUT.k7-Pxz0DMNEVBm7vsFsV9A&pid=News",
-        "timestamp": 1797586514.0
-    },
-    {
-        "id": "40b50b1769",
-        "title_fa": "ایران حملات خود را به کشتی‌های تجاری گسترش داد",
-        "title_en": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
-        "summary": [
-            "نیروی دریایی ایران به هدف قرار دادن کشتی‌های حامل گاز و حتی دام‌های زنده پرداخته است",
-            "این اقدام‌ها در واکنش به تحریم‌های نفتی و فشارهای بین‌المللی است"
-        ],
-        "impact": "کاهش ترافیک تجاری در خلیج فارس و افزایش هزینه‌های حمل‌ونقل جهانی",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797586290.0
-    },
-    {
-        "id": "d097b6cd22",
-        "title_fa": "بریتانیا کشورهای اروپایی و خلیج‌فارس را علیه ایران می‌پیوندد",
-        "title_en": "Britain rallies European and Gulf powers over Iran conflict",
-        "summary": [
-            "لندن با هدف تحریم‌های سخت‌تر، کشورهای اروپایی و خلیج‌فارس را در مقابل تهدیدات ایران جمع کرد",
-            "بیانیه‌ها بر ضرورت فشار اقتصادی و دیپلماتیک برای مهار برنامه‌های هسته‌ای ایران تأکید دارد",
-            "همکاری نزدیک این کشورها می‌تواند مسیر جدیدی برای ایزوله‌سازی ایران باز کند"
-        ],
-        "impact": "ایجاد ائتلاف گسترده می‌تواند تحریم‌های بین‌المللی را تشدید و اقتصاد ایران را تحت فشار جدی قرار دهد",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Arab Weekly",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczdhM2JPYlBvcHBGMWV3ZjYzTUEtaG1lQWJGTUVvRENKS2dLX1gxdi11NUNZZDhNVXFqYWJ0NFdLR3ZSU1hTZUhLeTNPMmcwZENWWWRTVDF3U1hwc1pReFRqTjR6bFg2UVd3YVc5VUJXVTdBQ1Btand0VW9VVnJiN3FheUl4ZFpCa0RTeTV3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczdhM2JPYlBvcHBGMWV3ZjYzTUEtaG1lQWJGTUVvRENKS2dLX1gxdi11NUNZZDhNVXFqYWJ0NFdLR3ZSU1hTZUhLeTNPMmcwZENWWWRTVDF3U1hwc1pReFRqTjR6bFg2UVd3YVc5VUJXVTdBQ1Btand0VW9VVnJiN3FheUl4ZFpCa0RTeTV3",
-        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797586195.0
-    },
-    {
-        "id": "ada5baa646",
-        "title_fa": "استقرار یو اس اس جورج بوش برای سومین بار برای حمایت از جنگ ایران تمدید شد",
-        "title_en": "USS George Bush deployment extended for the third time to support Iran war",
-        "summary": [
-            "The USS George H.W. Bush is having their deployment extended for a third time. The ship left its home port in Virginia at the end of March."
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "Task & Purpose",
-        "url": "https://taskandpurpose.com/news/uss-george-bush-extended-deployment/",
-        "clean_url": "https://taskandpurpose.com/news/uss-george-bush-extended-deployment",
-        "image": "http://www.bing.com/th?id=ONUT.djZQcm2kWusmHr8zGGPShg&pid=News",
-        "timestamp": 1797586140.0
-    },
-    {
-        "id": "6da5e1cb13",
-        "title_fa": "ادعای دورنمایان دموکرات درباره فروش سلاح ۶ میلیارد دلاری به اسرائیل",
-        "title_en": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-        "summary": [
-            "دموکرات‌های ایالات متحده فروش سلاح‌های گران‌قیمت به اسرائیل را بدون مشورت کنگره محکوم کردند",
-            "سندهای دولتی نشان می‌دهد وزارت خارجه تصمیم به ارسال سلاح‌های تهاجمی گرفته است",
-            "این فروش پیش از تعطیلات و در اوج تنش‌های خاورمیانه انجام می‌شود",
-            "انتقادات می‌تواند مانع تصویب بودجه دفاعی آینده شود"
-        ],
-        "impact": "تحریم‌های احتمالی و فشار سیاسی داخلی آمریکا بر تصمیمات نظامی‌اش افزوده می‌شود",
-        "tag": "سلاح‑اسرائیل",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/white-house-accused-bypassing-congress-074957438.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/white-house-accused-bypassing-congress-074957438.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/59630f97a2081538275fb2199dc94dc10fe78529fbf25330f904fafef9da909b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2F87d7c4a0b0702b6d3055ec5a15b0acc2.jpg_up.jpg",
-        "timestamp": 1797583997.0
-    },
-    {
-        "id": "aba95aa560",
-        "title_fa": "ایران رکورد حمله به تانکرها را شکست",
-        "title_en": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
-        "summary": [
-            "ایران در ۲۴ ساعت هشت تانکر نفتی را هدف قرار داد؛ بیشترین حمله از زمان جنگ آمریکا‑اسرائیل",
-            "این اقدام نشان‌دهنده توان عملیاتی نیروی دریایی ایران و رد ادعای ترامپ است",
-            "احتمال تشدید تنش‌های دریایی خلیج فارس افزایش یافت"
-        ],
-        "impact": "افزایش خطر برای ناوگان تجاری بین‌المللی و فشار بر سیاست‌گذاران آمریکا",
-        "tag": "دریایی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Raw Story on MSN",
-        "url": "https://www.msn.com/en-au/news/news/iran-proves-trump-wrong-by-hitting-new-record-for-shipping-strikes-report/ar-AA2jSlxa",
-        "clean_url": "https://www.msn.com/en-au/news/news/iran-proves-trump-wrong-by-hitting-new-record-for-shipping-strikes-report/ar-AA2jSlxa",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797583438.0
-    },
-    {
-        "id": "3142287877",
-        "title_fa": "اقتصاد ایران ۱۰٫۸٪ کاهش یافت، صادرات ۳۸٫۳٪ افت",
-        "title_en": "Iran just got hit with a new problem: its economy shrank 10.8 percent, exports fell 38.3 percent and seaborne oil shipments have stopped",
-        "summary": [
-            "تولید ناخالص داخلی ایران ۱۰٫۸٪ در شش ماه اول سال کاهش یافت",
-            "صادرات کلی ۳۸٫۳٪ سقوط کرد؛ بخش نفتی به‌خصوص تحت فشار حملات دریایی است",
-            "فعالیت‌های غیرنفتی ۴٪ کاهش یافتند",
-            "کاهش شدید درآمدهای ارزی باعث فشار بر بودجه دولت شد"
-        ],
-        "impact": "دوره سخت اقتصادی برای دولت و مردم؛ توان مالی برای مقابله با تحریم‌ها کم می‌شود",
-        "tag": "اقتصاد",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-economy-shrank-108-percent-exports-fell-383-percent-and-seaborne-oil-shipments-have-stopped/ar-AA2jSdwB",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-economy-shrank-108-percent-exports-fell-383-percent-and-seaborne-oil-shipments-have-stopped/ar-AA2jSdwB",
-        "image": "http://www.bing.com/th?id=ONUT.cYWkwV6rzO7GKbCTFFX6fw&pid=News",
-        "timestamp": 1797581265.0
-    },
-    {
-        "id": "6fa3465212",
-        "title_fa": "ترامپ برای شناخت اسرائیل، معامله هسته‌ای سعودی",
-        "title_en": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-        "summary": [
-            "ترامپ به دنبال توافق هسته‌ای با عربستان است تا اسرائیل را به‌سوی خود جذب کند",
-            "رییسی و نیویورک هنوز در مذاکرات جزئیات توافق شرکت ندارند"
-        ],
-        "impact": "موفقیت این معامله می‌تواند تعادل قدرت در خاورمیانه را تغییر دهد",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797580307.0
-    },
-    {
-        "id": "69a06d462a",
-        "title_fa": "پایلوت هوایی آمریکا اولین معترض جنگ ایران",
-        "title_en": "Air Force Pilot Trainee Is First Approved Iran War Conscientious Objector, Group Says",
-        "summary": [
-            "افسر دوم لوتنانت الیخاندرو مونی‌ز درخواست معذوریت وجدان‌محور برای جنگ ایران کرد و از خدمت جدا شد.",
-            "این اولین مورد ثبت‌شده است که نظامی آمریکا به‌صورت رسمی معترض به جنگ ایران شناخته شد."
-        ],
-        "impact": "نشانه‌ای از افزایش مخالفت داخلی در نیروی هوایی آمریکا",
-        "tag": "آگاهی",
-        "urgency": 3,
-        "sentiment": 0.2,
-        "source": "Military.com",
-        "url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
-        "clean_url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
-        "image": "http://www.bing.com/th?id=ONUT.4xXinxjhIhulFYVX3BK5FQ&pid=News",
-        "timestamp": 1797580140.0
     }
 ]
