@@ -1,5 +1,25 @@
 [
     {
+        "id": "493fc42d31",
+        "title_fa": "فعالیت‌های ضد‌دیکتاتوری در ۲۴ شهر ایران",
+        "title_en": "Iran Resistance Units Carry Out 100 Anti-Dictatorship Activities in 24 Cities, Reaffirming “No to Shah, No to Mullahs”",
+        "summary": [
+            "گروه‌های مقاومت ایرانی در ۲۴ شهر با بنرها و نمادهای ملی به‌صدای «نه به شاه نه به ملاها» اعتراض کردند",
+            "این اقدام‌ها به‌مناسبت سالگرد قیام‌های ۲۰۱۷‑۲۰۱۸ و ۲۰۲۵‑۲۰۲۶ برگزار شد",
+            "استفاده از پرچم شیر و خورشید و نماد ارتش ملی آزادی نشان‌دهنده جستجوی مسیر جدید است",
+            "پیام اصلی، رد هر دو دیکتاتوری شاه و نظام فعلی است"
+        ],
+        "impact": "تقویت روحیه مخالفان داخلی و فشار بین‌المللی بر رژیم",
+        "tag": "اعتراض",
+        "urgency": 5,
+        "sentiment": 0.4,
+        "source": "Iran News Update",
+        "url": "https://irannewsupdate.com/news/iranian-opposition/iran-resistance-units-carry-out-100-anti-dictatorship-activities-in-24-cities-reaffirming-no-to-shah-no-to-mullahs/",
+        "clean_url": "https://irannewsupdate.com/news/iranian-opposition/iran-resistance-units-carry-out-100-anti-dictatorship-activities-in-24-cities-reaffirming-no-to-shah-no-to-mullahs",
+        "image": "https://www.bing.com/th?id=ONUT.SWlE_k4b2Mu4Ge5Grnrm6g",
+        "timestamp": 1798022280.2378988
+    },
+    {
         "id": "65bcb9d4e0",
         "title_fa": "ایزینکوت اسرائیل به دیدار ترامپ در روز ۲۹۹ جنگ می‌رود",
         "title_en": "US War on Iran, Day 299: Israel’s Eisenkot Visits Trump",
@@ -140,6 +160,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHBCS1RkSGZHNVFjRGthcUxmSUJvWVpfcmpzQUJRMngwM0ZSYzRvVUpqN1VRNUw5U3JOYUxHTmRLRWJMSlp6amhTRjlCb3pWYUFvZFVxeFZ5OVFFdUVQSENrOVlLZ0h1dUxjSkZGM0NXODFQTWVINzktNHFwSGtfbw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797988783.0
+    },
+    {
+        "id": "e851a98bc1",
+        "title_fa": "تحلیل سقوط هزینه‌های جنگ با ایران برای ترامپ",
+        "title_en": "How Iran Made America Pay",
+        "summary": [
+            "پیش‌بینی‌های قبلی حاکی از سقوط ایران بود، اما جنگ 2025‑2026 هزینه‌های سنگین برای آمریکا به‌جا گذاشت",
+            "نتیجه‌گیری انتخابات میانی نشان داد فشار داخلی بر ترامپ در اثر هزینه‌های جنگ",
+            "برنامه‌ریزی برای مراسم تسلیم رسمی هرگز اجرا نشد",
+            "هزینه‌های اقتصادی و سیاسی آمریکا از پیش‌بینی‌ها فراتر رفت"
+        ],
+        "impact": "کاهش توان سیاسی ترامپ و فشار بر سیاست خارجی آمریکا",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "Foreign Affairs",
+        "url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
+        "clean_url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
+        "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/12/21/2026-12-19T102535Z_277191882_RC2WAPA9S7OT_RTRMADP_3_IRAN-CRISIS.JPG?itok=-RW3meOv",
+        "timestamp": 1797987600.0
     },
     {
         "id": "fa38597c12",
@@ -293,6 +333,26 @@
         "clean_url": "https://www.iranintl.com/en/202612225013",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/039ecd8fdee5f5811fae52381e5c1f93c4286a45-1280x853.png?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797967020.0
+    },
+    {
+        "id": "9a146ee065",
+        "title_fa": "چیپ‌های Nvidia در پهپادهای ایرانی کشف شد",
+        "title_en": "NY Times: Nvidia Chips Found in Iran Drones Used on US Forces",
+        "summary": [
+            "پهپادهای ایرانی در حملات به نیروهای آمریکا، ماژول‌های AI Nvidia را به‌کار برده‌اند",
+            "این قطعات تحت تحریم بوده و از طریق واسطه‌های آسیایی به ایران رسیده‌اند",
+            "کشف این ماژول‌ها نشان می‌دهد توانایی‌های خودکارتیک پهپادهای ایران در حال پیشرفت است",
+            "آمریکا ممکن است فشارهای فناوری بیشتری اعمال کند"
+        ],
+        "impact": "افزایش خطر تهدید هوایی آمریکا توسط پهپادهای هوشمند ایرانی",
+        "tag": "فناوری",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/ny-times-nvidia-chips-found-031646280.html",
+        "clean_url": "https://www.yahoo.com/news/us/articles/ny-times-nvidia-chips-found-031646280.html",
+        "image": "http://www.bing.com/th?id=ONUT.RpuISfe2my6pgZ1vTnwzbA&pid=News",
+        "timestamp": 1797966960.0
     },
     {
         "id": "896a774042",
@@ -5548,60 +5608,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1JqZjhtalRORm5xaEZsdzQ4aVVTSUJ4QlU2a0UtUEZSUWZTSFVwMEFzSTBwU3BGQ3Q2U3oxNTFZcE5LaDRUVFpFSXN4UkxhZF9vWU9zeVpJU2dKcGdPVUY2LVJKWGltaGNENGsxOVlNU01ETWFBUU9pZUtxS2R0VlFKUG1JU2xQblZyWjFnRUNHNkhZT0Vv",
         "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797632340.0
-    },
-    {
-        "id": "62f9d58b9b",
-        "title_fa": "هزاران نفر در اسرائیل به اعتراض بزرگ پرداختند",
-        "title_en": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-        "summary": [
-            "هزاران نفر در تل‌آویو به‌دلیل نارضایتی از دولت ایزنه‌کوت به خیابان آمدند",
-            "اعتراضات بزرگ‌ترین تجمع مخالفین از زمان تأسیس دولت است و نشانگر تفرقه سیاسی داخلی است",
-            "حضور رسانه‌های بین‌المللی، فشار بین‌المللی بر دولت اسرائیل را تقویت می‌کند"
-        ],
-        "impact": "تقویت فشار داخلی بر دولت اسرائیل برای اصلاح سیاست‌های داخلی",
-        "tag": "اعتراض-اسرائیل",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "The Canadian Press on MSN",
-        "url": "https://www.msn.com/en-ca/news/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/ar-AA2jX3qZ?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-ca/news/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/ar-AA2jX3qZ",
-        "image": "https://www.bing.com/th?id=ONUT.VgAHpaoOKjfxHU7CXfSNaQ",
-        "timestamp": 1797630623.0
-    },
-    {
-        "id": "f59d46fdbf",
-        "title_fa": "خبر بین‌المللی — Saudi air defenses intercept حوثی پهپاد, cruise موشک targeti",
-        "title_en": "Saudi air defenses intercept Houthi drone, cruise missile targeting Riyadh",
-        "summary": [
-            "Iranian missile and drone attacks are disrupting oil shipments through the Strait of Hormuz, CNN reported maritime experts,..."
-        ],
-        "impact": "...",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612197873",
-        "clean_url": "https://www.iranintl.com/en/202612197873",
-        "image": "https://www.bing.com/th?id=ONUT.9ADiWq3shpMHX0rScrhvbQ",
-        "timestamp": 1797630623.0
-    },
-    {
-        "id": "c4d5df3638",
-        "title_fa": "راه‌های سریع ایران برای دست‌یابی به سلاح هسته‌ای",
-        "title_en": "How Iran Can Rapidly Acquire Nuclear Weapons Without Developing Them",
-        "summary": [
-            "مؤلفان نشان می‌دهند ایران می‌تواند با خرید فناوری و مواد اولیه سلاح هسته‌ای بگیرد",
-            "این مسیر دور زدن تحریم‌ها و برنامه‌های نظارتی بین‌المللی است",
-            "خطر گسترش تسلیحات هسته‌ای در خاورمیانه به‌طور قابل‌توجهی افزایش می‌یابد"
-        ],
-        "impact": "افزایش فشار بر مذاکرات برجام و تهدید امنیت منطقه",
-        "tag": "هسته‌ای",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Hudson Institute",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcEZ4SWx0S2tPclBQb1lBdUV2ZnFlbEczRXJ2dnJjQmdGd2oyZTlTX2doQlh6bDBvWkVfXzBiNjN4YjN6UnF5TGkzTDVzRjE3RTBPSHlVT3NMSER1b1cyclBxQnlncm1UdUpYOE15bENCZktPUm9nd3JDYjgzRWRiVjZ4MkNteUtLN1FYZ3hnTG1ZNWNfQmhVUm9rbVBUZ3RZcG1XRkxaNXlZTW0zQ3E3T3FKYzczWi0yblMwUzh6VERJdDVRUV9yTXM3SnZtblBF",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797629732.0
     }
 ]
