@@ -1,5 +1,65 @@
 [
     {
+        "id": "08deb57ed7",
+        "title_fa": "بودجه ۲۷ ایران: امید نه درآمد",
+        "title_en": "Iran’s 2027 Budget: Built on Hope, Not Revenue",
+        "summary": [
+            "دولت ایران پیش‌نویس بودجه مالی ۲۰۲۷ را با تکیه بر امید به رشد اقتصادی ارائه داد.",
+            "در عین حال درآمدهای نفتی به‌طور قابل توجهی کاهش یافته و به‌جای آن هزینه‌های اجتماعی بالا رفته است.",
+            "رکود ارز و تورم بالا فشار بر توان خرید مردم را تشدید می‌کند.",
+            "اگر اصلاحات مالی اجرا نشود، بحران مالی می‌تواند به ناآرامی‌های اجتماعی منجر شود."
+        ],
+        "impact": "بودجهٔ کم‌درآمدی می‌تواند فشار بر اقتصاد داخلی را افزایش داده و ناآرامی‌های اجتماعی را تحریک کند.",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "National Council of Resistance of Iran",
+        "url": "https://www.ncr-iran.org/en/news/economy/irans-2027-budget-built-on-hope-not-revenue/",
+        "clean_url": "https://www.ncr-iran.org/en/news/economy/irans-2027-budget-built-on-hope-not-revenue",
+        "image": "https://www.bing.com/th?id=ONUT.UKhwImJQSZBGdpSJg1Nj0A",
+        "timestamp": 1798047249.3576558
+    },
+    {
+        "id": "6eb6cae052",
+        "title_fa": "جِی‌دی ونس: تحمل ضدسامی‌گری منجر به جدایی شد",
+        "title_en": "Tolerance for antisemitism led to the JD Vance crackup",
+        "summary": [
+            "جِی‌دی ونس در کنفرانس Turning Point USA از مخالفت با جداسازی ضدسامی‌گری حمایت کرد.",
+            "او به جای انتقاد از شخصیت‌های راست‌گرا مانند کارلسون، به «آزمون‌های خالص‌گرایانه» اشاره کرد.",
+            "این موضع‌گیری باعث شد او در میان حامیان و مخالفان حزب جمهوری‌خواه به جدایی کشیده شود.",
+            "نشان می‌دهد جدال فرهنگی داخل حزب می‌تواند به تقسیم‌پذیری سیاسی منجر شود."
+        ],
+        "impact": "بیانیه ونس می‌تواند تقسیم‌پذیری داخلی حزب جمهوری‌خواه را تشدید کند و اثرات سیاسی داخلی آمریکا را تحت تأثیر قرار دهد.",
+        "tag": "سیاست",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "Jewish News Syndicate",
+        "url": "https://www.jns.org/opinion/column/jonathan-s-tobin/tolerance-for-antisemitism-led-to-the-jd-vance-crackup",
+        "clean_url": "https://www.jns.org/opinion/column/jonathan-s-tobin/tolerance-for-antisemitism-led-to-the-jd-vance-crackup",
+        "image": "https://www.bing.com/th?id=ONUT.MZs4xzpOdwRp2giccFZjZw",
+        "timestamp": 1798047249.3574538
+    },
+    {
+        "id": "3c7fb3e372",
+        "title_fa": "ایران: چهار تانکر در هرمز به مین خوردند",
+        "title_en": "Iran says four tankers hit mines in Hormuz, US drone downed",
+        "summary": [
+            "ایران گزارش داد چهار تانکر نفتی در تنگه هرمز به مین‌های دریایی برخورد کردند.",
+            "در همان زمان یک پهپاد آمریکایی توسط نیروهای ایرانی سرنگون شد.",
+            "این حادثه می‌تواند مسیر حمل و نقل نفت را به خطر اندازد و هزینه‌های بیمه را بالا ببرد.",
+            "هنوز مشخص نیست چه کشوری مسئول مین‌هاست؛ اما تنش‌های منطقه‌ای تشدید می‌شود."
+        ],
+        "impact": "حوادث تانکرها ریسک قطع مسیر حمل‌ونقل نفت هرمز را بالا می‌برد و هزینه‌های حمل‌ونقل را افزون می‌کند.",
+        "tag": "هیدروکربن",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+        "clean_url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+        "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2310571719.jpeg?h=5e574388&itok=lgGofJVI",
+        "timestamp": 1798045200.0
+    },
+    {
         "id": "babd4ad7f8",
         "title_fa": "پرسش‌های کلیدی برای سال ۲۰۲۷",
         "title_en": "Asking the right questions to get answers in 2027",
@@ -74,6 +134,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUdrMmozZ1U1aWd5NV96OXBrUFBLYlV4aW1KMzM3UE5EYW9JSUdkdXdMUWlVSVp3Y2IzdFJZZlp4aXZTQkhDQmFwWnNIV2hJdUlPeWh2ZUNmc0JTem9mRE1XWS00bnFRRGFFd0lSYVBCNjFkU1BOOWoyejhBTWVQZHo3TGJPOVI4SHNGSTQ1Xy1ISDJqU3lYZHdQTVM1WHo5Rm55cGE5SFZueGYwWFE",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798038000.0
+    },
+    {
+        "id": "d7ca61831b",
+        "title_fa": "ترامپ و اسرائیل به ایران هشدار «قیمت سنگین» می‌دهند",
+        "title_en": "Eisenkot says Trump meet focused on Iranian nukes, threatens ‘unbearable price’ over chemical arms",
+        "summary": [
+            "در جلسه‌ای با حضور دونالد ترامپ، ایزین‌کوت تأکید کرد مذاکرات حول برنامه هسته‌ای ایران می‌چرخد و هرگونه استفاده از سلاح شیمیایی با «قیمت غیرقابل تحمل» مواجه خواهد شد.",
+            "تهدید صریح اسرائیل و آمریکا می‌تواند زمینهٔ اعمال تحریم‌های جدید یا اقدام‌ها نظامی پیشگیرانه را فراهم کند."
+        ],
+        "impact": "افزایش فشار دیپلماتیک و خطر تشدید تنش‌های نظامی در منطقه",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGtzMm94b21yQTF4ZDhLV0ZRamNyWFJaMWd0N3FPMC05SVhCbFd1c1RpX0FnX0Rpa2l3R1ZGMWpIcXg3THlGdXZxUFZyQ3FSTy15TnRhVzlaalBGdXlES2ctRExRa29Pa2tTYkNHcUFpanlWOVlmRmE2V2pPZHU4QTR4MlRxa3djTzhUb0x1eDY1WVc4ZHplY0wxSjJ3dG9ORWxEcWJvLUYtVFZuV0RLcnRwWG9iTFRzYVo2N2VaWEQ5MWVHOU9EQXRZZVHSAdIBQVVfeXFMT3Mwd1FZX3RmQl9kWFVXRm51ZFJMZlhaT09VUFJSajRPT05RNkR2UEQ5RXducnNnS0VDUWJpRWhwMElKeEFpU0Zla29rNXdXUWZoTHdKNFRGSVhNVEJNVjdIdnZ6b1RzdF9HNDBOVGtmanY2cUMwQlZvS2tDM2EzUExjVGhtRTN1bzFlRTFwenJrbEJSQVRnanlOa3BhdEptSUNFeHRETUVxT3M4OUNyRGJNTjlrU2g3cC01UjVzZlRJQU5LMGxLTFNlcHpTa0ZfMi13?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGtzMm94b21yQTF4ZDhLV0ZRamNyWFJaMWd0N3FPMC05SVhCbFd1c1RpX0FnX0Rpa2l3R1ZGMWpIcXg3THlGdXZxUFZyQ3FSTy15TnRhVzlaalBGdXlES2ctRExRa29Pa2tTYkNHcUFpanlWOVlmRmE2V2pPZHU4QTR4MlRxa3djTzhUb0x1eDY1WVc4ZHplY0wxSjJ3dG9ORWxEcWJvLUYtVFZuV0RLcnRwWG9iTFRzYVo2N2VaWEQ5MWVHOU9EQXRZZVHSAdIBQVVfeXFMT3Mwd1FZX3RmQl9kWFVXRm51ZFJMZlhaT09VUFJSajRPT05RNkR2UEQ5RXducnNnS0VDUWJpRWhwMElKeEFpU0Zla29rNXdXUWZoTHdKNFRGSVhNVEJNVjdIdnZ6b1RzdF9HNDBOVGtmanY2cUMwQlZvS2tDM2EzUExjVGhtRTN1bzFlRTFwenJrbEJSQVRnanlOa3BhdEptSUNFeHRETUVxT3M4OUNyRGJNTjlrU2g3cC01UjVzZlRJQU5LMGxLTFNlcHpTa0ZfMi13",
+        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798036650.0
     },
     {
         "id": "1c9b25a52d",
@@ -244,6 +322,63 @@
         "timestamp": 1798010580.0
     },
     {
+        "id": "779374ff68",
+        "title_fa": "هگست: ادعای کارلسون درباره حمله به ایران کلاهبرداری",
+        "title_en": "Pete Hegseth Calls Tucker Carlson’s Claim He’s Pushing for Iran Strikes ‘Fake Garbage’",
+        "summary": [
+            "پیتر هگست ادعاهای کارلسون مبنی بر برنامه‌ریزی برای حمله به زیرساخت‌های انرژی ایران را «زبالهٔ تقلبی» خواند.",
+            "هگست گفت هیچ طرحی برای ارتقای نظامی علیه ایران در دست نیست.",
+            "این مناقشه نشان می‌دهد رادیکال‌سازی گفتار در رسانه‌های محافظه‌کار می‌تواند به شایعات خطرناک منجر شود.",
+            "واکنش‌های دو طرف می‌تواند تأثیر منفی بر سیاست خارجی آمریکا داشته باشد."
+        ],
+        "impact": "ادعای هگست به کاهش شایعات می‌تواند مانع تشدید تنش‌های نظامی بین آمریکا و ایران شود.",
+        "tag": "سیاست",
+        "urgency": 2,
+        "sentiment": 0.2,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/pete-hegseth-calls-tucker-carlson-151415276.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/pete-hegseth-calls-tucker-carlson-151415276.html",
+        "image": "http://www.bing.com/th?id=ONUT.CCAsUuJyb95XQf5q8kHN1A&pid=News",
+        "timestamp": 1798010040.0
+    },
+    {
+        "id": "a72ab72bc5",
+        "title_fa": "ترامپ: ایران تنها یک هفته نفت باقی مانده",
+        "title_en": "Iran is Increasing its Energy Rationing Schemes. Trump Claims Tehran Has ‘Another Week of Oil Left.’",
+        "summary": [
+            "ترامپ ادعا کرد ایران تنها یک هفته نفت برای مصرف داخلی یا صادرات دارد.",
+            "این حرف پس از ملاقات با نخست‌وزیر اسرائیل و در حین بحران برق داخلی مطرح شد.",
+            "اگرچه مشخص نیست منظور او از «نفت» چه بخشی است؛ احتمالاً برای فشار سیاسی به تهران است.",
+            "واقعیت نشان می‌دهد ایران با رشن انرژی محدود، ساعت‌های برق را محدود کرده ولی هنوز ذخایر نفتی دارد."
+        ],
+        "impact": "بیانیه ترامپ می‌تواند فشار دیپلماتیک بر تهران را افزایش دهد و تصمیمات انرژی داخلی را تحت تأثیر قرار دهد.",
+        "tag": "نفت",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/trump-iran-oil-power-rationing-energy-crisis-3811253",
+        "clean_url": "https://www.ibtimes.com/trump-iran-oil-power-rationing-energy-crisis-3811253",
+        "image": "http://www.bing.com/th?id=ONUT.qXqPOve21qD5_fY_UlCBOg&pid=News",
+        "timestamp": 1798009920.0
+    },
+    {
+        "id": "25091784e9",
+        "title_fa": "در حالی که ترامپ می‌گوید برنامه ای قریب الوقوع برای حمله به ایران ندارد، نفت بازدهی خود را افزایش می‌دهد",
+        "title_en": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+        "summary": [
+            "Oil prices were mixed. There have been escalating attacks by Iran and its allies against energy facilities and commercial shipping that threaten Middle Eastern exports."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a",
+        "clean_url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a",
+        "image": "http://www.bing.com/th?id=ONUT.IeLP29fvDUIsZrnHE6qpUw&pid=News",
+        "timestamp": 1798007820.0
+    },
+    {
         "id": "561383b467",
         "title_fa": "سران امنیتی ایران اقتصاد را در دست می‌گیرند",
         "title_en": "Something strange is happening to Iran: Its security chiefs are taking over the economy as the oil money runs out",
@@ -261,6 +396,26 @@
         "clean_url": "https://www.msn.com/en-us/news/other/something-strange-is-happening-to-iran-its-security-chiefs-are-taking-over-the-economy-as-the-oil-money-runs-out/ar-AA2kcQHy",
         "image": "http://www.bing.com/th?id=ONUT.h_vtCZssM2kGPNVII9x5HA&pid=News",
         "timestamp": 1798007767.0
+    },
+    {
+        "id": "ea16fec1b7",
+        "title_fa": "قیمت نفت پس از رد حمله فوری ترامپ سقوط کرد",
+        "title_en": "Oil prices fall after Trump rules out immediate military action against Iran",
+        "summary": [
+            "ترامپ اعلام کرد در حال حاضر برنامه‌ای برای حمله نظامی به ایران ندارد.",
+            "این بیانیه باعث شد قیمت نفت حدود ۳٪ کاهش یابد.",
+            "بازارها واکنش مثبت به کاهش ریسک نظامی نشان دادند.",
+            "دلار قوی‌تر نیز به فشار بر قیمت نفت افزود."
+        ],
+        "impact": "کاهش قیمت نفت به سود خریداران و کاهش تنش‌های بازارهای انرژی منجر شد.",
+        "tag": "نفت",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "Reuters on MSN",
+        "url": "https://www.msn.com/en-us/money/economy/oil-prices-fall-after-trump-rules-out-immediate-military-action-against-iran/ar-AA2kcEq6",
+        "clean_url": "https://www.msn.com/en-us/money/economy/oil-prices-fall-after-trump-rules-out-immediate-military-action-against-iran/ar-AA2kcEq6",
+        "image": "http://www.bing.com/th?id=ONUT.OESMHP_pEvp7SzQVsOUpFQ&pid=News",
+        "timestamp": 1798007715.0
     },
     {
         "id": "a405f7d7b4",
@@ -406,6 +561,24 @@
         "clean_url": "https://www.foreignaffairs.com/iran/how-iran-made-america-pay",
         "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/12/21/2026-12-19T102535Z_277191882_RC2WAPA9S7OT_RTRMADP_3_IRAN-CRISIS.JPG?itok=-RW3meOv",
         "timestamp": 1797987600.0
+    },
+    {
+        "id": "ae3e3f9501",
+        "title_fa": "جشن‌های باستانی ایران در برابر ایدئولوژی انقلاب فشار می‌شوند",
+        "title_en": "US warns citizens of potential attacks by Iran and its allies",
+        "summary": [
+            "جشن‌های یلدا، نوروز و چهرشنبه سوری به نمادهای هویت ملی تبدیل شده‌اند که دولت برای حفظ ایدئولوژی انقلاب سعی در محدود کردنشان دارد.",
+            "پس از جنگ ۱۲ روزه با اسرائیل و آمریکا، دولت به‌جای سرکوب، به‌صورت نمادین به تاریخ پیشین ایران (سیروس) ارجاع می‌دهد تا مشروعیت داخلی خود تقویت کند."
+        ],
+        "impact": "تشدید نارضایتی عمومی و فشار بر فضای فرهنگی‑اجتماعی کشور",
+        "tag": "فرهنگی",
+        "urgency": 3,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612236667",
+        "clean_url": "https://www.iranintl.com/en/202612236667",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/e743831e313db2afc7e7c130490b0804950b42b9-5900x3937.jpg?rect=0,1,5900,3936&w=640&h=427&q=90&fit=max&auto=format",
+        "timestamp": 1797985140.0
     },
     {
         "id": "fa38597c12",
@@ -656,6 +829,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NaWtTbklITk1uZ3FHSDFLYkxQSHVuSlFxelA2MWxmSmV1QmtqeTFKdnMxX0Y0NXcwQWpXbkl4QlI5WU9fd3diUmF1MWRIek9QRDhDOHlyVVlaZFFPQy03Q0RPS010VFBxZXc",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797962343.0
+    },
+    {
+        "id": "1a108ab3d2",
+        "title_fa": "سپاه پاسداران انقلاب اسلامی از آتش گرفتن 4 نفتکش در نزدیکی تنگه هرمز خبر داد",
+        "title_en": "IRGC says 4 oil tankers on fire near Strait of Hormuz, state media reports",
+        "summary": [
+            "Iran’s Revolutionary Guards said four tankers involved in unauthorized ship-to-ship oil transfers caught fire after hitting..."
+        ],
+        "impact": "...",
+        "tag": "دریایی",
+        "urgency": 5,
+        "sentiment": 0,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports",
+        "image": "https://www.bing.com/th?id=ONUT.CLoqTj6_aBE_V7Bhh6hvNw",
+        "timestamp": 1797960836.0
     },
     {
         "id": "8e80e34f21",
@@ -5419,195 +5609,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping/ar-AA2jVrI5",
         "image": "http://www.bing.com/th?id=ONUT.jEhHSEvGSkxioqoqgCzpWQ&pid=News",
         "timestamp": 1797658183.0
-    },
-    {
-        "id": "183208de60",
-        "title_fa": "۸ و ۹ ژانویه؛ ایران به یاد خواهد داشت",
-        "title_en": "January 8 and 9: Iran Will Never Forget. Iran Will Rise Like a Phoenix.",
-        "summary": [
-            "این دو تاریخ به نماد مقاومت در ایران تبدیل شده‌اند",
-            "مردم به یاد قتل‌عام‌ها و سرکوب‌ها می‌مانند",
-            "ممکن است موج جدیدی از اعتراضات را برانگیزد",
-            "دولت سعی می‌کند روایت رسمی را سرکوب کند"
-        ],
-        "impact": "تقویت روحیهٔ مقاومت داخلی و فشار بر رژیم",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The Blogs | The Times of Israel",
-        "url": "https://blogs.timesofisrael.com/january-8-and-9-iran-will-never-forget-iran-will-rise-like-a-phoenix/",
-        "clean_url": "https://blogs.timesofisrael.com/january-8-and-9-iran-will-never-forget-iran-will-rise-like-a-phoenix",
-        "image": "http://www.bing.com/th?id=ONUT.j6PMs-K_y1CqyYZgHbU11g&pid=News",
-        "timestamp": 1797656520.0
-    },
-    {
-        "id": "35bb58261b",
-        "title_fa": "ایران ادعای مین‌دریایی، اما شواهد به پهپاد و موشک",
-        "title_en": "Iran blames naval mines for Hormuz attacks, but evidence points to drones and missiles: report",
-        "summary": [
-            "ایران مکرراً حوادث هرمز را به مین‌های دریایی نسبت می‌دهد",
-            "گزارش AFP نشان می‌دهد اکثر حوادث ناشی از پهپاد یا موشک هستند",
-            "این اختلاف روایت برای مخفی‌سازی توان نظامی ایران به کار می‌رود",
-            "خطر برای کشتی‌های تجاری در مسیر هرمز افزایش می‌یابد"
-        ],
-        "impact": "افزایش خطر ناوبری در هرمز و فشار بر حمل‌ونقل بین‌المللی",
-        "tag": "نیابتی",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "Times Now on MSN",
-        "url": "https://www.msn.com/en-in/news/other/iran-blames-naval-mines-for-hormuz-attacks-but-evidence-points-to-drones-and-missiles-report/ar-AA2jVE3y",
-        "clean_url": "https://www.msn.com/en-in/news/other/iran-blames-naval-mines-for-hormuz-attacks-but-evidence-points-to-drones-and-missiles-report/ar-AA2jVE3y",
-        "image": "http://www.bing.com/th?id=ONUT.3vvSbUl7lwcpygrrOY_KwA&pid=News",
-        "timestamp": 1797654907.0
-    },
-    {
-        "id": "042e5eea0f",
-        "title_fa": "اقتصاد ایران با تحریم‌ها و بلاکاد ایستاده",
-        "title_en": "Iran’s Economy Resists Collapse Despite Sanctions, War and Naval Blockade: how 5 outlets framed it",
-        "summary": [
-            "پنج رسانه مختلف نشان دادند اقتصاد ایران با وجود تحریم‌ها، جنگ و مسدودسازی دریایی، سقوط نکرده است",
-            "این روایت‌ها به‌دلیل داده‌های متفاوت درباره رشد تولید داخلی و صادرات نفتی متفاوت است",
-            "اما فشارهای طولانی‌مدت همچنان ریسک‌های جدی ایجاد می‌کند"
-        ],
-        "impact": "ادامه مقاومت اقتصادی ممکن است به‌عنوان ابزار دیپلماتیک در مذاکرات استفاده شود",
-        "tag": "اقتصاد",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUENSWWVReVBWcWszWlotUUdETVRJblZKUXh1NDFnUHJtYnNHdDNTdTdWbEhTRUtWWXhJZ1pUT2lLZEI1VXlrRm1TWWs5T2N3VTlaTmxSTlIzZFBwZUhjV3JWUjFqMF9XVC1oQ2RyZE1ENmxCdFZCUThHNmlwa0dqNFdJNTdRNF9QS29CZTloQkxLNmRqNE9KdWVSLUF3WGRzeWxDVXFPT1pwRzdmUHJzMGlRU2tCOEZlN3BlMWI3OVVyN2FCaTdhSkxvN1EyeDRMcV9lWHdGOEFFM2g3NVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUENSWWVReVBWcWszWlotUUdETVRJblZKUXh1NDFnUHJtYnNHdDNTdTdWbEhTRUtWWXhJZ1pUT2lLZEI1VXlrRm1TWWs5T2N3VTlaTmxSTlIzZFBwZUhjV3JWUjFqMF9XVC1oQ2RyZE1ENmxCdFZCUThHNmlwa0dqNFdJNTdRNF9QS29CZTloQkxLNmRqNE9KdWVSLUF3WGRzeWxDVXFPT1pwRzdmUHJzMGlRU2tCOEZlN3BlMWI3OVVyN2FCaTdhSkxvN1EyeDRMcV9lWHdGOEFFM2g3NVE",
-        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797654634.0
-    },
-    {
-        "id": "0476a79dc2",
-        "title_fa": "شرکت‌های انرژی خلیج فارس ریسک جنگ ایران را می‌پوشانند",
-        "title_en": "LOOKING BEYOND THE STRAIT – Gulf Energy Giants Head Overseas to Hedge Iran War Risks: Bousso",
-        "summary": [
-            "شرکت‌های بزرگ انرژی خلیج به سرمایه‌گذاری‌های خارجی می‌پردازند تا در صورت تشدید تنش‌های ایران‑ایالات متحده ریسک خود را کاهش دهند",
-            "این استراتژی نشان می‌دهد بازارها به احتمال ادامه جنگ عادت کرده‌اند",
-            "حرکت این شرکت‌ها می‌تواند جریان سرمایه از منطقه را تغییر دهد"
-        ],
-        "impact": "توزیع مجدد سرمایه‌گذاری‌های انرژی به خارج، کاهش فشار مالی بر پروژه‌های داخلی ایران",
-        "tag": "انرژی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkJKNWdnamJaQzN3bUxrdThCd3FfUElkczBEUGpqbnN4aDJaQUZ1YzRQMDhuSFlzUjVuV2c2X1AzbVRRTWdVLTJlYlhOOUdoZUM5VWxhdzctM0gzU09ETGFrYVF3OXZpZld0eThsRGROVmJnZDk4UVlqOWZBWFprQjF3Z3ROeS12SVIzNWRRWUdvMDZDbnZpVkI5VlhMOG9NQjZYOUoyYzZOOWpfQXl1cHlOODVoVHFIUm5TZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkJKNWdnamJaQzN3bUxrdThCd3FfUElkczBEUGpqbnN4aDJaQUZ1YzRQMDhuSFlzUjVuV2c2X1AzbVRRTWdVLTJlYlhOOUdoZUM5VWxhdzctM0gzU09ETGFrYVF3OXZpZld0eThsRGROVmJnZDk4UVlqOWZBWFprQjF3Z3ROeS12SVIzNWRRWUdvMDZDbnZpVkI5VlhMOG9NQjZYOUoyYzZOOWpfQXl1cHlOODVoVHFIUm5TZw",
-        "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797654203.0
-    },
-    {
-        "id": "afc4b6c6a5",
-        "title_fa": "اسرائیل کنترل پل‌های جنوب لیتانی را اعلام کرد",
-        "title_en": "Live: Israel says it will control bridges and area south of Lebanon’s Litani River",
-        "summary": [
-            "ارتش اسرائیل اعلام کرد که پس از عملیات، پل‌ها و نواحی جنوب رود لیتانی را در اختیار دارد",
-            "این گام استراتژیک می‌تواند مسیرهای لجستیکی لبنان را محدود کند",
-            "تنش‌های مرزی بین اسرائیل و لبنان احتمالاً به‌سرعت تشدید می‌شود"
-        ],
-        "impact": "محدود شدن مسیرهای عبور نیروهای حزب‌الله و تغییر تعادل قدرت در جنوب لبنان",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RHpDYlhJa043blNuUXBGanlXaU5GVHY1b3FkVVFyclpKUTBtYmpaWW1rWnNBdFdHdXVSWG5PVnNxUHh0WWZfUnJLUzBDY3dGMnJqRTR2R3otWjFBVy03QWdDWTVSdGZfSDRJaEN5OGRCbWUtZndNeXU3V05zUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RHpDYlhJa043blNuUXBGanlXaU5GVHY1b3FkVVFyclpKUTBtYmpaWW1rWnNBdFdHdXVSWG5PVnNxUHh0WWZfUnJLUzBDY3dGMnJqRTR2R3otWjFBVy03QWdDWTVSdGZfSDRJaEN5OGRCbWUtZndNeXU3V05zUQ",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797651289.0
-    },
-    {
-        "id": "12d4bba850",
-        "title_fa": "کنگره آمریکا برای محدود کردن جنگ با ایران به‌سرعت اقدام می‌کند",
-        "title_en": "Senators work to revive NDAA with potential vote on Iran war restrictions",
-        "summary": [
-            "سناتورهای جمهوری‌خواه و دموکرات در حال مذاکره برای افزودن بندهای محدود کننده به NDAA 2027 هستند",
-            "برخی نمایندگان می‌گویند تصویب این قانون به‌تنهایی جنگ را تمدید نخواهد کرد"
-        ],
-        "impact": "اگر تصویب شود، توان عملیاتی نیروهای آمریکایی در منطقه محدود می‌شود",
-        "tag": "قوانین",
-        "urgency": 5,
-        "sentiment": 0,
-        "source": "Jewish Insider",
-        "url": "https://jewishinsider.com/2026/12/senators-work-to-revive-ndaa-with-potential-vote-on-iran-war-restrictions/",
-        "clean_url": "https://jewishinsider.com/2026/12/senators-work-to-revive-ndaa-with-potential-vote-on-iran-war-restrictions",
-        "image": "http://www.bing.com/th?id=ONUT.KTXgKPy7qF9QcZov4Lpjvg&pid=News",
-        "timestamp": 1797650160.0
-    },
-    {
-        "id": "da4723bd79",
-        "title_fa": "بازرس‌های آژانس هسته‌ای فقط پس از توافق نهایی به ایران می‌آیند",
-        "title_en": "U.N. nuclear boss says inspectors will visit Iran sites; Tehran says only after final deal",
-        "summary": [
-            "رآفائل ماریا نو گرسی، رئیس آژانس بین‌المللی انرژی اتمی، بازدید از سایت‌های غنی‌سازی ایران را اعلام کرد.",
-            "دیپلمات‌های ایرانی به‌سرعت رد کردند و گفتند این بازدیدها تنها پس از امضای توافق نهایی امکان‌پذیر است.",
-            "این اختلاف موضع، مذاکرات هسته‌ای را در وضعیت حساس نگه می‌دارد و احتمال تجدید تحریم‌ها را بالا می‌برد."
-        ],
-        "impact": "تأخیر در پیشرفت مذاکرات هسته‌ای و احتمال تجدید تحریم‌ها",
-        "tag": "هسته‌ای",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/24/united-states-iran-nuclear-sites-israel-lebanon-strait-hormuz-negotiations-interim-deal",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/24/united-states-iran-nuclear-sites-israel-lebanon-strait-hormuz-negotiations-interim-deal",
-        "image": "https://s7d2.scene7.com/is/image/TWCNews/nuclearboss_AP_26175170713571_NAT_062426?wid=320&hei=180&$wide-bg$",
-        "timestamp": 1797648120.0
-    },
-    {
-        "id": "1f839bdb59",
-        "title_fa": "دستیار پیشین ترامپ جنگ ایران را اشتباه بزرگ می‌نامد",
-        "title_en": "Former Trump Aide Makes Conservative Crowd Go Wild by Calling Iran War a ‘Big, Fat Mistake’: ‘USA! USA!’",
-        "summary": [
-            "یک معاون پیشین ترامپ جنگ ایران را «خطای بزرگ و چاق» خواند.",
-            "حضور او در جمع محافظه‌کاران باعث تشویق صدای مخالفان به سیاست‌های تند شد.",
-            "این اظهار نظر نشان می‌دهد که داخل حزب جمهوری‌خواه نظرات متفاوتی درباره ایران وجود دارد."
-        ],
-        "impact": "نقد داخلی می‌تواند فشار بر رهبری ترامپ برای تغییر مسیر سیاست خاورمیانه ایجاد کند",
-        "tag": "سیاست",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "Mediaite",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWZKOFc3cm9kRUxMMHdXTWxWdWFqNFhvOWYtZ2VZSnoyZkVYa29pQ2FzWER4WGJ3cTNfWXdmcGM3eUJmNnVqUmlNbmNxRm9LZ1g5a2pHbmxGSk55em5OazVWbm5oODJRblZ3aExIYlh4YV8wNTVpX0xEQjRYdFpnR29vSVMzLXBHblJGak45OVM0MFdaTWRQOVk1eEt3Slltak1wVHcwMUsxeFpMV3M5aFRtc1BxT2ZYY20zdDhRRlRHdkp1VGEyQXA4VQ",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797647820.0
-    },
-    {
-        "id": "c76eb105c1",
-        "title_fa": "ایران حملات دریایی در هرمز را تشدید کرد",
-        "title_en": "With little progress made against US blockade, Iran escalates attacks",
-        "summary": [
-            "نیروی دریایی ایران به‌طور مداوم به کشتی‌های تجاری در تنگه هرمز شلیک می‌کند",
-            "مذاکرات برای پایان جنگ به بن‌بست رسیده و فشار بر مسیرهای نفتی افزایش یافته"
-        ],
-        "impact": "اختلال در حمل و نقل نفتی منطقه‌ای باعث نوسان قیمت جهانی می‌شود",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The Washington Post on MSN",
-        "url": "https://www.msn.com/en-us/news/other/with-little-progress-made-against-us-blockade-iran-escalates-attacks/ar-AA2jUK18",
-        "clean_url": "https://www.msn.com/en-us/news/other/with-little-progress-made-against-us-blockade-iran-escalates-attacks/ar-AA2jUK18",
-        "image": "http://www.bing.com/th?id=ONUT.PfGssGrYQf4HQ9vk1hwjtw&pid=News",
-        "timestamp": 1797645600.0
-    },
-    {
-        "id": "3b4d12243f",
-        "title_fa": "ترامپ: لزوم NDAA برای پایان کار در ایران",
-        "title_en": "Trump: NDAA needed to ‘finish the job’ in Iran",
-        "summary": [
-            "ترامپ می‌گوید قانون دفاعی ملی باید برای «تمام کردن کار» در ایران تصویب شود.",
-            "او این را پیش‌نیازی برای اعمال فشار بیشتر بر تهران می‌داند.",
-            "بیان او می‌تواند حمایت کنگره را برای تحریم‌های سخت‌تر تقویت کند."
-        ],
-        "impact": "تصویب NDAA می‌تواند ابزار قانونی جدیدی برای تحریم‌های گسترده علیه ایران فراهم کند",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Hill",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUJIWmgzZ2dVQ3JKalExRWJVb24wUjhFZEQtbXRCS0hhRDc3TkYzSWhzb2lxbThWem04MnFiWkZ1Y3h6VF9lUXc4NHVOakItblhLRTFDREx1VDJZeU96RWFGbUhWQzZxRVVfOEtZOXpuVjI3Vk5WXy1rVUdRSFFOY2JrRUh0d1cxSGlPNmtfcE45NXJ3RUFTVVhaY0hNTDRQQk9odDRoeVppNlY1VVE40gG0AUFVX3lxTFBuUlFlMjlVdmMycHkzSHZvNXY2SGJocW1SdGlzRW9IS0NsRHpjWGdBcmFVX0pUOU8zMDJCYzlURVN1cmFGdGNoWWcwbmJfeWRMcV9hdExSdXgyNF90Zmp6NzIzZmlMSnZWY3dYTmpER09wRXVDV1o5c2tRSkpsYUFNQkw3ME8zUVVlTWJNZTcyMXktVWowRlpwTVdNVW03djJZbDMwMlhWNk4wcWNCTGhrc2tzdQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUJIWmgzZ2dVQ3JKalExRWJVb24wUjhFZEQtbXRCS0hhRDc3TkYzSWhzb2lxbThWem04MnFiWkZ1Y3h6VF9lUXc4NHVOakItblhLRTFDREx1VDJZeU96RWFGbUhWQzZxRVVfOEtZOXpuVjI3Vk5WXy1rVUdRSFFOY2JrRUh0d1cxSGlPNmtfcE45NXJ3RUFTVVhaY0hNTDRQQk9odDRoeVppNlY1VVE40gG0AUFVX3lxTFBuUlFlMjlVdmMycHkzSHZvNXY2SGJocW1SdGlzRW9IS0NsRHpjWGdBcmFVX0pUOU8zMDJCYzlURVN1cmFGdGNoWWcwbmJfeWRMcV9hdExSdXgyNF90Zmp6NzIzZmlMSnZWY3dYTmpER09wRXVDV1o5c2tRSkpsYUFNQkw3ME8zUVVlTWJNZTcyMXktVWowRlpwTVdNVW03djJZbDMwMlhWNk4wcWNCTGhrc2tzdQ",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797644700.0
     }
 ]
