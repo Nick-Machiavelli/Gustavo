@@ -1,5 +1,41 @@
 [
     {
+        "id": "86e7ef07f2",
+        "title_fa": "ترامپ وعده پیروزی بزرگ بر ایران و جلوگیری از سلاح هسته‌ای",
+        "title_en": "Trump seeks major victory over Iran, vows to prevent it from acquiring nuclear weapons",
+        "summary": [
+            "ترامپ اعلام کرد هدف اصلی‌اش جلوگیری از دست‌یابی ایران به سلاح هسته‌ای است.",
+            "او ادعا می‌کند این پیروزی می‌تواند امنیت منطقه را تضمین کند."
+        ],
+        "impact": "افزایش فشار سیاسی بر ایران؛ احتمال اقدام‌ها سختگیرانه‌تر",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": 0.3,
+        "source": "سانا",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NUmRwS0JYR1p5VUdzZFZUVXFHcVZmZTh5bVRwZENPRmhFblJQbDc4UXZVT3Nfak82QTlkRWpldF9tbVdrTlJRUWxnQWJPZnlXT1BR?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NUmRwS0JYR1p5VUdzZFZUVXFHcVZmZTh5bVRwZENPRmhFblJQbDc4UXZVT3Nfak82QTlkRWpldF9tbVdrTlJRUWxnQWJPZnlXT1BR",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798187875.0
+    },
+    {
+        "id": "099344f1d4",
+        "title_fa": "اسنکوت اسرائیلی پس از گفتگوهای ترامپ درباره ایران",
+        "title_en": "Eisenkot weighs next steps on Iran following Trump talks",
+        "summary": [
+            "نخست‌وزیر اسرائیل گادی اینسکت به گام‌های بعدی نسبت به ایران فکر می‌کند.",
+            "جزئیات کم؛ اما نشان می‌دهد مذاکرات آمریکا‑اسرائیل ادامه دارد."
+        ],
+        "impact": "ممکن است فشار دیپلماتیک یا نظامی جدید بر ایران شکل بگیرد",
+        "tag": "دیپلماسی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "JNS",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEJYTjFoU0FKOG9wYmtLY0JWX1NmZnNEd0dMNUYzRm10bmtLQmZkT3R0dGhTMjNtWklFVVlaNGZ6Z1lfRlhtb2lYVXVfcUJTZGstbkNaYW1yVVJySXp1X0YyZjlqT2Z5RUZYcHVvdzJibHQ5NjBxQTVHOS1JSFhRRm85dGZjdnlIUDlGaVdOb2Z6RElNeHpkNQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEJYTjFoU0FKOG9wYmtLY0JWX1NmZnNEd0dMNUYzRm10bmtLQmZkT3R0dGhTMjNtWklFVVlaNGZ6Z1lfRlhtb2lYVXVfcUJTZGstbkNaYW1yVVJySXp1X0YyZjlqT2Z5RUZYcHVvdzJibHQ5NjBxQTVHOS1JSFhRRm85dGZjdnlIUDlGaVdOb2Z6RElNeHpkNQ",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798187576.0
+    },
+    {
         "id": "fc28cc5b3d",
         "title_fa": "اولین دیدار ایزنکوت با ترامپ؛ ناآرامی‌های دیپلماتیک",
         "title_en": "Eisenkot’s first Trump visit revealed growing pains—and preparation",
@@ -152,6 +188,24 @@
         "clean_url": "https://www.iranintl.com/en/202612243764",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/0f0f805bc5c45260e397b9e50debdbaafb8ce2da-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798155180.0
+    },
+    {
+        "id": "e87498d02e",
+        "title_fa": "یک سال جنگ و تحریم؛ ایران 2026 تحت فشارهای چندگانه",
+        "title_en": "How a year of war, protests and blockade reshaped Iran's political landscape",
+        "summary": [
+            "جنگ با آمریکا و اسرائیل، اعتراضات گسترده و تحریم‌های سنگین همزمان شد.",
+            "رهبری جدید جایگزین شد اما ساختار امنیتی حفظ شد؛ اقتصاد به شدت فشرده شد."
+        ],
+        "impact": "نقطه عطف سیاسی؛ احتمال تغییرات در سیاست داخلی و خارجی",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2026/12/how-year-war-protests-and-blockade-reshaped-irans-political-landscape",
+        "clean_url": "https://www.al-monitor.com/originals/2026/12/how-year-war-protests-and-blockade-reshaped-irans-political-landscape",
+        "image": "http://www.bing.com/th?id=ONUT.8wdxWMCmYvuI1HjZa6IQOA&pid=News",
+        "timestamp": 1798155120.0
     },
     {
         "id": "5943252dbe",
@@ -317,6 +371,24 @@
         "timestamp": 1798133580.0
     },
     {
+        "id": "edb147a6f1",
+        "title_fa": "ایران: پنتاگون تحت کنترل اسرائیل، حمله پهپادی را محکوم کرد",
+        "title_en": "Iran claims US Pentagon compromised, unveils drone production site",
+        "summary": [
+            "وزیر خارجه ایران پنتاگون را متهم کرد که برای اسرائیل می‌جنگد.",
+            "به دفاع از کشته شدن 130 کودک مدرسه‌ای پرداخته و دفاع «دستورات بالادست» را رد کرد."
+        ],
+        "impact": "تشدید دیپلماسی ایران‑آمریکا، درخواست شورای امنیت برای بررسی حمله",
+        "tag": "سیاست",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/25/iran-claims-us-pentagon-compromised-unveils-drone-production-site/",
+        "clean_url": "https://dailypost.ng/2026/12/25/iran-claims-us-pentagon-compromised-unveils-drone-production-site",
+        "image": "http://www.bing.com/th?id=ONUT.VAOOk-_kN774B_xuILRusg&pid=News",
+        "timestamp": 1798128000.0
+    },
+    {
         "id": "d56b9c59be",
         "title_fa": "تحویل ائروفایترهای ایتالیا به اوکراین مشکلات جدیدی ایجاد می‌کند",
         "title_en": "Italy's delivery of Eurofighters to Ukraine to be more trouble than it's worth — portal",
@@ -409,6 +481,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ1hKTGsydnhMdW9pYUprUC1rRVF3eC1ibi1YaFljR3YxelpudnBRTjdqaTh3NjdMQnhRb1FLSXB2bV9rbmhjV1VNY0E4Tm0zVEIxRHpLZm5jLUpSV2JhZmJjdEk4aWt5aWVicnNIbEdCVnFNNGFFa19ZTS1yNVNSNVMwaWw0RzN6bEdhM1pZTlJqQm9HZGtHdXRxWnpLcF8zWldKTkx1cnNMbzJjUlZkRTBDLXRCT3kwUk94VnVlNDFCOWE4dkZabVFDMWVyN1BEc3FUQURYbURCbkplUjFpTXMybVlMTnhiUFZVSW1MY19PNWF5RkQzNGxJdFZHNTdzYURYUnFHY2RYcnZ5VTEzNFE1Wm5DUkVCbTFqY0FIcw",
         "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798127040.0
+    },
+    {
+        "id": "5421524c0a",
+        "title_fa": "ترامپ به نیروهای مستقر در جنگ ایران می‌گوید «لحظات را دوست دارند»",
+        "title_en": "Trump Tells Troops Deployed in Iran War They’re ‘Loving Every Moment of It’",
+        "summary": [
+            "در کریسمس، ترامپ به سربازان گفت که از حضورشان لذت می‌برند و آینده روشن است.",
+            "این سخنرانی نشانگر تلاش برای حفظ روحیه نظامی در طول جنگ است."
+        ],
+        "impact": "تقویت روحیه نیروهای مستقر، اما ممکن است انتقادات داخلی را برانگیزد",
+        "tag": "روابط_نظامی",
+        "urgency": 3,
+        "sentiment": 0.2,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-tells-troops-deployed-iran-233456619.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-tells-troops-deployed-iran-233456619.html",
+        "image": "http://www.bing.com/th?id=ONUT.To8Dw9cXymqjpIpJcRqlhg&pid=News",
+        "timestamp": 1798126500.0
     },
     {
         "id": "87d53d53e2",
@@ -522,6 +612,24 @@
         "timestamp": 1798114514.0
     },
     {
+        "id": "49c7c26ff0",
+        "title_fa": "قیمت نفت ثابت؛ ترامپ از اقدام نظامی می‌کاهد",
+        "title_en": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+        "summary": [
+            "ترامپ اعلام کرد حمله نظامی فوری به ایران نداریم؛ بازار آرام شد.",
+            "این بیانیه فشار دیپلماتیک را نشان می‌دهد ولی ریسک بازگشت تنش باقیست."
+        ],
+        "impact": "ثبات کوتاه‌مدت قیمت نفت، کاهش اضطراب سرمایه‌گذاران",
+        "tag": "نفت",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "Reuters on MSN",
+        "url": "https://www.msn.com/en-us/money/economy/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain/ar-AA2khLaE",
+        "clean_url": "https://www.msn.com/en-us/money/economy/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain/ar-AA2khLaE",
+        "image": "http://www.bing.com/th?id=ONUT.KSTxnOSSXuc-gCGJuIZNjA&pid=News",
+        "timestamp": 1798113658.0
+    },
+    {
         "id": "fee3be6e33",
         "title_fa": "قیمت نفت کاهش؛ خزانه‌دار آمریکا نفت ایران غیرضروری",
         "title_en": "Oil slips as Bessent says world doesn't need Iranian oil",
@@ -538,6 +646,24 @@
         "clean_url": "https://scanx.trade/stock-market-news/global/oil-futures-slip-iran-vessel-strikes-continue-schiff-questions-trump/59642836",
         "image": "https://news-images.dhan.co/oil-futures-slip-iran-vessel-strikes-continue-schiff-questions-trump.jpg",
         "timestamp": 1798112940.0
+    },
+    {
+        "id": "edd93e1ba4",
+        "title_fa": "حمله به تانکر نزدیک عمان؛ تلفات متعدد",
+        "title_en": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
+        "summary": [
+            "کشتی‌بار نفتی توسط نیروهای ایرانی مورد هدف قرار گرفت؛ چند کشتی‌نشان کشته شد.",
+            "ایالات متحده هنوز به توافق‌نامه‌اش پایبند نیست؛ تنش در خلیج حفظ می‌شود."
+        ],
+        "impact": "اختلال در حمل و نقل نفت خلیج، افزایش هزینه‌های حمل",
+        "tag": "نیروهای_دریایی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html",
+        "image": "http://www.bing.com/th?id=ONUT.dCdVd7YqlW9D5gbqTNvUkQ&pid=News",
+        "timestamp": 1798112040.0
     },
     {
         "id": "347e25e152",
@@ -800,6 +926,24 @@
         "clean_url": "https://redstate.com/wardclark/2026/12/24/report-irans-slain-chemical-weapons-scientist-apparently-had-a-nuclear-sideline-n2210857",
         "image": "http://www.bing.com/th?id=ONUT.9fFBvu90rzrCe7a2siKtBw&pid=News",
         "timestamp": 1798090860.0
+    },
+    {
+        "id": "634f68851a",
+        "title_fa": "آمریکا فشار بر قاچاق نفت ایران از طریق عراق",
+        "title_en": "The U.S. Wants to Keep Choking Off Iran’s Oil Exports. It’s Now Targeting Smuggling Through Iraq.",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا می‌خواهد عراق قاچاق نفت ایران را متوقف کند.",
+            "ترامپ ادعا کرد استراتژی موفق است؛ اما خانه‌های ایرانی ممکن است برق‌کشی شوند."
+        ],
+        "impact": "کاهش درآمد نفتی ایران، فشار بر اقتصاد خانوارها",
+        "tag": "تحریم",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/us-pressures-iraq-halt-iranian-oil-smuggling-3811280",
+        "clean_url": "https://www.ibtimes.com/us-pressures-iraq-halt-iranian-oil-smuggling-3811280",
+        "image": "http://www.bing.com/th?id=ONUT.ksDoBSJQ3okEuQv8kzPVXA&pid=News",
+        "timestamp": 1798088400.0
     },
     {
         "id": "f5a343bf1c",
@@ -5444,155 +5588,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFMyU3AwZ1R2YW5haHMyWml0VUpHZ09NbHh4cWlKdlB2V1BXT0dIdWZZdVBtbUVKTGR2WTMxM25Dc3RtdzNablBSXzk0UGVaRDNydzRJeHVheXlLRUlhaWFVYk8tbkJoTnpCZXpNb2R6Zi1ERElXNVVpdk1CajVIUFExbEJqVVJLclZfaTJUVHVmRnptN055dkh3",
         "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797776200.0
-    },
-    {
-        "id": "c3a86e929d",
-        "title_fa": "ایران تعطیلی دولت برای صرفه‌جویی انرژی",
-        "title_en": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
-        "summary": [
-            "دولت ایران تصمیم گرفت روز دوشنبه تمام نهادهای دولتی را برای صرفه‌جویی انرژی تعطیل کند",
-            "این اقدام در واکنش به فشارهای تحریمی جدید آمریکا و کاهش درآمدهای نفتی انجام می‌شود",
-            "مصرف برق در ساعات اوج تا ۲۵٪ کاهش می‌یابد؛ اما خدمات اساسی همچنان ادامه خواهد داشت",
-            "کارشناسان پیش‌بینی می‌کنند این تعطیلی موقت می‌تواند به کاهش تولید ناخالص داخلی منجر شود"
-        ],
-        "impact": "کاهش مصرف انرژی ملی و تضعیف کوتاه‌مدت تولید",
-        "tag": "انرژی",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ",
-        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797775745.0
-    },
-    {
-        "id": "f4d8a838f3",
-        "title_fa": "ایران فروش GTA 6 را به دلیل خشونت ممنوع کرد",
-        "title_en": "Iran bans GTA 6 sale and distribution over violence, nudity",
-        "summary": [
-            "ایران فروش بازی GTA 6 را به دلیل محتوای خشونت‌آمیز و صریح ممنوع کرد",
-            "این تصمیم در چارچوب قوانین فرهنگی کشور و جلوگیری از تأثیر منفی بر جوانان اتخاذ شد",
-            "شرکت سازنده بازی هنوز درخواست رفع ممنوعیت را نداده؛ اما فروش آنلاین ممکن است ادامه یابد",
-            "منتقدان می‌گویند این ممنوعیت نشان‌دهنده فشارهای فرهنگی بر صنعت بازی‌های دیجیتال است"
-        ],
-        "impact": "محدودیت دسترسی به محصول دیجیتال و افزایش نظارت فرهنگی",
-        "tag": "فرهنگ",
-        "urgency": 2,
-        "sentiment": -0.3,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsc1N5VW1qajRhM0hWNzBNTUJMQVJhNzZqRlNaN0tKU2ptWXo3bnAwNnlyWmF4UUhtZU9scXg3Zmc1aEdxUV9lZWRQZ0JyNFpHNkQzb1dGcFJhQm8zeU00QW96MUJmQjBIV0VlZzFOSXlMazNYRFZGdw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsc1N5VW1qajRhM0hWNzBNTUJMQVJhNzZqRlNaN0tKU2ptWXo3bnAwNnlyWmF4UUhtZU9scXg3Zmc1aEdxUV9lZWRQZ0JyNFpHNkQzb1dGcFJhQm8zeU00QW96MUJmQjBIV0VlZzFOSXlMazNYRFZGdw",
-        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797774090.0
-    },
-    {
-        "id": "76f4de2ae8",
-        "title_fa": "جنگ ترامپ علیه ایران: فاجعه پیش‌بینی‌شده",
-        "title_en": "Trump’s War on Iran Has Been a Predictable Fiasco",
-        "summary": [
-            "مقاله جاکوبین می‌گوید سیاست‌های تند و تیز ترامپ علیه ایران از ابتدا به‌سختی پیش‌بینی شد",
-            "تحریم‌های گسترده، خروج نیروهای نظامی و تهدیدات رادیکال، به‌جای دستاورد، بحران اقتصادی و امنیتی ایجاد کرد",
-            "نتایج این «جنگ» شامل کاهش صادرات نفت، فشار بر بانک‌های ایرانی و افزایش تنش‌های منطقه‌ای است",
-            "نویسندگان معتقدند که عدم هماهنگی استراتژیک، این فاجعه را اجتناب‌ناپذیر ساخت"
-        ],
-        "impact": "تشدید تحریم‌ها و فشار اقتصادی بر ایران",
-        "tag": "نظامی",
-        "urgency": 3,
-        "sentiment": -0.6,
-        "source": "Jacobin",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWnJMUi00TzFmYVBQZng0dzJrbzQxbnRRbXNaSWRUMkVnalhPaHdra09lSFp4OWpaeE8wN3l6a2ZrUWRJaDdtNlNCdDVoVGQxdFFLWnRRSlc5RjlyWW50bWk1OU5aS1hhZzNiVW53?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWnJMUi00TzFmYVBQZng0dzJrbzQxbnRRbXNaSWRUMkVnalhPaHdra09lSFp4OWpaeE8wN3l6a2ZrUWRJaDdtNlNCdDVoVGQxdFFLWnRRSlc5RjlyWW50bWk1OU5aS1hhZzNiVW53",
-        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1797773400.0
-    },
-    {
-        "id": "2df14b5e1a",
-        "title_fa": "دولت ترامپ ۷ میلیارد دلار سلاح به اسرائیل می‌فرستد؛ سنا به بررسی می‌پردازد",
-        "title_en": "Trump Admin To Send Israel Nearly $7 Billion In Arms, Senate Will Probe Trump’s War In Iran: Live Updates",
-        "summary": [
-            "فروش سلاح‌های پیشرفته به اسرائیل، فشار بر ایران را تقویت می‌کند",
-            "سناتور کیم از مقامات تجاری می‌خواهد استعفا دهند"
-        ],
-        "impact": "تقویت توان نظامی اسرائیل، تشدید تنش‌های منطقه‌ای",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
-        "clean_url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
-        "image": "http://www.bing.com/th?id=ONUT.GsYxJVJ26cdyqFddxLHV7g&pid=News",
-        "timestamp": 1797772980.0
-    },
-    {
-        "id": "f96cf07849",
-        "title_fa": "ایران یک‌روز تعطیلی دولت برای صرفه‌جویی در سوخت اعلام کرد",
-        "title_en": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
-        "summary": [
-            "دولت تصمیم گرفت تمام ادارات را یک‌روز ببندد تا مصرف گاز طبیعی کاهش یابد",
-            "این اقدام در واکنش به تحریم‌های دریایی آمریکا و کمبود گاز پیش از زمستان است",
-            "کاهش مصرف ممکن است فشار بر اقتصاد روزانه را بالا ببرد"
-        ],
-        "impact": "کاهش یک‌روزه فعالیت‌های دولتی، فشار بر خدمات عمومی و هزینه‌های روزمره را افزایش می‌دهد",
-        "tag": "سوخت",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Washington Examiner on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-orders-one-day-government-shutdown-to-conserve-fuel-amid-us-blockade/ar-AA2jZJra",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-orders-one-day-government-shutdown-to-conserve-fuel-amid-us-blockade/ar-AA2jZJra",
-        "image": "http://www.bing.com/th?id=ONUT.wR5J6iKMQqn-jXzMXCdhBA&pid=News",
-        "timestamp": 1797772422.0
-    },
-    {
-        "id": "0cf0d7714e",
-        "title_fa": "تیم ایزنتکوفت اسناد خالی دفتر نخست‌وزیر اسرائیل را کشف کرد",
-        "title_en": "Eisenkot's team discovers empty files, formatted hard disk drivers in PM's office — TV",
-        "summary": [
-            "هارد دیسک‌های فرمت‌شده و پوشه‌های خالی پس از استعفای نتانیاهو شناسایی شد",
-            "مخالفان ادعا می‌کنند این کار نقض قانون آرشیو است"
-        ],
-        "impact": "احتمال پیگرد قانونی و فشار سیاسی بر دولت جدید",
-        "tag": "اسرائیل",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2238553",
-        "clean_url": "https://tass.com/world/2238553",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797771360.0
-    },
-    {
-        "id": "285831128b",
-        "title_fa": "پوچتینو در قعر جدول هم امیدوار است: منچستریونایتد بازمی‌گردد",
-        "title_en": "پوچتینو در قعر جدول هم امیدوار است: منچستریونایتد بازمی‌گردد",
-        "summary": [
-            "مائوریسیو پوچتینو، سرمربی منچستریونایتد، پس از شکست مقابل آرسنال گفت: «از عملکرد و شخصیت بازیکنانم راضی‌ام و به آن‌ها افتخار می‌کنم. اگر این روند را ادامه دهیم، پیروز خواهیم شد. مطمئنم فصل را در جایگا..."
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202612209966",
-        "clean_url": "https://www.iranintl.com/202612209966",
-        "image": "http://www.bing.com/th?id=ONUT.DDBTYsfYjmk7W0yxbq_aTQ&pid=News",
-        "timestamp": 1797766440.0
-    },
-    {
-        "id": "f2f1cd306f",
-        "title_fa": "توافق احتمالی برای پایان جنگ ایران‑آمریکا",
-        "title_en": "What we know and don't know about the emerging deal to end the Iran war",
-        "summary": [
-            "مذاکرات صلح پیشرفت می‌کند اما هنوز جزئیات کلیدی نامشخص است.",
-            "ترامپ هشدار داد در صورت عدم توافق، جنگ دوباره آغاز می‌شود."
-        ],
-        "impact": "پیشرفت مذاکرات می‌تواند مسیر خروج از جنگ و رفع تحریم‌ها را هموار کند.",
-        "tag": "مذاکرات",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
-        "image": "http://www.bing.com/th?id=ONUT.5bcRXvxmlsoKCVC2xm9KDQ&pid=News",
-        "timestamp": 1797765120.0
     }
 ]
