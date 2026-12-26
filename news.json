@@ -1,5 +1,41 @@
 [
     {
+        "id": "15bac9e95f",
+        "title_fa": "پیش‌بینی: ترامپ برای فرار از خجالت، مقامات کلیدی را کنار می‌گذارد",
+        "title_en": "Trump predicted to make silent betrayal to escape more humiliation",
+        "summary": [
+            "تحلیل‌گران می‌گویند ترامپ احتمالاً به‌صورت ساکت یک مقام ارشد را حذف می‌کند تا از خجالت‌های اخیر فرار کند",
+            "این تصمیم می‌تواند نشانگر ناآرامی داخلی و بی‌ثباتی در رده‌های بالای دولت باشد"
+        ],
+        "impact": "تغییر در ترکیب تیم اجرایی می‌تواند سیاست‌های جاری را دچار نوسان کند",
+        "tag": "سیاسی",
+        "urgency": 2,
+        "sentiment": -0.5,
+        "source": "AlterNet on MSN",
+        "url": "https://www.msn.com/en-ca/news/other/trump-predicted-to-make-silent-betrayal-to-escape-more-humiliation/ar-AA2knr34?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-ca/news/other/trump-predicted-to-make-silent-betrayal-to-escape-more-humiliation/ar-AA2knr34",
+        "image": "https://www.bing.com/th?id=ONUT.Jz6ylruykypOFufbLJiD-Q",
+        "timestamp": 1798313711.241806
+    },
+    {
+        "id": "7402447984",
+        "title_fa": "ترامپ ادعای خسارت به پایگاه‌های نظامی را رد کرد",
+        "title_en": "Trump Attacks NBC Reporter For Question On Damage To Military Bases",
+        "summary": [
+            "ترامپ سؤال خبرنگار NBC درباره خسارت ایران به پایگاه‌های نظامی آمریکا را «خیال‌پردازی» نامید",
+            "او شبکه را «خبرهای جعلی» خواند و مسئولیت خسارت را به ایران نسبت داد"
+        ],
+        "impact": "هیچ اقدام عملی اعلام نشد؛ فقط توجیه رسانه‌ای برای حفظ تصویر قدرت",
+        "tag": "نظامی",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "Crooks and Liars",
+        "url": "https://crooksandliars.com/2026/12/trump-attacks-nbc-reporter-question-damage",
+        "clean_url": "https://crooksandliars.com/2026/12/trump-attacks-nbc-reporter-question-damage",
+        "image": "https://www.bing.com/th?id=ONUT.4B3yYeAhe_zWolUd7j5mFg",
+        "timestamp": 1798313711.2415855
+    },
+    {
         "id": "308b489827",
         "title_fa": "ترامپ تهدید به حمله نظامی به کوبا؛ ناو جنگی نزدیک ساحل",
         "title_en": "US Warship Sighted Off Cuban Coast as Trump Threatens Invasion",
@@ -5577,39 +5613,5 @@
         "clean_url": "https://www.yahoo.com/news/world/articles/2026-iran-war-changed-middle-174647219.html",
         "image": "http://www.bing.com/th?id=ONUT.1Xe0WzMLTw-_o3Si9AHzrw&pid=News",
         "timestamp": 1797846420.0
-    },
-    {
-        "id": "d6ba26a9a5",
-        "title_fa": "آیزنکوت مصالحه بر سر ممانعت از ایران مجهز به سلاح هسته‌ای را رد می‌کند",
-        "title_en": "Eisenkot rules out compromise on preventing a nuclear-armed Iran",
-        "summary": [
-            "Israeli Prime Minister Gadi Eisenkot said on Monday that Iran would top the agenda of his US visit and ruled out any compromise on preventing Tehran from acquiring nuclear weapons."
-        ],
-        "impact": "...",
-        "tag": "هسته‌ای",
-        "urgency": 6,
-        "sentiment": 0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612210342",
-        "clean_url": "https://www.iranintl.com/en/202612210342",
-        "image": "http://www.bing.com/th?id=ONUT.KeYL5pFNLfksZM8ypGm7mg&pid=News",
-        "timestamp": 1797844500.0
-    },
-    {
-        "id": "c03fb508e1",
-        "title_fa": "ایران مداخله در لبنان را تکذیب می‌کند و حزب الله را مایه افتخار می‌داند",
-        "title_en": "Iran denies interference in Lebanon, calls Hezbollah a source of pride",
-        "summary": [
-            "Iran denied interfering in Lebanon's internal affairs and described Hezbollah as a source of national pride for Lebanon, Foreign Ministry spokesperson Esmaeil Baghaei said on Monday. His remarks came in response to Lebanese Prime Minister Nawaf Salam's call for exclusive government control over weapons."
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612216054",
-        "clean_url": "https://www.iranintl.com/en/202612216054",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/21a57c73dbe38afe2031a4c9880cdaf468dc8b35-1200x800.jpg?rect=43,24,1109,738&amp;w=320&amp;h=213&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1797843180.0
     }
 ]
