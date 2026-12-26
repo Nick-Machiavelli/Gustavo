@@ -283,6 +283,26 @@
         "timestamp": 1798206814.0
     },
     {
+        "id": "fb63b345bb",
+        "title_fa": "تهدید IRGC: سوزاندن مراکز هوش مصنوعی آمریکا",
+        "title_en": "Iran’s Christmas warning to Trump: ‘We will turn US AI centres into ashes’",
+        "summary": [
+            "سپاه پاسداران به‌صورت علنی تهدید به نابود کردن زیرساخت‌های هوش مصنوعی آمریکا در خاورمیانه کرد؛ نشانگر تشدید جنگ سایبری است",
+            "این تهدید برای فشار بر ایالات متحده در قبال تحریم‌هاست؛ اما توان عملی برای تخریب واقعی مراکز AI مشکوک به نظر می‌رسد",
+            "در صورت تحقق، پروژه‌های نفت‑گاز تحت حمایت آمریکا ممکن است دچار اختلال شوند و جریان انرژی منطقه تحت فشار قرار گیرد",
+            "واشنطن احتمالاً سامانه‌های دفاع سایبری خود را تقویت می‌کند و خطر تشدید پاسخ نظامی را در پیش می‌گیرد"
+        ],
+        "impact": "افزایش تنش سایبری و خطر اختلال در پروژه‌های نفت‑گاز منطقه",
+        "tag": "سایبری",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Times Now on MSN",
+        "url": "https://www.msn.com/en-in/news/other/iran-s-christmas-warning-to-trump-we-will-turn-us-ai-centres-into-ashes/ar-AA2kl4Zb",
+        "clean_url": "https://www.msn.com/en-in/news/other/iran-s-christmas-warning-to-trump-we-will-turn-us-ai-centres-into-ashes/ar-AA2kl4Zb",
+        "image": "http://www.bing.com/th?id=ONUT.eBqUMelaim4jWBehCtl3Kg&pid=News",
+        "timestamp": 1798206071.0
+    },
+    {
         "id": "fdbf1016e9",
         "title_fa": "قیمت نفت به‌دلیل خطرات حمل‌ونقل خلیج بالا رفت",
         "title_en": "Oil Prices Rise as Middle East Shipping Risks Escalate",
@@ -5579,25 +5599,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XQVFLa3ptaHhCQTRXek1Vb1RGRGlNMDFZUGJXSUMzWDlXVTdrcTdvSTQ3NC1VMmZ3aU5tdC1WLW9VMDFSMjdsVEhVcHR4cVNRUnc",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1797816261.0
-    },
-    {
-        "id": "6e5bbd591e",
-        "title_fa": "اسنکوت با ترامپ در مار‑آ‑لاگو درباره ایران",
-        "title_en": "From Iran To Gaza: Eisenkot Faces Trump With Israel’s Next Moves On The Line",
-        "summary": [
-            "اسنکوت نخستین دیدار خود با ترامپ را در مار‑آ‑لاگو دارد",
-            "برنامه مذاکرات شامل برنامه هسته‌ای ایران و آتش‌بس غزه است",
-            "اسنکوت تأکید کرد که جلوگیری از دست‌یابی ایران به سلاح هسته‌ای اولویت اصلی دولت اوست",
-            "دیدار کوتاه و متمرکز پیش‌بینی می‌شود اما می‌تواند مسیر دیپلماسی خاورمیانه را تحت تأثیر قرار دهد"
-        ],
-        "impact": "ممکن است تصمیمات اسنکوت در مار‑آ‑لاگو مسیر مذاکرات هسته‌ای ایران را تغییر دهد",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.0,
-        "source": "Times Now",
-        "url": "https://www.timesnownews.com/world/middle-east/us-president-donald-trump-israel-pm-gadi-eisenkot-mar-a-lago-meeting-iran-war-gaza-hamas-article-156709398",
-        "clean_url": "https://www.timesnownews.com/world/middle-east/us-president-donald-trump-israel-pm-gadi-eisenkot-mar-a-lago-meeting-iran-war-gaza-hamas-article-156709398",
-        "image": "https://www.bing.com/th?id=ONUT.1nxEbBNyne2aB-HOZjnKqQ",
-        "timestamp": 1797815583.0
     }
 ]
