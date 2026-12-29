@@ -1,5 +1,24 @@
 [
     {
+        "id": "5cb4e770b2",
+        "title_fa": "تحریم خبری ترامپ: دلایل داخلی",
+        "title_en": "Trump's press ban wasn't random. His own advisers saw the dangers.",
+        "summary": [
+            "مشاوران ترامپ خطرات فشار بر رسانه‌ها را پیش‌بینی کردند",
+            "ممنوعیت انتشار بیانیه‌ها به‌عنوان ابزار کنترل نظرات عمومی استفاده شد",
+            "این اقدام باعث نگرانی کنگره برای محدود کردن قدرت رئیس‌جمهور شد"
+        ],
+        "impact": "افزایش تنش بین رئیس‌جمهور و کنگره",
+        "tag": "رسانه",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "cleveland.com on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trumps-press-ban-wasnt-random-his-own-advisers-saw-the-dangers/ar-AA2kyywP?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-us/news/other/trumps-press-ban-wasnt-random-his-own-advisers-saw-the-dangers/ar-AA2kyywP",
+        "image": "https://www.bing.com/th?id=ONUT.nWzigwXpc_G__EtEJ6jCZg",
+        "timestamp": 1798571205.1271114
+    },
+    {
         "id": "67b91ec4bb",
         "title_fa": "آرمسترانگ ویلیامز: سالی که آمریکا گذشته خود را جشن گرفت و آینده خود را رهن کرد |",
         "title_en": "Armstrong Williams: The year America celebrated its past and mortgaged its future | STAFF COMMENTARY",
@@ -384,6 +403,25 @@
         "timestamp": 1798526160.0
     },
     {
+        "id": "a587f66ca5",
+        "title_fa": "بیفوما به پرسپولیس بازمی‌گردد",
+        "title_en": "پس از جلسه با تارتار و حدادی؛ بیفوما در کیش به پرسپولیس برمی‌گردد",
+        "summary": [
+            "مهاجم کنگویی پس از سه هفته غیبت، به اردوی کیش پرسپولیس می‌پیوندد",
+            "اختلاف حقوقی و حکم محرومیت شش‌ماهه FIFA باعث طولانی شدن غیبت شد",
+            "سرمربی تیم برای بازگشت او به کمیته انضباطی فشار می‌آورد"
+        ],
+        "impact": "تقویت خط حمله پرسپولیس در نیم‌فصل",
+        "tag": "ورزش",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "ایران اینترنشنال",
+        "url": "https://www.iranintl.com/202612290519",
+        "clean_url": "https://www.iranintl.com/202612290519",
+        "image": "http://www.bing.com/th?id=ONUT.AOTFtZ5t_ft2bWasCNbYAQ&pid=News",
+        "timestamp": 1798517640.0
+    },
+    {
         "id": "4afb9bd074",
         "title_fa": "انحصاری-ایران تسلیحات و پول نقد را به متحد شبه نظامیان عراقی که با فشار دولت مواجه است، افزایش می‌دهد",
         "title_en": "Exclusive-Iran boosts arms and cash to Iraqi militia ally facing government pressure",
@@ -629,6 +667,26 @@
         "timestamp": 1798492102.2402663
     },
     {
+        "id": "47e25a1311",
+        "title_fa": "ترامپ پس از کوبا ۸ کشور را هدف گرفت",
+        "title_en": "Trump's war record, after Cuba: First US president since WWII to strike 8 countries in one term",
+        "summary": [
+            "در دوره اول ترامپ، ایالات متحده به‌صورت مستقیم به هشت کشور حمله کرد",
+            "این حملات باعث پرسش‌های حقوقی و اخلاقی شد",
+            "جامعه بین‌المللی نسبت به این سیاست واکنش‌های متفاوتی نشان داد",
+            "پیشینه نظامی ترامپ می‌تواند بر تصمیمات آینده تأثیر بگذارد"
+        ],
+        "impact": "افزایش ریسک مواجهه نظامی آمریکا در مناطق مختلف",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "Times Now",
+        "url": "https://www.msn.com/en-in/news/other/trump-s-war-record-after-cuba-first-us-president-since-wwii-to-strike-8-countries-in-one-term/ar-AA2kurt3",
+        "clean_url": "https://www.msn.com/en-in/news/other/trump-s-war-record-after-cuba-first-us-president-since-wwii-to-strike-8-countries-in-one-term/ar-AA2kurt3",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuT1S.img?w=768&h=432&m=6&x=21&y=56&s=272&d=103",
+        "timestamp": 1798491813.0
+    },
+    {
         "id": "d7b308366c",
         "title_fa": "ایران برنامه هسته‌ای را ادامه می‌دهد",
         "title_en": "Iran Vows To Continue Nuclear Programme, Rejects Pressure To Transfer Enriched Uranium",
@@ -852,6 +910,26 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGt5OGJHX20zd0thLWNPZjd1UGJoMDN4MzdOLU1xSk9TZzdma0Nwc2NuZk1OS3hSVDNlUUI1dEpWLUgzWkMtSWNaVUcwRHZpcUh0ZUhLbDY5ZUgzbTBrc29TYUdhbDFjazhUMEZna1ZoS01YNWtqTGdnLWY2OHplMTRCeDJLSU4telZvOVBycEtIY3lsZXVMYWZR",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798487360.0
+    },
+    {
+        "id": "f60e6ffca8",
+        "title_fa": "ترامپ روابط جهانی را به چالش می‌کشد",
+        "title_en": "Trump tests friendships everywhere in attempt to form new world order",
+        "summary": [
+            "ترامپ در سال ۲۰۲۶ با سفرهای متعدد سعی کرد هم‌پیمانان را به سمت خود جذب کند",
+            "بسیاری از کشورهای همسایه به دنبال گزینه‌های دیگر رفتند",
+            "این رفتار باعث بی‌ثباتی در سیاست‌های منطقه‌ای شد",
+            "واکنش‌های داخلی و خارجی نشان از فشارهای جدید دارد"
+        ],
+        "impact": "تغییر تعادل قدرت در خاورمیانه و آمریکای لاتین",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/29/politics/video/trump-tests-friendships-new-world-order-digvid",
+        "clean_url": "https://www.cnn.com/2026/12/29/politics/video/trump-tests-friendships-new-world-order-digvid",
+        "image": "https://www.bing.com/th?id=ONUT.MNN8NGIwbM0yZdVeZ4yOKA",
+        "timestamp": 1798484799.0
     },
     {
         "id": "e03a78a8ce",
@@ -1306,6 +1384,25 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-rejects-us-move-for-direct-negotiations-over-war/ar-AA2ktY1H",
         "image": "http://www.bing.com/th?id=ONUT.UdAI-uFIlmFHMYFf-GWJdQ&pid=News",
         "timestamp": 1798442460.0
+    },
+    {
+        "id": "8b81836a7b",
+        "title_fa": "ترامپ: ایران باید رفتار کند",
+        "title_en": "Vance, Bessent Reportedly Proposed Direct Talks With Iran in Attempt To Avoid 'Escalation'",
+        "summary": [
+            "ترامپ گفت وضعیت اقتصادی ایران وخیم است و باید رفتار کند",
+            "واسطه‌های ونس و بسنت پیشنهاد مذاکرات مستقیم برای جلوگیری از تشدید درگیری‌ها دادند",
+            "ایالات متحده تحریم‌ها را ادامه می‌دهد اما حملات هوایی را متوقف کرد"
+        ],
+        "impact": "احتمال کاهش تنش‌های نظامی در کوتاه‌مدت",
+        "tag": "ایران",
+        "urgency": 6,
+        "sentiment": -0.1,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/vance-bessent-reportedly-proposed-direct-150901805.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/vance-bessent-reportedly-proposed-direct-150901805.html",
+        "image": "http://www.bing.com/th?id=ONUT.sLlzwDGe11mdSooIjPvfkg&pid=News",
+        "timestamp": 1798441680.0
     },
     {
         "id": "e0592a2488",
@@ -5546,97 +5643,5 @@
         "clean_url": "https://scanx.trade/stock-market-news/global/oil-futures-slip-iran-vessel-strikes-continue-schiff-questions-trump/59642836",
         "image": "https://news-images.dhan.co/oil-futures-slip-iran-vessel-strikes-continue-schiff-questions-trump.jpg",
         "timestamp": 1798112940.0
-    },
-    {
-        "id": "edd93e1ba4",
-        "title_fa": "حمله به تانکر نزدیک عمان؛ تلفات متعدد",
-        "title_en": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
-        "summary": [
-            "کشتی‌بار نفتی توسط نیروهای ایرانی مورد هدف قرار گرفت؛ چند کشتی‌نشان کشته شد.",
-            "ایالات متحده هنوز به توافق‌نامه‌اش پایبند نیست؛ تنش در خلیج حفظ می‌شود."
-        ],
-        "impact": "اختلال در حمل و نقل نفت خلیج، افزایش هزینه‌های حمل",
-        "tag": "نیروهای_دریایی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html",
-        "clean_url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html",
-        "image": "http://www.bing.com/th?id=ONUT.dCdVd7YqlW9D5gbqTNvUkQ&pid=News",
-        "timestamp": 1798112040.0
-    },
-    {
-        "id": "347e25e152",
-        "title_fa": "ایران و ترامپ نباید سلاح هسته‌ای داشته باشند",
-        "title_en": "Neither Iran nor Trump should have nuclear weapons",
-        "summary": [
-            "نویسنده معتقد است هر دو طرف، ایران و ایالات متحده، باید از توسعه سلاح هسته‌ای خودداری کنند",
-            "این موضع می‌کوشد خطر تشدید رقابت هسته‌ای و تهدید امنیت منطقه‌ای را کاهش دهد"
-        ],
-        "impact": "تأثیر محدود بر دیپلماسی؛ فقط به‌عنوان یک صدای مخالف در گفتمان عمومی باقی می‌ماند",
-        "tag": "هسته‌ای",
-        "urgency": 2,
-        "sentiment": -0.3,
-        "source": "Aspen Daily News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThBUkxENHZEQm16bWQ5Z2FxZUtLTFlmTVZhZmNGQWQtc3ZXSTI3Nm11NXZZZVBtNE1jd2MxTnliUUN2RHBQdzZ0TkRBNVA0TXQ3RVhEd3Fwb1BfaHdkbzZwNFlHbUxYN1JBYl9kT19yY2RqdGFHSkVzbDA1ZEtHRGhJYmRkSlQzNW1oTnh6NDZvOUtWMjJNMEc5bU9wenM?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThBUkxENHZEQm16bWQ5Z2FxZUtLTFlmTVZhZmNGQWQtc3ZXSTI3Nm11NXZZZVBtNE1jd2MxTnliUUN2RHBQdzZ0TkRBNVA0TXQ3RVhEd3Fwb1BfaHdkbzZwNFlHbUxYN1JBYl9kT19yY2RqdGFHSkVzbDA1ZEtHRGhJYmRkSlQzNW1oTnh6NDZvOUtWMjJNMEc5bU9wenM",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798102200.0
-    },
-    {
-        "id": "73bf70fbed",
-        "title_fa": "نتانیاهو خواستار حملهٔ نظامی به ایران",
-        "title_en": "\"The hour is near. You have to act\": Netanyahu urges Trump to launch fresh military strikes on Iran",
-        "summary": [
-            "نتانیاهو در مصاحبه با Fox & Friends خواستار حملات هوایی جدید علیه ایران شد",
-            "او تأکید کرد تحریم‌ها برای سرنگونی رژیم کافی نیست",
-            "این اظهارات فشار روانی بر تهران را افزایش می‌دهد و خطر تشدید تنش را بالا می‌برد"
-        ],
-        "impact": "فراخوان نتانیاهو احتمال ارتقای عملیات نظامی علیه ایران را افزایش می‌دهد",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "PRIMETIMER",
-        "url": "https://www.primetimer.com/news/the-blockade-by-itself-will-not-bring-down-the-iranian-regime-netanyahu-urges-trump-to-launch-fresh-military-strikes-on-iran",
-        "clean_url": "https://www.primetimer.com/news/the-blockade-by-itself-will-not-bring-down-the-iranian-regime-netanyahu-urges-trump-to-launch-fresh-military-strikes-on-iran",
-        "image": "https://d1rldr9jdodfaa.cloudfront.net/resized-images/620/01MAFYHQN54C7T6MVKYB78ETYS/20261222_223928_2253971050.webp",
-        "timestamp": 1798101900.0
-    },
-    {
-        "id": "9dbf3dfacf",
-        "title_fa": "نفت به اظهارات ترامپ مبنی بر رد اقدام فوری ایران سقوط کرد",
-        "title_en": "Oil falls on Trump comments ruling out immediate Iran action",
-        "summary": [
-            "Oil falls on Trump comments ruling out immediate Iran action Reuters"
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
-        "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798097855.0
-    },
-    {
-        "id": "2f0a226e30",
-        "title_fa": "ایران با جنگ مخالفان داخلی را سرکوب می‌کند",
-        "title_en": "Iran uses war with US and Israel to crush dissent, UN investigators say",
-        "summary": [
-            "محققان سازمان ملل ادعا کردند ایران از جنگ با آمریکا و اسرائیل برای سرکوب مخالفان داخلی استفاده می‌کند",
-            "دستگیری‌های گسترده، محدودیت‌های اینترنتی و فشار بر رسانه‌ها به‌عنوان ابزارهای سرکوب ذکر شد",
-            "این اقدام‌ها با توجیه دفاع از منافع ملی در برابر تهدیدات خارجی توجیه می‌شود",
-            "جامعه بین‌المللی خواستار بررسی مستقل حقوق بشر در ایران شد"
-        ],
-        "impact": "سرکوب داخلی می‌تواند نارضایتی عمومی را افزایش دهد و فشار بین‌المللی را تقویت کند",
-        "tag": "حقوق",
-        "urgency": 6,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrazNKV1lHUGRPaDZQcUE1OEx0andGQndQWldSdHFqNnBDdzRmVFdXUC1SVFIzdXh4d0NVYlZlSE4tM3pKd3FCbGpuc3lhamFVeVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrazNKV1lHUGRPaDZQcUE1OEx0andGQndQWldSdHFqNnBDdzRmVFdXUC1SVFIzdXh4d0NVYlZlSE4tM3pKd3FCbGpuc3lhamFVeVE",
-        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798096918.0
     }
 ]
