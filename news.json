@@ -1,5 +1,62 @@
 [
     {
+        "id": "4a07a23311",
+        "title_fa": "انتقام ترامپ از نئوکون‌ها: تقلید از آن‌ها",
+        "title_en": "Trump’s revenge against the neocons: imitating them",
+        "summary": [
+            "نویسنده می‌گوید ترامپ با حمله به نئوکون‌ها سعی در جلب حمایت مخالفان دارد",
+            "به‌خصوص به رژیم‌های سرکوبگر مانند ونزوئلا، ایران و کوبا اشاره می‌کند",
+            "این ریتوریک می‌تواند روابط آمریکا با این کشورها را پیچیده‌تر کند"
+        ],
+        "impact": "تشدید تنش‌های دیپلماتیک آمریکا با ایران",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/opinions/2026/12/29/trump-had-his-revenge-neocons/",
+        "clean_url": "https://www.washingtonpost.com/opinions/2026/12/29/trump-had-his-revenge-neocons",
+        "image": "https://www.bing.com/th?id=ONUT.i3ELu6NF-eO1D17usN3afw",
+        "timestamp": 1798544366.379723
+    },
+    {
+        "id": "6738fbfc51",
+        "title_fa": "حمله به کوبا: تلاشی برای منحرف کردن نگاه",
+        "title_en": "The Cuba attack: A desperate attempt to distract",
+        "summary": [
+            "مقاله ادعا می‌کند حمله به کوبا صرفاً حواس‌پرتی از مشکلات داخلی ایران است",
+            "به سقوط امتیازهای بین‌المللی ایران و پرونده اپستین اشاره دارد",
+            "بدون ارائه شواهد ملموس، تحلیل بیشتر دشوار است"
+        ],
+        "impact": "تقویت روایت ضد‌ایرانی در رسانه‌های مخالف",
+        "tag": "سیاست",
+        "urgency": 3,
+        "sentiment": -0.1,
+        "source": "Al Jazeera on MSN",
+        "url": "https://www.msn.com/en-us/news/other/the-cuba-attack-a-desperate-attempt-to-distract/ar-AA2kxs9K?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-us/news/other/the-cuba-attack-a-desperate-attempt-to-distract/ar-AA2kxs9K",
+        "image": "https://www.bing.com/th?id=ONUT.OB9Zs_QGJBSgcNHs0YcEhA",
+        "timestamp": 1798544366.378289
+    },
+    {
+        "id": "df6f842e3d",
+        "title_fa": "ایران به پیش‌نویس صلح آمریکا شک می‌کند",
+        "title_en": "Iran Casts Doubt on U.S. Peace Overture as Reformists Challenge Tehran’s Hard Line",
+        "summary": [
+            "ایران اعلام کرد مذاکرات صلحی آمریکا را جدی نمی‌گیرد",
+            "اصلاح‌طلبان در داخل کشور به سخت‌گیری‌های حکومتی فشار می‌آورند",
+            "این تضاد می‌تواند مانع پیشرفت هرگونه توافق شود"
+        ],
+        "impact": "کاهش امید به رفع تنش‌های هسته‌ای",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Jerusalem Center for Security and Foreign Affairs",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDJoMHJ1RDJ2dzVoRkxOeHc3T2tHWEU3UGV0SXRTc3FYLTZLTU9rTU94RHIxVkNzbVpkU25Wd3lQdzZESWgwWmtYXzMyWWtMOGJTVFVXUkRWWG4xSWdlRlRVclRUU2k5V3JiS29vYThDWDFJaXdFa1Jvem5aeWpaVGlDc0ZZYVNNaHJFQXBlRi1ZQ1ZScWNIODVYTmhrTTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDJoMHJ1RDJ2dzVoRkxOeHc3T2tHWEU3UGV0SXRTc3FYLTZLTU9rTU94RHIxVkNzbVpkU25Wd3lQdzZESWgwWmtYXzMyWWtMOGJTVFVXUkRWWG4xSWdlRlRVclRUU2k5V3JiS29vYThDWDFJaXdFa1Jvem5aeWpaVGlDc0ZZYVNNaHJFQXBlRi1ZQ1ZScWNIODVYTmhrTTQ",
+        "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798542235.0
+    },
+    {
         "id": "17aac58c99",
         "title_fa": "روش دیوانگی ترامپ در سیاست خارجی",
         "title_en": "There is a method to Trump’s madness, but will it benefit America?",
@@ -91,6 +148,25 @@
         "timestamp": 1798534606.0
     },
     {
+        "id": "3d645fa3b7",
+        "title_fa": "گالری ویدئویی فرماندهی مرکزی آمریکا",
+        "title_en": "U.S. Central Command Video Gallery",
+        "summary": [
+            "گالری ویدئویی فرماندهی مرکزی آمریکا شامل تصاویر عملیات نظامی است",
+            "بدون توضیح جزئیات، فقط لینک به محتواست",
+            "محتوا می‌تواند برای تحلیل‌های نظامی مفید باشد"
+        ],
+        "impact": "ارائه شواهد تصویری برای ارزیابی حضور نظامی آمریکا",
+        "tag": "نظامی",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "U.S. Central Command (.mil)",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdUZpaEJ4VVFlR0lXZEx4Sk83c2RnN2hWVnl2WTZfaHo5MWNURElXQUVHd1VTS1lDMGtIOGhPZ2dPS2h5ZXlSWElqRndEV1RuWjJMNXZxaTdyUUJEVGdtQlIxV212UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdUZpaEJ4VVFlR0lXZEx4Sk83c2RnN2hWVnl2WTZfaHo5MWNURElXQUVHd1VTS1lDMGtIOGhPZ2dPS2h5ZXlSWElqRndEV1RuWjJMNXZxaTdyUUJEVGdtQlIxV212UQ",
+        "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798534586.0
+    },
+    {
         "id": "822dd736a2",
         "title_fa": "خلاصه وضعیت خاورمیانه و شمال آفریقا",
         "title_en": "Middle East and north Africa",
@@ -107,6 +183,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mUXo4RzBTYnBSblRjT0IyTFFSSWE0b2ZyQlR6RHVPMGdMd1dHTDhYTGxsXzQ4MERJUTNsV2c1YzVxQnA1VFBEc0VlYmgtcDBzSFUtZ1JZWQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798533243.0
+    },
+    {
+        "id": "449807d698",
+        "title_fa": "قطعی برق، بیکاری کارگران پارس جنوبی",
+        "title_en": "Blackouts cost Iran's workers their jobs as middlemen keep grip on South Pars",
+        "summary": [
+            "قطع برق مستمر کارخانجات را به تعطیلی اجباری می‌کشاند",
+            "کارگران قراردادی بدون حقوق ثابت، تحت فشار واسطه‌ها هستند",
+            "کاهش تولید گاز پارس جنوبی می‌تواند صادرات انرژی را تهدید کند"
+        ],
+        "impact": "کاهش تولید گاز و بیکاری گسترده در بخش انرژی",
+        "tag": "انرژی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612295268",
+        "clean_url": "https://www.iranintl.com/en/202612295268",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/2311dde07a51428a11f9809d45a055c93808e587-1160x774.jpg?rect=0,1,1160,773&w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1798533180.0
     },
     {
         "id": "95d598cd88",
@@ -505,6 +600,25 @@
         "timestamp": 1798487526.7284122
     },
     {
+        "id": "0e6e47f8de",
+        "title_fa": "رسانه‌های سپاه مارشی را به دادگاه می‌کشند",
+        "title_en": "IRGC-linked media challenges Marashi to sue over alleged Witkoff meeting",
+        "summary": [
+            "رسانه تسنیم ادعا کرد مارشی با استیو ویتکاف در ترکیه ملاقات کرده",
+            "مارشی رد کرد و گفت حق شکایت دارد",
+            "اگر ادعاها درست باشد، نشان‌دهنده نفوذ خارجی در سیاست داخلی است"
+        ],
+        "impact": "افزایش تنش بین اصلاح‌طلبان و سپاه، احتمال پیگیری قضایی",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612289682",
+        "clean_url": "https://www.iranintl.com/en/202612289682",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/6e546595203132d27686c4ed742db8b3cec06373-1500x1000.jpg?w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1798487400.0
+    },
+    {
         "id": "4e9d104803",
         "title_fa": "ترامپ می‌گوید دوره نهایی تهران آغاز شده",
         "title_en": "Iran war latest: Trump says Tehran is in its ‘final period’",
@@ -615,6 +729,25 @@
         "clean_url": "https://www.agcnews.eu/israeliranwar-middle-east-high-tensions-between-washington-tehran-and-tel-aviv-baghaei-damascus-must-pay-its-debts-to-us",
         "image": "http://www.bing.com/th?id=ONUT.XL0lCt0Hm4Hh8c63-PtNfw&pid=News",
         "timestamp": 1798473540.0
+    },
+    {
+        "id": "250cf17fd6",
+        "title_fa": "دستمزدهای دولتی ۶۰٪ می‌رسند، کمک‌های رفاهی کاهش می‌یابد",
+        "title_en": "Iran promises salary hikes for public employees, pensioners, while cutting welfare assistance",
+        "summary": [
+            "دولت برنامه ۶۰٪ افزایش حقوق و مستمری‌ها را برای ۲۰۲۷‑۲۸ اعلام کرد",
+            "در عین حال بودجه کمک‌های رفاهی به شدت کاهش می‌یابد",
+            "این ترکیب می‌تواند تورم را تشدید کند ولی رضایت عمومی را بالا ببرد"
+        ],
+        "impact": "افزایش هزینه‌های دولت و فشار بر تورم",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "The Jerusalem Post",
+        "url": "https://www.msn.com/en-us/money/economy/iran-promises-salary-hikes-for-public-employees-pensioners-while-cutting-welfare-assistance/ar-AA2ktIv0",
+        "clean_url": "https://www.msn.com/en-us/money/economy/iran-promises-salary-hikes-for-public-employees-pensioners-while-cutting-welfare-assistance/ar-AA2ktIv0",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktoyZ.img?w=768&amp;h=432&amp;m=6&amp;x=426&amp;y=457&amp;s=110&amp;d=110",
+        "timestamp": 1798466595.0
     },
     {
         "id": "3e24bfa369",
@@ -5513,132 +5646,5 @@
         "clean_url": "https://redstate.com/streiff/2026/12/24/us-blockade-crushes-irans-crude-exports-to-zero-as-the-regimes-cash-flow-dies-n2210848",
         "image": "http://www.bing.com/th?id=ONUT.rEwhRAS_GRT10AVNDuyBGw&pid=News",
         "timestamp": 1798087200.0
-    },
-    {
-        "id": "1db5cacc35",
-        "title_fa": "استراتژی ترامپ در ایران روی خلبان خودکار است – و تهران بوی خون می‌دهد",
-        "title_en": "Trump’s Iran strategy is on autopilot — and Tehran smells blood",
-        "summary": [
-            "Late Tuesday, new Israeli Prime Minister Gadi Eisenkot met President Donald Trump at Mar-a-Lago, with Iran top of the agenda. Before the meeting, Trump told Axios that his Israeli counterpart would be..."
-        ],
-        "impact": "...",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0,
-        "source": "Washington Examiner on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-s-iran-strategy-is-on-autopilot-and-tehran-smells-blood/ar-AA2kgMRK",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-s-iran-strategy-is-on-autopilot-and-tehran-smells-blood/ar-AA2kgMRK",
-        "image": "http://www.bing.com/th?id=ONUT.ldTleVp3XayXQoCnmVqqrQ&pid=News",
-        "timestamp": 1798084800.0
-    },
-    {
-        "id": "50a0de5d19",
-        "title_fa": "نیاز به بودجهٔ حمایتی در برابر تحریم‌ها",
-        "title_en": "Iran MP calls for protecting livelihoods as sanctions cripple economy",
-        "summary": [
-            "نخل‌حسامی تأکید کرد بودجهٔ 2027 باید حقوق و کالاهای اساسی را مطابق تورم پوشش دهد",
-            "منابع مالی پایدار برای حمایت از کارگران، بازنشستگان و خانوارهای آسیب‌پذیر درخواست شد",
-            "هزینه‌های نظامی به‌عنوان اولویت مالی جداگانه مطرح شد",
-            "تحریم‌ها اقتصاد را به‌سختی می‌کشد"
-        ],
-        "impact": "فشارهای تحریمی باعث کاهش توان خرید خانوارها و تضعیف رشد اقتصادی می‌شود",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612245748",
-        "clean_url": "https://www.iranintl.com/en/202612245748",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/79c2edb3c57d957b7447c0fed62b71f9e81fd167-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798078200.0
-    },
-    {
-        "id": "fbd73d7209",
-        "title_fa": "ترامپ با ایران در نقطهٔ بحرانی",
-        "title_en": "Trump May Have to Eat Crow on Iran",
-        "summary": [
-            "فریدمن گزارش می‌کند ترامپ در مواجهه با تحریم‌ها و فشارهای داخلی به ایران بی‌راه‌حل مانده است",
-            "این عدم وضوح می‌تواند به تضعیف موضع آمریکا در خاورمیانه منجر شود"
-        ],
-        "impact": "بی‌تدبیری ترامپ می‌تواند موضع آمریکا را در خاورمیانه تضعیف کند",
-        "tag": "تحریم",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html",
-        "clean_url": "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html",
-        "image": "http://www.bing.com/th?id=ONUT.gUjkQJT2HFZqO4Yb9D8d2A&pid=News",
-        "timestamp": 1798077300.0
-    },
-    {
-        "id": "266d48ce1b",
-        "title_fa": "کاهش مصرف گاز خانگی برای نجات کارخانه‌ها",
-        "title_en": "Iran must cut household gas use to save factories, state media says",
-        "summary": [
-            "تقاضای گاز در اوج زمستان به ۱٫۱ میلیارد متر مکعب می‌رسد در حالی که عرضه تنها ۸۰۰ میلیون است",
-            "دولت برای جلوگیری از تعطیلی گسترده صنایع، مصرف خانگی را اولویت می‌دهد؛ کلاس‌های دانشگاهی آنلاین و قطع برق دو ساعته اجرا شد"
-        ],
-        "impact": "کاهش تولید صنعتی و صادرات، فشار بر بیکاری و تورم",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612245561",
-        "clean_url": "https://www.iranintl.com/en/202612245561",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/4afafe69cfc649231f89ae1b27fc1940c206698a-909x682.jpg?w=320&h=240&q=90&fit=max&auto=format",
-        "timestamp": 1798077000.0
-    },
-    {
-        "id": "8e0d678e34",
-        "title_fa": "ترامپ هدف جدید: کوبا پس از وینزویلا و ایران",
-        "title_en": "Expert spots horrifying pattern in gaslighting Trump's war threats",
-        "summary": [
-            "ترامپ کوبا را هدف نظامی بعد از شکست در وینزویلا و ایران می‌داند",
-            "این تهدید می‌تواند فشار دیپلماتیک آمریکا را در کارائیب شدیدتر کند"
-        ],
-        "impact": "افزایش تنش‌های نظامی در منطقه کارائیب و خطر واکنش‌های متقابل",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Raw Story on MSN",
-        "url": "https://www.msn.com/en-nz/news/other/expert-spots-horrifying-pattern-in-gaslighting-trumps-war-threats/ar-AA2keu5t?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-nz/news/other/expert-spots-horrifying-pattern-in-gaslighting-trumps-war-threats/ar-AA2keu5t",
-        "image": "https://www.bing.com/th?id=ONUT.K_4fuBNs5gPx49kcpM51OQ",
-        "timestamp": 1798076583.8492477
-    },
-    {
-        "id": "d2667c65c0",
-        "title_fa": "تد کروز به پیروزی‌های سیاسی ترامپ افتخار می‌کند",
-        "title_en": "Ted Cruz heralds Trump's political wins in one way he's sure to hate",
-        "summary": [
-            "تد کروز در مصاحبه جدید به دستاوردهای انتخاباتی ترامپ اشاره کرد",
-            "این حمایت می‌تواند پایه‌گذار اتحاد رپبلیکن‌های حامی ترامپ در کنگره شود"
-        ],
-        "impact": "تقویت ائتلاف داخلی حزب جمهوری‌خواه در مقابل مخالفان",
-        "tag": "سیاسی",
-        "urgency": 2,
-        "sentiment": 0.2,
-        "source": "HuffPost on MSN",
-        "url": "https://www.msn.com/en-us/news/other/ted-cruz-heralds-trump-s-political-wins-in-one-way-he-s-sure-to-hate/ar-AA2kemS3?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-us/news/other/ted-cruz-heralds-trump-s-political-wins-in-one-way-he-s-sure-to-hate/ar-AA2kemS3",
-        "image": "https://www.bing.com/th?id=ONUT.AQzH4eFbfC1K_MeB9icRZw",
-        "timestamp": 1798076583.8490627
-    },
-    {
-        "id": "c42fbe8108",
-        "title_fa": "ترامپ تصمیم‌گیری نزدیک برای حمله نظامی به کوبا",
-        "title_en": "VS beslissen komende weken over militaire actie tegen Cuba",
-        "summary": [
-            "ترامپ در چند هفته آینده تصمیم می‌گیرد آیا به کوبا حمله نظامی می‌کند",
-            "این حرکت می‌تواند تنش‌های منطقه‌ای را تشدید کند و روابط آمریکا‑لاتین‌امریکا را تحت فشار قرار دهد"
-        ],
-        "impact": "اگر حمله اجرا شود، فشار نظامی آمریکا بر کوبا و واکنش‌های بین‌المللی بالا می‌رود",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "ANP on MSN",
-        "url": "https://www.msn.com/nl-nl/nieuws/other/vs-beslissen-komende-weken-over-militaire-actie-tegen-cuba/ar-AA2kit7Q?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/nl-nl/nieuws/other/vs-beslissen-komende-weken-over-militaire-actie-tegen-cuba/ar-AA2kit7Q",
-        "image": "https://www.bing.com/th?id=ONUT.hB4Y2Tv-rF8sZUHRTtUZmw",
-        "timestamp": 1798076123.0
     }
 ]
