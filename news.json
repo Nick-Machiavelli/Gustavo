@@ -308,6 +308,42 @@
         "timestamp": 1798576202.0
     },
     {
+        "id": "5eaa83f8be",
+        "title_fa": "شرکت‌های هوش مصنوعی نیاز به نظارت مستقل دارند",
+        "title_en": "Who checks the kitchen? AI companies need a mashgiach",
+        "summary": [
+            "محققان AI در دادگاه آمریکا شهادت دادند که شرکت‌ها نظارت کافی ندارند",
+            "دادخواست ایالات برای توقف توسعه مدل‌های پیشرفته تا تأیید مستقل، فشار قانونی بر صنعت AI را نشان می‌دهد"
+        ],
+        "impact": "توسعه مدل‌های پیشرفته AI در آمریکا ممکن است به تعویق بیفتد",
+        "tag": "هوش مصنوعی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "jewishpostandnews",
+        "url": "https://jewishpostandnews.ca/features/who-checks-the-kitchen-ai-companies-need-a-mashgiach/",
+        "clean_url": "https://jewishpostandnews.ca/features/who-checks-the-kitchen-ai-companies-need-a-mashgiach",
+        "image": "https://jewishpostandnews.ca/wp-content/uploads/2026/12/Mashgiach.png",
+        "timestamp": 1798575900.0
+    },
+    {
+        "id": "0e3ca87ce4",
+        "title_fa": "راهنمای آنلاین کازینو منیتوبا: قوانین و ریسک‌ها",
+        "title_en": "Manitoba Online Casino Independent guide · 18+",
+        "summary": [
+            "منیتوبا تنها کازینوی آنلاین تحت مجوز است؛ شش سایت خارجی بدون مجوز فعالیت می‌کنند",
+            "شرکت در این سایت‌ها می‌تواند تحت ماده 207(3) قانون کیفری به جرم خلاصه‌محکوم تبدیل شود"
+        ],
+        "impact": "شرکت‌کنندگان خطر جریمه و پیگرد قانونی را دارند",
+        "tag": "قمار",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "jewishpostandnews",
+        "url": "https://jewishpostandnews.ca/features/manitoba-online-casino-independent-guide-·-18/",
+        "clean_url": "https://jewishpostandnews.ca/features/manitoba-online-casino-independent-guide-·-18",
+        "image": "https://jewishpostandnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-3.02.57-PM.png",
+        "timestamp": 1798574640.0
+    },
+    {
         "id": "5cb4e770b2",
         "title_fa": "تحریم خبری ترامپ: دلایل داخلی",
         "title_en": "Trump's press ban wasn't random. His own advisers saw the dangers.",
@@ -707,6 +743,24 @@
         "clean_url": "https://24tv.ua/geopolitics/en/the-middle-east-in-2026-year-in-review-and-outlook-for-2027_n3234486",
         "image": "https://24tv.ua/resources/photos/news/202612/3234486.jpg?v=1798460688000",
         "timestamp": 1798531200.0
+    },
+    {
+        "id": "9683baf679",
+        "title_fa": "اسرائیل به ترامپ درباره پهپادهای ایرانی به کوبا هشدار داد",
+        "title_en": "Israel warnte Trump vor möglichem Angriff auf Mar-a-Lago",
+        "summary": [
+            "اسرائیل می‌گوید در تابستان 2025 به ترامپ درباره تحویل پهپادهای ایرانی به کوبا هشدار داده است",
+            "هشدار نشان می‌دهد اسرائیل نگران گسترش توان نظامی ایران در کارائیب و تهدید احتمالی منافع آمریکا است"
+        ],
+        "impact": "فشار دیپلماتیک آمریکا بر ایران و کوبا احتمالاً افزایش می‌یابد",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Blick on MSN",
+        "url": "https://www.msn.com/de-ch/nachrichten/other/israel-warnte-trump-vor-möglichem-angriff-auf-mar-a-lago/ar-AA2kAFKB?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/de-ch/nachrichten/other/israel-warnte-trump-vor-möglichem-angriff-auf-mar-a-lago/ar-AA2kAFKB",
+        "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798528499.0
     },
     {
         "id": "1f40612e02",
@@ -5579,60 +5633,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
         "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26144654269716_NAT_0525?wid=1250&hei=703&$wide-bg$",
         "timestamp": 1798146420.0
-    },
-    {
-        "id": "f5e88405d3",
-        "title_fa": "ایزنکوفت: برنامه نظامی علیه ایران در دست بررسی",
-        "title_en": "Eisenkot briefs Security Cabinet on potential Iran campaign",
-        "summary": [
-            "وزیر دفاع اسرائیل، ایزنکوفت، جلسه امنیتی برگزار کرد و برنامه‌های احتمالی حمله به ایران را بررسی کرد",
-            "این اقدام نشان می‌دهد که اسرائیل به دنبال تقویت فشار نظامی بر برنامه هسته‌ای تهران است"
-        ],
-        "impact": "آمادگی اسرائیل برای عملیات نظامی، احتمال تشدید منازعه در خاورمیانه",
-        "tag": "نظامی-اسرائیل",
-        "urgency": 8,
-        "sentiment": 0.0,
-        "source": "JNS",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWV9wckdFNnhablFvQXd4TGtqNUtiNkFuaDB0STMtY2k1aHZTaDVkVG0zRVZIS3BSRjJwVjFMT3hscTI3OUU4VlRLekRmUGdQOXhnYjF6N0llTDJmbW1OWGxyRmx0SDVzTUN5WmhJckZBM2dmMFZCZF84NUhNTFA3Y2FVQWp2LUZCd1JaUkZxTTEzS0xoR1gwUXhTVU8?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWV9wckdFNnhablFvQXd4TGtqNUtiNkFuaDB0STMtY2k1aHZTaDVkVG0zRVZIS3BSRjJwVjFMT3hscTI3OUU4VlRLekRmUGdQOXhnYjF6N0llTDJmbW1OWGxyRmx0SDVzTUN5WmhJckZBM2dmMFZCZF84NUhNTFA3Y2FVQWp2LUZCd1JaUkZxTTEzS0xoR1gwUXhTVU8",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798143101.0
-    },
-    {
-        "id": "f8b5ad69d4",
-        "title_fa": "آیزنکوت کابینه امنیتی را تشکیل می‌دهد و ظاهراً کارزار نظامی را برای حمایت از محاصره ایالات متحده علیه ایران ترتیب می‌دهد",
-        "title_en": "Eisenkot convenes security cabinet, reportedly putting together military campaign to support US blockade on Iran",
-        "summary": [
-            "Eisenkot convenes security cabinet, reportedly putting together military campaign to support US blockade on Iran The Times of Israel"
-        ],
-        "impact": "...",
-        "tag": "نظامی",
-        "urgency": 3,
-        "sentiment": 0,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQm4tMXJ5Z0dfSlRWUW9qTnNVbUxTY1prVWFkM3RSXzBJZXFZZEtZTnhENGhMOHc4Rk0wdmFfOExKVTJPWFV1dVlLUDZObnUxTWtMOUZJTl9YUnN6NlVyY3NnRFh3Sm1zS2liLVR0Yk5RUE9YXzdzMVA1bUxCVF8zUURya281RXFsc05NQmdMME4tbGlVZU1rb2ZKekN5Z2tQa3daUGtsQlg1RTg0cTRuVWE2bUNiLVBnSUxSbFFJV3paWERjUmt0RzhFZlZKMWJxNDhfajRqTmVRLXdLQktKVWtWeU1tck5Ec3Z4VDRn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQm4tMXJ5Z0dfSlRWUW9qTnNVbUxTY1prVWFkM3RSXzBJZXFZZEtZTnhENGhMOHc4Rk0wdmFfOExKVTJPWFV1dVlLUDZObnUxTWtMOUZJTl9YUnN6NlVyY3NnRFh3Sm1zS2liLVR0Yk5RUE9YXzdzMVA1bUxCVF8zUURya281RXFsc05NQmdMME4tbGlVZU1rb2ZKekN5Z2tQa3daUGtsQlg1RTg0cTRuVWE2bUNiLVBnSUxSbFFJV3paWERjUmt0RzhFZlZKMWJxNDhfajRqTmVRLXdLQktKVWtWeU1tck5Ec3Z4VDRn",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798137225.0
-    },
-    {
-        "id": "9c9a035b5d",
-        "title_fa": "مین‌های هورموز و قطعی برق؛ بانک روسیه به ایران می‌پیوندد",
-        "title_en": "Iran Claims More Hormuz Mine Strikes Amid Power Cuts And Russia Banking Push",
-        "summary": [
-            "ارتش ایران ادعا کرد چهار تانکر دیگر به مین‌های دریایی در هورموز برخورد کردند؛ شمارش غیرقابل تأیید به ۱۱ می‌رسد",
-            "دولت برنامه‌ریزی قطعی برق دو ساعته برای حفظ تأمین صنعتی اعلام کرد؛ کشاورزی و مرغداری مازندران تحت فشار گاز و دیزل است",
-            "وزیر امور خارجه به تاشکند رفت؛ رئیس بانک مرکزی به ادغام سامانه شتاب‑میر در مسکو فشار می‌آورد",
-            "نرخ دلار آزاد نزدیک ۲۸۹,۵۰۰ تومان؛ ادعای ترامپ درباره سلاح شیمیایی رد شد"
-        ],
-        "impact": "اختلال در حمل‌ونقل نفتی و کاهش توان صنعتی ایران را تشدید می‌کند",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.8,
-        "source": "Eurasia Review",
-        "url": "https://www.eurasiareview.com/24122026-iran-claims-more-hormuz-mine-strikes-amid-power-cuts-and-russia-banking-push-analysis/",
-        "clean_url": "https://www.eurasiareview.com/24122026-iran-claims-more-hormuz-mine-strikes-amid-power-cuts-and-russia-banking-push-analysis",
-        "image": "https://www.eurasiareview.com/wp-content/uploads/2026/10/a-31.jpeg",
-        "timestamp": 1798137120.0
     }
 ]
