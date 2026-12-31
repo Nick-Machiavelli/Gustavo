@@ -1,5 +1,60 @@
 [
     {
+        "id": "7c8890bdcf",
+        "title_fa": "نقد داکترین «دون‑رو» در آمریکا",
+        "title_en": "America should be bigger than the ‘Don-roe Doctrine’ | Opinion",
+        "summary": [
+            "مقاله‌ای به‌دنبال استدلال‌های داکترین جدید دربارهٔ گسترش نفوذ نظامی آمریکا می‌پردازد",
+            "نویسنده معتقد است این ایده‌ها می‌توانند به تصمیمات خطرناک منجر شوند"
+        ],
+        "impact": "تشدید بحث‌های استراتژیک داخلی",
+        "tag": "سیاست",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "Central Maine",
+        "url": "https://www.centralmaine.com/2026/12/31/america-should-be-bigger-than-the-don-roe-doctrine-opinion/",
+        "clean_url": "https://www.centralmaine.com/2026/12/31/america-should-be-bigger-than-the-don-roe-doctrine-opinion",
+        "image": "https://www.centralmaine.com/wp-content/uploads/sites/2/2026/12/Trump-Cuba3.jpg?w=780",
+        "timestamp": 1798739072.4747005
+    },
+    {
+        "id": "c2c3887bc2",
+        "title_fa": "تقابل‌های داخلی برکس در دیلی",
+        "title_en": "BRICS’ four bifurcations",
+        "summary": [
+            "نشست دیلی نشان داد که اعضای برکس در مسیرهای تجاری و سیاسی متفاوتی حرکت می‌کنند",
+            "تضادهای بین‌المللی می‌تواند همبستگی اقتصادی این بلوک را تضعیف کند"
+        ],
+        "impact": "تضعیف همبستگی برکس و کاهش اثرگذاری اقتصادی",
+        "tag": "برکس",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "ZNetwork on MSN",
+        "url": "https://www.msn.com/en-us/news/other/brics-four-bifurcations/ar-AA2kHbl5?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-us/news/other/brics-four-bifurcations/ar-AA2kHbl5",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798739072.4735112
+    },
+    {
+        "id": "605ef31f78",
+        "title_fa": "ترامپ برای پنهان‌کردن شکست ایران جنگ کوبا",
+        "title_en": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
+        "summary": [
+            "ترامپ ادعا کرد کوبا تهدیدی جدی برای آمریکا دارد اما شواهدی ارائه نکرد",
+            "این روایت سعی دارد توجه بین‌المللی را از شکست‌های اخیر در ایران منحرف کند",
+            "اگر ادامه یابد، خطر تشدید تنش‌های نظامی در کارائیب افزایش می‌یابد"
+        ],
+        "impact": "افزایش تنش‌های نظامی آمریکا‑کوبا‑ایران",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The Intercept",
+        "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
+        "clean_url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck",
+        "image": "https://www.bing.com/th?id=ONUT._JyaMjAEXGwgAGmKEnDcxA",
+        "timestamp": 1798739072.4731584
+    },
+    {
         "id": "0070a1801c",
         "title_fa": "خبر بین‌المللی — ترامپ weighs new actions against ایران as اسرائیل raises ale",
         "title_en": "Trump weighs new actions against Iran as Israel raises alert level",
@@ -274,6 +329,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798693320.0
+    },
+    {
+        "id": "0bb7e02965",
+        "title_fa": "ایران با کاهش حمل‌ونقل ریلی به‌دنبال تحریم‌ها",
+        "title_en": "Iran’s Economy Keeps Grappling Under the U.S. Blockade. It is Now Seeking Alternative Import Routes.",
+        "summary": [
+            "به‌دلیل تحریم‌های دریایی، ایران حمل‌ونقل ریلی کالاها را نصف کرده تا ظرفیت برای واردات داخلی آزاد شود",
+            "حجم حمل‌ونقل ریلی وارداتی ۳۳۳٪ و صادراتی ۵۰٪ افزایش یافته است",
+            "کاهش توان صادراتی و فشار بر زنجیره تأمین داخلی ادامه دارد"
+        ],
+        "impact": "کاهش توان صادراتی و فشار بر زنجیره تأمین",
+        "tag": "تحریم",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/iran-cuts-rail-freight-amid-trade-disruptions-3811398",
+        "clean_url": "https://www.ibtimes.com/iran-cuts-rail-freight-amid-trade-disruptions-3811398",
+        "image": "http://www.bing.com/th?id=ONUT.yBXrZDexQJt7m6fXGKaL-Q&pid=News",
+        "timestamp": 1798690680.0
     },
     {
         "id": "d9c026f334",
@@ -646,6 +720,62 @@
         "clean_url": "https://www.iranintl.com/en/202612302738",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/1986fde0429aa6d582eda85ff7bb2074fc8bbdd5-1280x853.jpg?rect=165,54,1115,743&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798653120.0
+    },
+    {
+        "id": "4d1fbe0d78",
+        "title_fa": "ایران حمایت از کوبا پس از حمله آمریکا",
+        "title_en": "Will help you fight Trump: Iran makes bold move after US bombs Cuba; IRGC's offer to Havana",
+        "summary": [
+            "پس از حملهٔ نظامی آمریکا به کوبا، تهران اعلام کرد به پشتیبانی نظامی و لجستیکی می‌پردازد",
+            "این حرکت می‌تواند به شکل‌گیری ائتلاف جدید ضد‑امریکایی در کارائیب منجر شود",
+            "ایران سعی دارد نفوذ خود را در منطقهٔ لاتین تقویت کند"
+        ],
+        "impact": "تقویت ائتلاف ضد آمریکا در کارائیب",
+        "tag": "سیاست",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Times of India on MSN",
+        "url": "https://www.msn.com/en-in/news/other/will-help-you-fight-trump-iran-makes-bold-move-after-us-bombs-cuba-irgcs-offer-to-havana/vi-AA2kG2LL?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-in/news/other/will-help-you-fight-trump-iran-makes-bold-move-after-us-bombs-cuba-irgcs-offer-to-havana/vi-AA2kG2LL",
+        "image": "https://www.bing.com/th?id=ONUT.jtdTs9hDT60i9jRSLyJviA",
+        "timestamp": 1798652666.0
+    },
+    {
+        "id": "e4e5ad9efd",
+        "title_fa": "قانون ممنوعیت خودروهای چینی به مدت ۱۵ سال",
+        "title_en": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+        "summary": [
+            "قانون دو حزبی مجلس آمریکا صادرات خودروهای چینی را برای پانزده سال مسدود می‌کند",
+            "صنعت خودروسازی داخلی حمایت می‌شود اما روابط تجاری با چین فشار می‌بیند"
+        ],
+        "impact": "حمایت از صنعت خودروسازی داخلی، تنش تجاری با چین",
+        "tag": "اقتصاد",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "News 9 on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/ar-AA2kGJSy?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/ar-AA2kGJSy",
+        "image": "https://www.bing.com/th?id=ONUT.dgKV93It2li-hZA2UEDkgg",
+        "timestamp": 1798652666.0
+    },
+    {
+        "id": "92de628ff9",
+        "title_fa": "ترامپ برنامه حمله جدید به ایران را بررسی می‌کند",
+        "title_en": "Trump pondera lanzar nuevos ataques contra Irán para que “vuelvan a las negociaciones”",
+        "summary": [
+            "در جلسه‌ای در مار‑آ‑لاگو، ترامپ و مقامات امنیتی دربارهٔ حملات هوایی جدید به ایران بحث کردند",
+            "هدف این فشار، بازگرداندن مذاکرات هسته‌ای به میز مذاکره است",
+            "اگر تصمیم اجرایی شود، خطر تشدید درگیری نظامی در خلیج فارس بالا می‌رود"
+        ],
+        "impact": "احتمال افزایش فشار نظامی بر تهران",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Independent en Español",
+        "url": "https://www.independentespanol.com/politica/ee-uu/trump-iran-ataques-israel-negociaciones-b3110764.html",
+        "clean_url": "https://www.independentespanol.com/politica/ee-uu/trump-iran-ataques-israel-negociaciones-b3110764.html",
+        "image": "https://www.bing.com/th?id=ONUT.pOGtdH1hOgqI2ZwEDguiZg",
+        "timestamp": 1798652666.0
     },
     {
         "id": "c8ba0863cf",
@@ -5442,137 +5572,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798295040.0
-    },
-    {
-        "id": "2ed674bd43",
-        "title_fa": "دموکرات‌ها ممکن است فاجعه جنگ ایران ترامپ را به عهده بگیرند",
-        "title_en": "Democrats Risk Owning Trump's Iran War Disaster if They End It Too Soon",
-        "summary": [
-            "پایان زودهنگام جنگ می‌تواند باعث انتقاد شدید داخل حزب دموکرات شود",
-            "ریسک سیاسی برای کاندیداهای پیش‌رو بالا می‌رود"
-        ],
-        "impact": "تقویت فشار داخلی بر دولت برای تجدید مذاکرات",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": -0.5,
-        "source": "The Fulcrum",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798294657.0
-    },
-    {
-        "id": "27da3f7a91",
-        "title_fa": "گروه ایرانی‌پشتیبان در عراق تهدید به سفارت آمریکا",
-        "title_en": "Iran live updates: Iran-backed group in Iraq appears to threaten US embassy",
-        "summary": [
-            "گروه تحت حمایت ایران در عراق به سفارت آمریکا هشدار داد",
-            "این تهدید می‌تواند منجر به افزایش حضور نظامی آمریکا شود",
-            "نشانگر گسترش نفوذ ایران در عراق است"
-        ],
-        "impact": "احتمال افزایش حضور نظامی آمریکا در عراق و تنش‌های امنیتی",
-        "tag": "امنیت",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html?bcmt=1",
-        "clean_url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html",
-        "image": "http://www.bing.com/th?id=ONUT.rmWzSysCRvf1IgPSygHmrQ&pid=News",
-        "timestamp": 1798292880.0
-    },
-    {
-        "id": "4f84533b97",
-        "title_fa": "ایران بدون نفت می‌تواند حقوق دولتی را بپردازد؛ تورم در خطر",
-        "title_en": "Iran can cover state payroll without oil, but broader spending gap points to...",
-        "summary": [
-            "دستمزد و حقوق بازنشستگان ۴۵٪ از بودجه کل را تشکیل می‌دهد و از مالیات و گمرک پوشش می‌شود",
-            "پس از پرداخت حقوق و بدهی‌ها، تنها ۲۸٪ هزینه‌های دیگر تأمین می‌شود؛ باقی‌مانده با چاپ ریل تأمین می‌شود",
-            "کاهش ۹۵٪ درآمد نفتی در چهار ماه اخیر، فشار بر تورم را افزایش داده و توان خرید واقعی مردم را کاهش می‌دهد"
-        ],
-        "impact": "افزایش فشار تورمی بر اقتصاد داخلی و خطر ناپایداری مالی دولت",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "IntelliNews · via Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/iran-cover-state-payroll-without-130637658.html",
-        "clean_url": "https://finance.yahoo.com/economy/policy/articles/iran-cover-state-payroll-without-130637658.html",
-        "image": "https://media.zenfs.com/en/intellinews_516/a70f0639cbed9ef896e5f39f8dee83e0.png.cf.jpg",
-        "timestamp": 1798291906.0
-    },
-    {
-        "id": "a4a2363472",
-        "title_fa": "میلیشیا عراقی حامی ایران ساکنان را از سفارت آمریکا دور می‌کند",
-        "title_en": "Iran-Backed Iraqi Militia Warns Residents to Move Away From U.S. Embassy",
-        "summary": [
-            "گروه شبه‌نظامی در عراق هشدار داد مردم نزدیک سفارت آمریکا را تخلیه کنند",
-            "این اقدام می‌تواند به تشدید تنش‌های منطقه‌ای منجر شود"
-        ],
-        "impact": "احتمال بروز درگیری‌های کوچک پیرامون سفارت آمریکا",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798291560.0
-    },
-    {
-        "id": "a2a9c8ea3e",
-        "title_fa": "تحریم‌ناورانه آمریکا صادرات نفت ایران را صفر کرد",
-        "title_en": "Iran’s oil exports hit zero under Trump’s blockade, and a warning that desperation could bring a bigger fight",
-        "summary": [
-            "مسدودسازی ناوگان آمریکا صادرات نفت ایران را به صفر رسانده است.",
-            "یک نماینده مجلس هشدار داد که درآمد نفتی سال آینده به‌طور کامل از بودجه حذف می‌شود.",
-            "یک مقام پیشین دفاعی اسرائیل می‌گوید بحران اقتصادی می‌تواند ایران را به جنگ جدید سوق دهد.",
-            "تحریم‌های شدید فشار مالی بر رژیم را به اوج می‌رساند."
-        ],
-        "impact": "بودجه دولت ایران به‌طور جدی تحت فشار است و احتمال تشدید درگیری نظامی افزایش می‌یابد.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Idaho Public Press on MSN",
-        "url": "https://www.msn.com/en-us/money/general/iran-s-oil-exports-hit-zero-under-trump-s-blockade-and-a-warning-that-desperation-could-bring-a-bigger-fight/ar-AA2knYur",
-        "clean_url": "https://www.msn.com/en-us/money/general/iran-s-oil-exports-hit-zero-under-trump-s-blockade-and-a-warning-that-desperation-could-bring-a-bigger-fight/ar-AA2knYur",
-        "image": "http://www.bing.com/th?id=ONUT.tKFV7ACQQAsekUBT-i-5uA&pid=News",
-        "timestamp": 1798290209.0
-    },
-    {
-        "id": "aee6e46b32",
-        "title_fa": "جنگ ایران‑اسرائیل‑آمریکا محدودیت‌های نظامی آمریکا را نشان داد",
-        "title_en": "Iran War Exposes Limits of US Military Power, Strengthens Tehran's Regional Position: Major General G.D. Bakshi",
-        "summary": [
-            "ژنرال گ.د. باکشی اعلام کرد جنگ جاری نشان داد توان نظامی آمریکا در برابر ایران محدود است",
-            "ایران با توان هوایی و نیروی دریایی خود توانست در برابر فشارهای تکنولوژیک پیشی بگیرد",
-            "این تجربه موقعیت ژئوپلیتیک ایران را در منطقه تقویت کرده و به‌نظر می‌رسد تعادل نظامی جدیدی شکل گرفته"
-        ],
-        "impact": "تقویت استراتژی دفاعی ایران و افزایش نفوذ سیاسی در خاورمیانه",
-        "tag": "نظامی",
-        "urgency": 3,
-        "sentiment": 0.3,
-        "source": "IndiaTomorrow",
-        "url": "https://indiatomorrow.net/2026/12/26/iran-war-exposes-limits-of-us-military-power-strengthens-tehrans-regional-position-major-general-g-d-bakshi/",
-        "clean_url": "https://indiatomorrow.net/2026/12/26/iran-war-exposes-limits-of-us-military-power-strengthens-tehrans-regional-position-major-general-g-d-bakshi",
-        "image": "https://indiatomorrow.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-11.18.15.jpeg",
-        "timestamp": 1798290120.0
-    },
-    {
-        "id": "b5f39c9e29",
-        "title_fa": "ترس پس از جنگ؛ آینده نامطمئن منطقه",
-        "title_en": "Fear will persist even after the conflict ends",
-        "summary": [
-            "جنگ علیه ایران نه تنها انفجارها را به‌وجود آورد، بلکه موجی از اضطراب در سرتاسر خلیج فارس ایجاد کرد که تصمیم‌گیری‌های امنیتی و اقتصادی را تحت فشار قرار داد.",
-            "عدم اطمینان دربارهٔ بازگشت به ثبات، سرمایه‌گذاری‌های خارجی را دلسرد کرده و هزینه‌های دفاعی کشورهای منطقه را بالا برده است.",
-            "این بحران اعتبار سیاست خارجی واشنگتن را زیر سوال می‌برد و نشان می‌دهد که پیامدهای روانی جنگ می‌تواند طولانی‌مدت باشد."
-        ],
-        "impact": "کاهش سرمایه‌گذاری و افزایش هزینه‌های امنیتی در کشورهای خلیج فارس",
-        "tag": "امنیت",
-        "urgency": 4,
-        "sentiment": -0.6,
-        "source": "Tehran Times",
-        "url": "https://www.tehrantimes.com/news/533512/Fear-will-persist-even-after-the-conflict-ends",
-        "clean_url": "https://www.tehrantimes.com/news/533512/Fear-will-persist-even-after-the-conflict-ends",
-        "image": "https://media.mehrnews.com/d/2026/12/26/4/6315902.jpg?ts=1798306211742",
-        "timestamp": 1798290000.0
     }
 ]
