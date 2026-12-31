@@ -1,5 +1,24 @@
 [
     {
+        "id": "3cda3dd257",
+        "title_fa": "سخنگوی سپاه ترامپ و بسن را هیتلر خواند",
+        "title_en": "IRGC spokesman likens Trump and Bessent to Hitler and Goebbels",
+        "summary": [
+            "سخنگوی سپاه ایران، ترامپ و بسن را به هیتلر و گوئبلس تشبیه کرد",
+            "این اتهام‌گذاری سعی دارد تصویر دشمن را به‌صورت تاریخی منفی کند",
+            "بیانیه‌های توهین‌آمیز می‌تواند فضای دیپلماتیک را تندتر کند"
+        ],
+        "impact": "بیان‌های توهین‌آمیز سپاه، روابط آمریکا‑ایران را به‌سختی‌تر می‌کند",
+        "tag": "سیاست",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612318668",
+        "clean_url": "https://www.iranintl.com/en/202612318668",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/82e24d0009d4025daaba48a0363e964ba24e1f00-1280x853.jpg?rect=62,83,1218,761&w=576&h=360&q=90&fit=max&auto=format",
+        "timestamp": 1798755960.0
+    },
+    {
         "id": "949ebfb73d",
         "title_fa": "سایت هسته‌ای عمیق‌دفن ایران، چالش بمب‌های آمریکایی",
         "title_en": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -74,6 +93,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54WXpoZkEwa1JTQXAtTkJMSG1uMkd3WEhOcmdTSnQwbGZoYjJlVFVJZWdWZ0VmQjVsSm5yOHhfWF9DUXpQWUNGX2Fpd0RRNE83NlFBZUg2bw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798748294.0
+    },
+    {
+        "id": "e90275c3f8",
+        "title_fa": "ایران واکنش نامحدود به هر حمله را وعده داد",
+        "title_en": "Israel's cabinet meets as Iran vows 'unlimited' response to any strike",
+        "summary": [
+            "کابینت اسرائیل جلسه‌ای برگزار کرد و ایران اعلام کرد هر حمله‌ای را با واکنش نامحدود پاسخ می‌دهد",
+            "این وعده خطر تشدید درگیری‌های منطقه‌ای را بالا می‌برد",
+            "ایران با این بیانیه نشان می‌دهد که حاضر به عقب‌نشینی نیست"
+        ],
+        "impact": "تهدید نامحدود ایران می‌تواند عملیات نظامی اسرائیل را به هزینه سنگین تبدیل کند",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Haaretz",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ",
+        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798747080.0
     },
     {
         "id": "7c8890bdcf",
@@ -271,6 +309,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3p6LU84MkpVMzZNd3pqNzhINDdrX1B5cjBXM1FoOS1DaTV0aDA0YmViRVBoU01nTTRWU3pEajVyU216R2ticHBORlN0T1g1NzlrZDZnRGR3ZDB0RmlwYWd0MDFjRUlRRGZJcjZxUWlZWE1PRVV6TEhXU1FhRHRJbkMzTUZhVG9DVXF5cUwycDliMUh2Q3hJdmZwYkdWZm1xQnBJTERHbEc1WVlKTktoNGwxcng",
         "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798708109.0
+    },
+    {
+        "id": "4d99a0b282",
+        "title_fa": "ریال به ۳٫۰۱ میلیون تومان/دلار سقوط کرد",
+        "title_en": "Iranian rial falls to 3.01 million per dollar on fears of renewed war",
+        "summary": [
+            "ریال به ۳٫۰۱ میلیون تومان در برابر دلار رسید؛ اولین بار در یک ماه",
+            "سقوط به دلیل ترس از حملات نظامی آمریکا و اسرائیل است",
+            "نوسان شدید ارز می‌تواند تورم و فشار بر خرید مردم را تشدید کند"
+        ],
+        "impact": "کاهش ارزش ریال خرید کالاها را برای مردم گران‌تر می‌کند",
+        "tag": "ارز",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612315721",
+        "clean_url": "https://www.iranintl.com/en/202612315721",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7b2fa9bf394869681f62a55453f6a690db9703e1-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798707180.0
     },
     {
         "id": "9e39accffc",
@@ -5517,60 +5574,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798306671.0
-    },
-    {
-        "id": "85a99bc376",
-        "title_fa": "وزیر خارجه: فتوا علیه سلاح هسته‌ای ثابت است",
-        "title_en": "Iran's FM says nuclear fatwa is unchanged weeks after declaring it gone",
-        "summary": [
-            "وزیر خارجه تأکید کرد فتوا علیه سلاح هسته‌ای تغییر نکرده",
-            "این بیانیه پس از اظهارات قبلی مبنی بر لغو فتوا منتشر شد",
-            "بحث بین‌المللی درباره تعهد ایران به پیمان عدم گسترش سلاح هسته‌ای دوباره شعله‌ور شد"
-        ],
-        "impact": "تثبیت فتوا باعث ادامه فشار دیپلماتیک بر برنامه هسته‌ای ایران می‌شود",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612266000",
-        "clean_url": "https://www.iranintl.com/en/202612266000",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/3adfb5d70046a3b6268abba9a13c3328d9d487c9-606x406.png?rect=0,1,606,404&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798305960.0
-    },
-    {
-        "id": "c7b228e49e",
-        "title_fa": "ایران بودجه جنگ را دو برابر کرد؛ موشک‌سازی شبانه‌روز",
-        "title_en": "Iran doubles its war budget, 'Missile production will continue around the clock'",
-        "summary": [
-            "وزارت دفاع هزینه نظامی سال جاری را دو برابر سال قبل اعلام کرد",
-            "تولید موشک‌ها بدون وقفه ادامه دارد تا توان مقابله‌ای را تقویت کند"
-        ],
-        "impact": "قابلیت تهدید موشکی ایران در منطقه تقویت می‌شود",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Israel Hayom",
-        "url": "https://www.israelhayom.com/2026/12/27/iran-defense-budget-pezeshkian-missile-production/",
-        "clean_url": "https://www.israelhayom.com/2026/12/27/iran-defense-budget-pezeshkian-missile-production",
-        "image": "http://www.bing.com/th?id=ONUT.dErOTMCNaV0F0yPyzdUjTg&pid=News",
-        "timestamp": 1798305240.0
-    },
-    {
-        "id": "5227496601",
-        "title_fa": "بحران اومار: ۸۰ احضار از سوی دولت ترامپ",
-        "title_en": "Crisis deepening for Ilhan Omar over alleged marriage to brother as she cancels town halls",
-        "summary": [
-            "نماینده اومار با صدور ۸۰ احضار از دولت آمریکا مواجه شد",
-            "این اقدام باعث لغو جلسات عمومی اومار شد"
-        ],
-        "impact": "کاهش حضور اومار در عرصه سیاسی آمریکا",
-        "tag": "داخلی",
-        "urgency": 2,
-        "sentiment": 0,
-        "source": "Daily Express US on MSN",
-        "url": "https://www.msn.com/en-us/news/other/crisis-deepening-for-ilhan-omar-over-alleged-marriage-to-brother-as-she-cancels-town-halls/ar-AA2kqDxQ?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-us/news/other/crisis-deepening-for-ilhan-omar-over-alleged-marriage-to-brother-as-she-cancels-town-halls/ar-AA2kqDxQ",
-        "image": "https://www.bing.com/th?id=ONUT.CM-T6lJRreFqUWOnYr96TQ",
-        "timestamp": 1798303824.0
     }
 ]
