@@ -1,5 +1,65 @@
 [
     {
+        "id": "471ecbf1ee",
+        "title_fa": "دیپلوماسی میان واشنگتن‑تهران در خطر است",
+        "title_en": "Diplomacy Undone",
+        "summary": [
+            "نشست وزرای خارجه عربی‑پاکستانی لغو شد",
+            "حملات جدید آمریکا‑اسرائیل به ایران، مذاکرات صلح را به‌سختی می‌کشد",
+            "پاکستان و دیگر کشورها خواستار توضیح واشنگتن هستند",
+            "ریسک بازگشت به جنگ گسترده منطقه‌ای"
+        ],
+        "impact": "پایان مذاکرات صلح، خطر تشدید درگیری‌های منطقه‌ای",
+        "tag": "دیپلوماسی",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Daily Times",
+        "url": "https://dailytimes.com.pk/1605767/diplomacy-undone/",
+        "clean_url": "https://dailytimes.com.pk/1605767/diplomacy-undone",
+        "image": "https://www.bing.com/th?id=ONUT.nHFJUFrflBI32NH6Mgpl6Q",
+        "timestamp": 1798922063.4836307
+    },
+    {
+        "id": "1f81fcc02b",
+        "title_fa": "عوامل سیاسی هند برای حمایت از اسرائیل توصیه شد",
+        "title_en": "India Should Support Israel Amid Iran Conflict Says Amoss Analysis",
+        "summary": [
+            "تحلیل‌گر آمریکایی هند را به حمایت دیپلماتیک از اسرائیل توصیه می‌کند",
+            "این موضع می‌تواند روابط هند‑ایران را تحت فشار بگذارد",
+            "نشانگر تمایل غرب به جداسازی ایران از منطقه است",
+            "ممکن است به تحریم‌های تجاری علیه ایران منجر شود"
+        ],
+        "impact": "ایجاد فشار دیپلماتیک بر ایران، احتمال تحریم‌های تجاری",
+        "tag": "دیپلوماسی",
+        "urgency": 4,
+        "sentiment": -0.4,
+        "source": "Newsable Asianet News on MSN",
+        "url": "https://www.msn.com/en-in/news/other/india-should-support-israel-amid-iran-conflict-says-amoss-analysis/ar-AA2kOGGK?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-in/news/other/india-should-support-israel-amid-iran-conflict-says-amoss-analysis/ar-AA2kOGGK",
+        "image": "https://www.bing.com/th?id=ONUT.fzRrJb2BQhHS3bQitm2N_A",
+        "timestamp": 1798922063.482933
+    },
+    {
+        "id": "2b012f93b4",
+        "title_fa": "جنگ آمریکا‑اسرائیل باعث لغو پروازها شد",
+        "title_en": "U.S. and Israel's renewed war with Iran leads to flight cancellations and more travel uncertainty",
+        "summary": [
+            "جنگ تازه‌کار آمریکا‑اسرائیل باعث لغو پروازهای بین‌المللی شد",
+            "اضطراب مسافران و هزینه‌های اقتصادی برای خطوط هوایی",
+            "فشار بر صنایع گردشگری خاورمیانه",
+            "اثر جنگ فراتر از میدان نبرد بر حمل‌ونقل هوایی"
+        ],
+        "impact": "کاهش ترافیک هوایی، خسارات مالی برای صنایع هواپیمایی",
+        "tag": "اقتصاد",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "PBS",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEl6c3RsbXBVRExieEJISnN3OUpqSWZ3YUcyQkx0VmhhT19BM3JNdmFYbmw5Mk14aXdhOTd3N0NYT1hYVVlsT21nZVhZQllycWJqZTI4TzNiT0VVd2J4dzJIOVIweHdHNkpscjk4TE9reUFXWGl1UHQ1YWZQdlRJOFZvRWZQLTIyUkRod0tCSDE3LThsX0wtMzNpS01uYUhOZ2dTa1RZYzNETVlXTzZOTXI0ZFoyYk80TF83LXdJVkpycUxkdlNuVzZn?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEl6c3RsbXBVRExieEJISnN3OUpqSWZ3YUcyQkx0VmhhT19BM3JNdmFYbmw5Mk14aXdhOTd3N0NYT1hYVVlsT21nZVhZQllycWJqZTI4TzNiT0VVd2J4dzJIOVIweHdHNkpscjk4TE9reUFXWGl1UHQ1YWZQdlRJOFZvRWZQLTIyUkRod0tCSDE3LThsX0wtMzNpS01uYUhOZ2dTa1RZYzNETVlXTzZOTXI0ZFoyYk80TF83LXdJVkpycUxkdlNuVzZn",
+        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798917999.0
+    },
+    {
         "id": "1c2fbd9084",
         "title_fa": "جنگ تجدیدی آمریکا‑اسرائیل علیه ایران با هدف «پیروزی»",
         "title_en": "Trump’s Renewed War Against Iran: The Goal Is Victory",
@@ -281,6 +341,26 @@
         "timestamp": 1798891875.0
     },
     {
+        "id": "a009aa7a0a",
+        "title_fa": "ترامپ ادعای کشته شدن رهبر ایران، جنگ تا پیروزی",
+        "title_en": "Trump says airstrikes killed Iran's supreme leader, vows to pursue war until total victory",
+        "summary": [
+            "ادعای مرگ رهبر، نشانگر تشدید رادیکال‌سازی پیام‌های ترامپ",
+            "تهدید به ادامه جنگ تا «پیروزی کامل» می‌تواند تحریم‌های جدید را به‌هم بزند",
+            "احتمال واکنش نظامی یا هسته‌ای ایران در پیش است",
+            "پیام برای متحدان منطقه‌ای و داخلی آمریکا"
+        ],
+        "impact": "افزایش فشار نظامی و تحریم‌های گسترده بر اقتصاد ایران",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Los Angeles Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/us-israel-launch-a-wave-of-deadly-strikes-targeting-iran-leaders-and-key-nuclear-site/ar-AA2kNBWw",
+        "clean_url": "https://www.msn.com/en-us/news/other/us-israel-launch-a-wave-of-deadly-strikes-targeting-iran-leaders-and-key-nuclear-site/ar-AA2kNBWw",
+        "image": "http://www.bing.com/th?id=ONUT.YGY-W3fj3Nz3uoWY4clWUg&pid=News",
+        "timestamp": 1798885020.0
+    },
+    {
         "id": "c5970432d1",
         "title_fa": "حملهٔ آمریکا‑اسرائیل به ایران و پاسخ موشکی خاورمیانه",
         "title_en": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
@@ -301,6 +381,26 @@
         "timestamp": 1798883854.0
     },
     {
+        "id": "5f0f7a16c1",
+        "title_fa": "آسیاب‌های آمریکایی برای حمله به ایران به کار رفتند",
+        "title_en": "What the US used to strike Iran",
+        "summary": [
+            "استفاده از بومبارد، جنگنده، ناو و سامانه‌های THAAD نشان مقیاس بزرگ عملیات",
+            "حملات غیرکینتیک فضایی و سایبری برای تخریب زیرساخت‌های ارتباطی",
+            "هدف‌گیری صنایع دفاعی و مسیرهای حمل‌ونقل، اثر طولانی‌مدت بر اقتصاد ایران",
+            "حضور گسترده نیروهای هوایی در خاورمیانه"
+        ],
+        "impact": "تخریب زیرساخت‌های دفاعی و حمل‌ونقل ایران، کاهش توان نظامی",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Insider",
+        "url": "https://www.businessinsider.com/what-the-us-used-to-strike-iran-2027-1",
+        "clean_url": "https://www.businessinsider.com/what-the-us-used-to-strike-iran-2027-1",
+        "image": "http://www.bing.com/th?id=ONUT.fZhJim28GrJM9uluybxdtQ&pid=News",
+        "timestamp": 1798880580.0
+    },
+    {
         "id": "33c3f80844",
         "title_fa": "حملهٔ گستردهٔ آمریکا و اسرائیل به ایران",
         "title_en": "US and Israel strikes on Iran mean the war will go on for a long time, and at great cost",
@@ -319,6 +419,25 @@
         "clean_url": "https://theconversation.com/us-and-israel-strikes-on-iran-mean-the-war-will-go-on-for-a-long-time-and-at-great-cost-299714",
         "image": "https://www.bing.com/th?id=ONUT.X0LR_wZysruju-3RciQ2Lw",
         "timestamp": 1798878040.6471791
+    },
+    {
+        "id": "9c6dea27d0",
+        "title_fa": "ایران به توسعه سلاح‌های شیمیایی و بیولوژیکی می‌پردازد",
+        "title_en": "Iran approved chemical, biological agents against US military, CIA says. Fate of its Supreme Leader unknown.",
+        "summary": [
+            "ادعای تسریع ایران در سلاح‌های شیمیایی، خطر تهدید مستقیم نیروهای آمریکایی",
+            "عدم شفافیت درباره سرنوشت رهبر، فضای عدم قطعیت را تقویت می‌کند",
+            "ممکن است منجر به تحریم‌های سخت‌تر علیه تهران شود"
+        ],
+        "impact": "تحریم‌های جدید و تقویت برنامه‌های دفاعی ایران",
+        "tag": "سلاح",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "NJ.com on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-approved-chemical-biological-agents-against-us-military-cia-says-fate-of-its-supreme-leader-unknown/ar-AA2kOytx",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-approved-chemical-biological-agents-against-us-military-cia-says-fate-of-its-supreme-leader-unknown/ar-AA2kOytx",
+        "image": "http://www.bing.com/th?id=ONUT.AZKuSeMTpEmeSnyEQ_3faA&pid=News",
+        "timestamp": 1798876495.0
     },
     {
         "id": "b786ecd17e",
@@ -1326,6 +1445,23 @@
         "clean_url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
         "image": "http://www.bing.com/th?id=ONUT.uYUSFcZr3EbpL8miDSOKJQ&pid=News",
         "timestamp": 1798815000.0
+    },
+    {
+        "id": "2b0df9f5f1",
+        "title_fa": "ترامپ می‌گوید رهبر ایران در حالی کشته شده است که حملات موجی از اقدام‌ها تلافی جویانه را آغاز کرده است",
+        "title_en": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals",
+        "summary": [
+            "Iran renewed its warnings against ​a resumption of US strikes on Friday, with a senior official threatening a global economic crisis even as Tehran prepared to ‌host regional foreign ministers for..."
+        ],
+        "impact": "...",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": 0,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+        "clean_url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798813800.0
     },
     {
         "id": "c12713384a",
@@ -5381,140 +5517,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/why-trumps-cuba-offensive-is-both-an-opportunity-and-a-risk-for-israel/ar-AA2ku3MP",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798487526.7298334
-    },
-    {
-        "id": "5828983be7",
-        "title_fa": "تحرکات ترامپ وی‌دنس و روبی را محدود کرد",
-        "title_en": "Trump’s wars bind Vance and Rubio to the White House",
-        "summary": [
-            "تحلیل‌گران می‌گویند ترامپ وی‌دنس و روبی را به سیاست‌های تند خود وابسته کرده",
-            "این وابستگی مانع استقلال تصمیم‌گیری در امور خارجی می‌شود",
-            "ریسک سیاسی داخلی آمریکا در برابر سیاست‌های تند افزایش یافته"
-        ],
-        "impact": "سیاست خارجی آمریکا ممکن است کمتر انعطاف‌پذیر شود",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-wars-bind-vance-rubio-192024948.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-wars-bind-vance-rubio-192024948.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/2fd8555b18a3e3eeca812de4535075538a531f832204d33f5f67bae03cd36d8b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsemafor_310%2Ff8365e5c2c085036451f6763d086cc52.jpg",
-        "timestamp": 1798487526.7292798
-    },
-    {
-        "id": "9f3a88e705",
-        "title_fa": "آمریکا ۳۲ ضربه دقیق به بندر هاوانا انجام داد",
-        "title_en": "Opinion – The United States Attacks Cuba Amidst Latin American Fragmentation",
-        "summary": [
-            "ترامپ ۳۲ ضربه هوایی دقیق به بندر هاوانا انجام داد",
-            "روسیه، چین و ایران این حمله را محکوم کردند",
-            "آمریکا ادعا می‌کند هدف دُرون‌های دشمن است",
-            "این اولین حمله نظامی مستقیم آمریکا به کوبا پس از ۱۹۶۱ است"
-        ],
-        "impact": "تنش‌های آمریکایی‑کوبایی به اوج می‌رسد؛ احتمال پاسخ نظامی کوبا یا متحدان",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "e-ir.org",
-        "url": "https://www.e-ir.org/p/opinion-the-united-states-attacks",
-        "clean_url": "https://www.e-ir.org/p/opinion-the-united-states-attacks",
-        "image": "https://www.bing.com/th?id=ONUT.P_wUn2Fnhq2iRgohYmZRsQ",
-        "timestamp": 1798487526.7284122
-    },
-    {
-        "id": "0e6e47f8de",
-        "title_fa": "رسانه‌های سپاه مارشی را به دادگاه می‌کشند",
-        "title_en": "IRGC-linked media challenges Marashi to sue over alleged Witkoff meeting",
-        "summary": [
-            "رسانه تسنیم ادعا کرد مارشی با استیو ویتکاف در ترکیه ملاقات کرده",
-            "مارشی رد کرد و گفت حق شکایت دارد",
-            "اگر ادعاها درست باشد، نشان‌دهنده نفوذ خارجی در سیاست داخلی است"
-        ],
-        "impact": "افزایش تنش بین اصلاح‌طلبان و سپاه، احتمال پیگیری قضایی",
-        "tag": "سیاست",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612289682",
-        "clean_url": "https://www.iranintl.com/en/202612289682",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/6e546595203132d27686c4ed742db8b3cec06373-1500x1000.jpg?w=480&h=320&q=90&fit=max&auto=format",
-        "timestamp": 1798487400.0
-    },
-    {
-        "id": "4e9d104803",
-        "title_fa": "ترامپ می‌گوید دوره نهایی تهران آغاز شده",
-        "title_en": "Iran war latest: Trump says Tehran is in its ‘final period’",
-        "summary": [
-            "ترامپ ادعا کرد دوره نهایی جمهوری اسلامی آغاز شده",
-            "این سخن می‌تواند فشار بین‌المللی بر ایران را افزایش دهد",
-            "واکنش‌های داخلی ایران به این پیش‌بینی نامشخص است"
-        ],
-        "impact": "ممکن است رادیکالیزه شدن سیاست‌های آمریکا علیه ایران تسریع شود",
-        "tag": "سیاست",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "thenationalnews.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGt5OGJHX20zd0thLWNPZjd1UGJoMDN4MzdOLU1xSk9TZzdma0Nwc2NuZk1OS3hSVDNlUUI1dEpWLUgzWkMtSWNaVUcwRHZpcUh0ZUhLbDY5ZUgzbTBrc29TYUdhbDFjazhUMEZna1ZoS01YNWtqTGdnLWY2OHplMTRCeDJLSU4telZvOVBycEtIY3lsZXVMYWZR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGt5OGJHX20zd0thLWNPZjd1UGJoMDN4MzdOLU1xSk9TZzdma0Nwc2NuZk1OS3hSVDNlUUI1dEpWLUgzWkMtSWNaVUcwRHZpcUh0ZUhLbDY5ZUgzbTBrc29TYUdhbDFjazhUMEZna1ZoS01YNWtqTGdnLWY2OHplMTRCeDJLSU4telZvOVBycEtIY3lsZXVMYWZR",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798487360.0
-    },
-    {
-        "id": "f60e6ffca8",
-        "title_fa": "ترامپ روابط جهانی را به چالش می‌کشد",
-        "title_en": "Trump tests friendships everywhere in attempt to form new world order",
-        "summary": [
-            "ترامپ در سال ۲۰۲۶ با سفرهای متعدد سعی کرد هم‌پیمانان را به سمت خود جذب کند",
-            "بسیاری از کشورهای همسایه به دنبال گزینه‌های دیگر رفتند",
-            "این رفتار باعث بی‌ثباتی در سیاست‌های منطقه‌ای شد",
-            "واکنش‌های داخلی و خارجی نشان از فشارهای جدید دارد"
-        ],
-        "impact": "تغییر تعادل قدرت در خاورمیانه و آمریکای لاتین",
-        "tag": "دیپلماتیک",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/29/politics/video/trump-tests-friendships-new-world-order-digvid",
-        "clean_url": "https://www.cnn.com/2026/12/29/politics/video/trump-tests-friendships-new-world-order-digvid",
-        "image": "https://www.bing.com/th?id=ONUT.MNN8NGIwbM0yZdVeZ4yOKA",
-        "timestamp": 1798484799.0
-    },
-    {
-        "id": "e03a78a8ce",
-        "title_fa": "سران امنیت ملی اسرائیل در اوهایو برای مذاکرات ایران-آمریکا",
-        "title_en": "NSC head Nitzan Alon to meet Vance, Witkoff in Ohio as US weighs possible Iran deal",
-        "summary": [
-            "نیتسان آلون، رئیس ستاد ملی امنیت اسرائیل، با جک وینس و جک ویتکاف در اوهایو دیدار می‌کند.",
-            "هدف بررسی امکان توافق جدید بین واشنگتن و تهران است.",
-            "این ملاقات نشان می‌دهد ایالات متحده به فشار دیپلماتیک برای ایران بازگشته است."
-        ],
-        "impact": "ممکن است مسیر مذاکرات هسته‌ای ایران-آمریکا باز شود",
-        "tag": "دیپلماتیک",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-ca/news/other/nsc-head-nitzan-alon-to-meet-vance-witkoff-in-ohio-as-us-weighs-possible-iran-deal/ar-AA2kyuSR?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-ca/news/other/nsc-head-nitzan-alon-to-meet-vance-witkoff-in-ohio-as-us-weighs-possible-iran-deal/ar-AA2kyuSR",
-        "image": "https://www.bing.com/th?id=ONUT.mwa1-ColVWwdQJwRrnEpsQ",
-        "timestamp": 1798483012.0
-    },
-    {
-        "id": "8dd1ea5037",
-        "title_fa": "تظاهرات ضد دولت در اسرائیل ادامه دارد",
-        "title_en": "Iran War Day 304: Anti-Government Protests in Israel Continue",
-        "summary": [
-            "تظاهرات نشان‌دهنده نارضایتی داخلی اسرائیل از سیاست‌های منطقه‌ای است",
-            "فشار داخلی می‌تواند موضع اسرائیل را در مواجهه با تهدیدات ایرانی تضعیف کند",
-            "رسانه‌های ایرانی این رویداد را برای تقویت روایت جنگ به کار می‌برند"
-        ],
-        "impact": "تظاهرات می‌تواند موضع اسرائیل را در مذاکرات هسته‌ای با ایران تضعیف کند",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "The American Conservative",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDBOLUVaVVhOYmIyVTVBQi11dmFNU2FOWW1SX3dJTFZIR0JIcGlNZHRmUVJydTViTFBhT0JBSklfb0UwZWMyTTREWHJWZFdmS3dqdFprY1JMSUFBUnlybEpYNVc4eFFXY0ZDNENVNUlFd3RIS1BjeWRIdkZYczBFQ3ROUzduRWZwaDVUQWJKVml5UXVkMGkyZEt1b2tuaTRNT0o0?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDBOLUVaVVhOYmIyVTVBQi11dmFNU2FOWW1SX3dJTFZIR0JIcGlNZHRmUVJydTViTFBhT0JBSklfb0UwZWMyTTREWHJWZFdmS3dqdFprY1JMSUFBUnlybEpYNVc4eFFXY0ZDNENVNUlFd3RIS1BjeWRIdkZYczBFQ3ROUzduRWZwaDVUQWJKVml5UXVkMGkyZEt1b2tuaTRNT0o0",
-        "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798480440.0
     }
 ]
