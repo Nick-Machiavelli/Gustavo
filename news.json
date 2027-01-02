@@ -1,5 +1,148 @@
 [
     {
+        "id": "1c2fbd9084",
+        "title_fa": "جنگ تجدیدی آمریکا‑اسرائیل علیه ایران با هدف «پیروزی»",
+        "title_en": "Trump’s Renewed War Against Iran: The Goal Is Victory",
+        "summary": [
+            "بیانیه رسمی آمریکا و اسرائیل اعلام کرد که جنگ علیه ایران تجدید شده و هدف «پیروزی» است.",
+            "ترکیب نیروی هوایی، ناوگان دریایی و فضایی با همکاری ارتش اسرائیل نشان از ارتقای مقیاس عملیات دارد.",
+            "این رویکرد می‌تواند تحریم‌های جدید، حملات هدفمند به رهبری و زیرساخت‌های هسته‌ای و خطر گسترش درگیری‌های منطقه‌ای را به‌بار آورد."
+        ],
+        "impact": "تجدد جنگ می‌تواند تحریم‌های سنگین‌تر و حملات گسترده به زیرساخت‌های هسته‌ای ایران به‌بار آورد.",
+        "tag": "جنگ",
+        "urgency": 8,
+        "sentiment": -0.85,
+        "source": "The American Spectator",
+        "url": "https://spectator.org/trumps-renewed-war-against-iran-the-goal-is-victory/",
+        "clean_url": "https://spectator.org/trumps-renewed-war-against-iran-the-goal-is-victory",
+        "image": "https://www.bing.com/th?id=ONUT.Dn3iMuZuo0y_WcLViLdq_g",
+        "timestamp": 1798915804.975901
+    },
+    {
+        "id": "07a7212d67",
+        "title_fa": "ترامپ ادعای کشت خامنه‌ای و نابودی سپاه را اعلام کرد",
+        "title_en": "Trump tries to neuter the IRGC. But what’s the end game?",
+        "summary": [
+            "ترامپ ادعا کرد که خامنه‌ای و چند فرمانده ارشد سپاه کشته شده‌اند، در حالی که هیچ مدرکی تأیید نشده.",
+            "این اظهارات می‌تواند به تشدید تنش‌های نظامی بین آمریکا و ایران منجر شود و خطر پاسخ‌گویی تلافی‌جویانه را بالا ببرد.",
+            "توصیف سپاه به‌عنوان «سرطان» نشان‌دهنده تغییر استراتژی از فشار اقتصادی به اقدام مستقیم نظامی است."
+        ],
+        "impact": "اظهارات ترامپ خطر شروع عملیات نظامی مستقیم علیه ایران را افزایش می‌دهد.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Washington Examiner",
+        "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4850247/trump-tries-to-neuter-the-irgc-but-whats-the-end-game/",
+        "clean_url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4850247/trump-tries-to-neuter-the-irgc-but-whats-the-end-game",
+        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/AP27002465925284.jpg?resize=1200,683",
+        "timestamp": 1798915804.9756846
+    },
+    {
+        "id": "e47f779da1",
+        "title_fa": "دونالد ترامپ ایران را بمباران کرد و دموکرات‌ها را \"بهترین سلاح تهران\" خواند",
+        "title_en": "Donald Trump Bombs Iran and Calls the Democrats Tehran’s “Best Weapon”",
+        "summary": [
+            "A diminished Donald Trump issues a New Year’s reminder that he still has two more years to wreak havoc on the country and the..."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "The New Yorker",
+        "url": "https://www.newyorker.com/news/the-lede/donald-trump-bombs-iran-and-calls-the-democrats-tehrans-best-weapon",
+        "clean_url": "https://www.newyorker.com/news/the-lede/donald-trump-bombs-iran-and-calls-the-democrats-tehrans-best-weapon",
+        "image": "https://www.bing.com/th?id=ONUT.leELhK04pgNCkEQKKwrdKw",
+        "timestamp": 1798915804.9735315
+    },
+    {
+        "id": "47355eadd3",
+        "title_fa": "خبر زنده جنگ ایران و آمریکا: بعد از ترامپ، آیزنکوت مدعی کشته شدن مجتبی خامنه ای در حملات شد.",
+        "title_en": "US-Iran war news live: After Trump, Eisenkot claims Mojtaba Khamenei's death in strikes; Tehran denies",
+        "summary": [
+            "Iran war news LIVE: Amid speculations about Iran Supreme Leader Mojtaba Khamenei's fate after renewed US-Iran flare-up, Iran foreign minister Abbas Araghchi has said he is confident that Khamenei is fine."
+        ],
+        "impact": "...",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "Hindustan Times",
+        "url": "https://www.msn.com/en-in/news/world/us-iran-war-news-live-after-trump-eisenkot-claims-mojtaba-khamenei-s-death-in-strikes-tehran-denies/ar-AA2kMnzV",
+        "clean_url": "https://www.msn.com/en-in/news/world/us-iran-war-news-live-after-trump-eisenkot-claims-mojtaba-khamenei-s-death-in-strikes-tehran-denies/ar-AA2kMnzV",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kOTsz.img?w=768&h=432&m=6",
+        "timestamp": 1798914770.0
+    },
+    {
+        "id": "68522d0a87",
+        "title_fa": "آمریکا و اسرائیل می‌گویند رهبر ایران خامنه ای مانند پدرش در حملات کشته شده است",
+        "title_en": "US and Israel say Iran's supreme leader Khamenei has been killed in strikes, like his father was",
+        "summary": [
+            "US and Israel say Iran's supreme leader Khamenei has been killed in strikes, like his father was AP News"
+        ],
+        "impact": "...",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z",
+        "image": "https://images.unsplash.com/photo-1577896859042-9235620b2473?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798913280.0
+    },
+    {
+        "id": "a0e20fb14f",
+        "title_fa": "ترامپ می‌گوید مجتبی خامنه ای رهبر ایران مرده است",
+        "title_en": "Trump says Iranian Supreme Leader Mojtaba Khamenei is dead",
+        "summary": [
+            "President Trump said declassified intelligence shows he \"had an absolute duty to act\" against Iran, citing threats against officials."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/u-launches-renewed-airstrikes-iran-234459651.html",
+        "clean_url": "https://www.yahoo.com/news/us/articles/u-launches-renewed-airstrikes-iran-234459651.html",
+        "image": "https://s.yimg.com/uu/api/res/1.2/DSciTvXJbxAumtfCHnOXuw--~B/Zmk9c3RyaW07aD0zNDQ7dz02MTI7c209MTthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/video.cbsnewsvideos.com/f1f7d1d5f6d0e7d772e9f43767a5cb9f.jpg",
+        "timestamp": 1798912800.0
+    },
+    {
+        "id": "bb652c45a7",
+        "title_fa": "ترامپ حمله هوایی گسترده به ایران را اعلام کرد",
+        "title_en": "Trump vows 'Total Victory' after US and Israel launch massive aerial bombardment of Iran",
+        "summary": [
+            "ترامپ ادعا کرد که عملیات هوایی آمریکا و اسرائیل بیش از ۱۰۰۰ هدف نظامی ایران را نابود کرده است.",
+            "او هدف را «پیروزی کامل» توصیف کرد و گفت توانایی ایران برای مقابله کمتر از نصف است.",
+            "در همین جلسه، ترامپ اعلام کرد هدف نهایی حذف سلاح هسته‌ای ایران است.",
+            "این حمله باعث تشدید تنش‌های نظامی در خاورمیانه و احتمال واکنش تلافی‌جویانه می‌شود."
+        ],
+        "impact": "آسیب شدید به زیرساخت‌های نظامی ایران و تشدید تنش‌های منطقه‌ای",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.85,
+        "source": "BOL News",
+        "url": "https://www.bolnews.com/world/trump-vows-total-victory-after-us-and-israel-launch-massive-aerial-bombardment-of-iran",
+        "clean_url": "https://www.bolnews.com/world/trump-vows-total-victory-after-us-and-israel-launch-massive-aerial-bombardment-of-iran",
+        "image": "https://www.bolnews.com/uploads/articles/2091531/large.webp?v=639345076872478300",
+        "timestamp": 1798910760.0
+    },
+    {
+        "id": "94dbfa883b",
+        "title_fa": "کشتیرانی هرمز بار دیگر با تهدید ایران برای حمله به انرژی متوقف شد",
+        "title_en": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
+        "summary": [
+            "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy Bloomberg"
+        ],
+        "impact": "...",
+        "tag": "دریایی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n",
+        "image": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80",
+        "timestamp": 1798909979.0
+    },
+    {
         "id": "f75fe7a767",
         "title_fa": "حمله آتش‌زا ترامپ به ایران امضای اوست: تحلیل ژنرال‌های تریکاریکو و برتولینی",
         "title_en": "Trump incendiario, attacco all'Iran porta la sua firma: l'analisi dei generali Tricarico e Bertolini",
@@ -49,6 +192,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVLV01xaGtEZ0IyZUx2OUtvUDRFSUllWGFiWGI5bE5qN0RWNDJReE4wdHJWNi1VV1drVjV4UnZ2V2MyRWdibHdqa1dkN3NKOUtqQWsyZEwxejFpUWg3T0ppZHQxVzJmRGRfTFU3UXJNZVloSE5pSFF4X3M3QlBtVk9oOUNuMFdfcFRCZlZsTEt3UmxPd1BVOWFhMC1rZmpWQW02VmJfdmJKSndDMW1ROEhacFRiMm92aXU1Z9IBwgFBVV95cUxPRVJrOWh6TXVXYVBVLWlhMmlGbl9NSjZqdXZYLTctTkRFLURtUzNVVHU0bERGWWJ0SEpReXJ3VWUza01KOVlraXNYMG5xOUJlaHdkZFFZQlJQLVhvenFJbzhWMFBBMEhCOGdfTnVZT2FwbVdSZTVpQk9wTGtBdGxwWHlzUVBUVExBTHJpVHlOdDdxXy16WkQzNjRiZUZ5ZjVtdVBXZ05ka2lxVWM4TVlqQmc1SDNTcDAzdy1qWVdPZGV3QQ",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798900650.0
+    },
+    {
+        "id": "3c459a613d",
+        "title_fa": "ایران با پهپادها سفارت‌های آمریکا را در خاورمیانه هدف گرفت",
+        "title_en": "Iran targets US embassies in Saudi Arabia, Bahrain, Qatar and Iraq",
+        "summary": [
+            "پهپادهای ایرانی به سفارت‌های آمریکا در ریاض، بحرین، عراق و قطر حمله کردند؛ خسارت جزئی و بدون تلفات.",
+            "هدف‌گیری دیپلماتیک نشان از گسترش میدان جنگ به زیرساخت‌های دیپلماتیک دارد و فشار روانی بر آمریکا را تقویت می‌کند.",
+            "واکنش واشنگتن احتمالاً شامل تقویت دفاع هوایی سفارت‌ها و افزایش عملیات انتقامی خواهد بود."
+        ],
+        "impact": "حملات به سفارت‌ها امنیت دیپلماتیک را تضعیف کرده و احتمال پاسخ نظامی آمریکا را تقویت می‌کند.",
+        "tag": "دیپلماتیک",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Al Jazeera · via Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/us-embassies-saudi-arabia-qatar-140311268.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/us-embassies-saudi-arabia-qatar-140311268.html",
+        "image": "https://media.zenfs.com/en/al_jazeera_289/a9e00bf0beb9f5a75da37d3a56753996.jpg",
+        "timestamp": 1798897782.0
     },
     {
         "id": "bb0d270724",
@@ -174,6 +336,78 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798876213.0
+    },
+    {
+        "id": "5bac37220f",
+        "title_fa": "ترامپ می‌گوید ارتش آمریکا به دنبال «پیروزی کامل» پس از اصابت 1000 هدف در سراسر ایران است",
+        "title_en": "Trump says US military seeks 'total victory' after 1,000 targets struck across Iran",
+        "summary": [
+            "Trump's decision to restart the full war after months of uneasy stalemate came on the eve of opposition Democrats taking control of Congress. The Democrats won a huge majority in midterm elections in part due to the unpopularity of the Iran war, and they have vowed to rein in Trump."
+        ],
+        "impact": "...",
+        "tag": "نظامی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "Khaleej Times",
+        "url": "https://www.khaleejtimes.com/world/americas/trump-us-military-total-victory-1000-targets-struck-across-iran",
+        "clean_url": "https://www.khaleejtimes.com/world/americas/trump-us-military-total-victory-1000-targets-struck-across-iran",
+        "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2027-01-02/4gsx223x/AFP20270102E3UX8T4v1MidResUsIsraelIranPoliticsTrump.jpg?width=800&height=533&q=60&format=auto&mode=crop&rect=0,0,1200,800",
+        "timestamp": 1798875300.0
+    },
+    {
+        "id": "0e52adc6fb",
+        "title_fa": "آنچه درباره حملات جدید آمریکا و اسرائیل به ایران باید بدانید؟",
+        "title_en": "What to Know About the New U.S.-Israeli Attacks on Iran",
+        "summary": [
+            "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region."
+        ],
+        "impact": "...",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+        "clean_url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+        "image": "http://www.bing.com/th?id=ONUT.mhLuisLZ8QCkg3WBQeIdow&pid=News",
+        "timestamp": 1798874700.0
+    },
+    {
+        "id": "c4269d1c57",
+        "title_fa": "اطلاعات نشان می‌دهد ایران برنامه شیمیایی را سرعت می‌بخشد",
+        "title_en": "Intel chiefs say Iran was working on chemical weapons, assassinations",
+        "summary": [
+            "مقامات اطلاعاتی آمریکا اعلام کردند ایران برنامه شیمیایی خود را تسریع کرده و قصد دارد مأمورین آمریکایی را هدف بگیرد.",
+            "این ادعاها پس از آغاز حملات هوایی جدید به ایران مطرح شد و به‌نظر می‌رسد برای توجیه اقدام‌ها نظامی استفاده می‌شود.",
+            "اگر صحت داشته باشد، فشار بین‌المللی برای بررسی و مهار برنامه‌های شیمیایی ایران افزایش می‌یابد."
+        ],
+        "impact": "افزایش فشار بین‌المللی برای بررسی برنامه‌های شیمیایی ایران",
+        "tag": "سلاح شیمیایی",
+        "urgency": 5,
+        "sentiment": -0.42,
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2027/01/02/intel-chiefs-say-iran-was-working-on-chemical-weapons-assassinations-01232401",
+        "clean_url": "https://www.politico.com/news/2027/01/02/intel-chiefs-say-iran-was-working-on-chemical-weapons-assassinations-01232401",
+        "image": "http://www.bing.com/th?id=ONUT.0e0_sQ9QRVHaCrY9A5w9nw&pid=News",
+        "timestamp": 1798872540.0
+    },
+    {
+        "id": "969166614b",
+        "title_fa": "تهدید ایران به حمله بنادر خلیج پس از حملات آمریکا-اسرائیل",
+        "title_en": "Iran threatens to attack Gulf ports after US.-Israeli strikes",
+        "summary": [
+            "ایران اعلام کرد در صورت ادامه حملات آمریکا‑اسرائیل به زیرساخت‌های هسته‌ای، بنادر نفتی خلیج را هدف می‌کند.",
+            "این تهدید می‌تواند مسیرهای صادرات نفت را مختل کند و فشار بر قیمت جهانی انرژی را افزایش دهد.",
+            "واکنش‌های بین‌المللی احتمالاً شامل افزایش حضور نظامی ناوگان‌های نظامی در خلیج خواهد بود."
+        ],
+        "impact": "اختلال در صادرات نفت خلیج می‌تواند قیمت جهانی انرژی را به‌سرعت بالا ببرد.",
+        "tag": "نفت",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "HuffPost on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-threatens-to-attack-gulf-ports-after-us-israeli-strikes/ar-AA2kNPA2",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-threatens-to-attack-gulf-ports-after-us-israeli-strikes/ar-AA2kNPA2",
+        "image": "http://www.bing.com/th?id=ONUT.Wpw8BAijSNTXOIZvceW_DQ&pid=News",
+        "timestamp": 1798871454.0
     },
     {
         "id": "c66b857b50",
@@ -494,6 +728,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ",
         "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798844774.0
+    },
+    {
+        "id": "6f56ee438b",
+        "title_fa": "به نظر می‌رسد تلاش تازه ترامپ برای از بین بردن رهبری ایران دومین ضربه خنجر به همین هدف باشد",
+        "title_en": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+        "summary": [
+            "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year..."
+        ],
+        "impact": "...",
+        "tag": "دریایی",
+        "urgency": 3,
+        "sentiment": 0,
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+        "clean_url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+        "image": "https://i.guim.co.uk/img/media/80df94aefffb5950103aaebd71bda858421235f6/331_0_3494_2795/master/3494.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=975d8ea613c2dfed57172ae20793c982",
+        "timestamp": 1798840920.0
     },
     {
         "id": "bf0e779178",
@@ -5265,270 +5516,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDBOLUVaVVhOYmIyVTVBQi11dmFNU2FOWW1SX3dJTFZIR0JIcGlNZHRmUVJydTViTFBhT0JBSklfb0UwZWMyTTREWHJWZFdmS3dqdFprY1JMSUFBUnlybEpYNVc4eFFXY0ZDNENVNUlFd3RIS1BjeWRIdkZYczBFQ3ROUzduRWZwaDVUQWJKVml5UXVkMGkyZEt1b2tuaTRNT0o0",
         "image": "https://images.unsplash.com/photo-1550100136-e074fa46d424?auto=format&fit=crop&w=800&q=80",
         "timestamp": 1798480440.0
-    },
-    {
-        "id": "8d3070a823",
-        "title_fa": "تحریم‌ها و جنگ ایران را به طالبان می‌کشاند",
-        "title_en": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
-        "summary": [
-            "تحریم‌های جدید و جنگ‌های منطقه‌ای ایران را به سمت طالبان سوق می‌دهد",
-            "این تغییر می‌تواند روابط ایران با خاورمیانه را بازنویسی کند",
-            "طالبان ممکن است حمایت مالی یا نظامی ایران را بپذیرد"
-        ],
-        "impact": "احتمال تقویت طالبان و تغییر تعادل قدرت در افغانستان",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dLX0ZXd05heHh2QklXSTlTV212TWI5YmdtY3RGVzBUa3B1X0xGQVhuNUFCb1RHcXBDZTBqM09jY2s5bmtRV0plYi1PWk9vU3JjbDhXdHNLN2p0aUllRjRWQ1VxU3ktS1oteXoxd2J0bnZrTVEzUkRJM3M1VTNnWWw0N1hxMHpuZ0J0Q0ExTWtBNDFnbURFR1pqVWRCQ3FGOHlwOV9IN3F0UdIBrwFBVV95cUxQVzlXNy0tQjB5cTdmbWRac0dCMTJCUE5VZmRlRzF4Q1JhLVk0MFpTdTIzSGh3MXloTTZSV3hvSHdnSW5OVDZqODBONUo4UXlrYjZPRHR4bTZ4SXFyY3dhN2tuLUh1VTZKek4tN3l3dUpvSVlaajFBMkpVeG5nMzl2a0tqS202T3MtVkhpb28ybFVPTl96SkVGUmN0ejBRdHZ2NlZ2bDRhNWZFVzFZTHRR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dLX0ZXd05heHh2QklXSTlTV212TWI5YmdtY3RGVzBUa3B1X0xGQVhuNUFCb1RHcXBDZTBqM09jY2s5bmtRV0plYi1PWk9vU3JjbDhXdHNLN2p0aUllRjRWQ1VxU3ktS1oteXoxd2J0bnZrTVEzUkRJM3M1VTNnWWw0N1hxMHpuZ0J0Q0ExTWtBNDFnbURFR1pqVWRCQ3FGOHlwOV9IN3F0UdIBrwFBVV95cUxQVzlXNy0tQjB5cTdmbWRac0dCMTJCUE5VZmRlRzF4Q1JhLVk0MFpTdTIzSGh3MXloTTZSV3hvSHdnSW5OVDZqODBONUo4UXlrYjZPRHR4bTZ4SXFyY3dhN2tuLUh1VTZKek4tN3l3dUpvSVlaajFBMkpVeG5nMzl2a0tqS202T3MtVkhpb28ybFVPTl96SkVGUmN0ejBRdHZ2NlZ2bDRhNWZFVzFZTHRR",
-        "image": "https://images.unsplash.com/photo-1590732593895-6c9339736a9b?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798477200.0
-    },
-    {
-        "id": "5393df3dd8",
-        "title_fa": "ترامپ ایران را در «سرزمین خطرناک» هشدار داد",
-        "title_en": "Trump Warns Iran Is on \"Very Dangerous Territory\" as Tehran Refuses to Yield on Nuclear Work",
-        "summary": [
-            "ترامپ گفت ادامه برنامه هسته‌ای ایران می‌تواند عواقب خطرناکی داشته باشد.",
-            "تهران رد ارسال اورانیوم غنی را تکرار کرد و به پیشنهاد مستقیم آمریکا پاسخی نداده."
-        ],
-        "impact": "هشدارهای تند می‌تواند فشار دیپلماتیک را افزایش دهد و ریسک برخورد مستقیم را بالا ببرد.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Latin Times",
-        "url": "https://www.msn.com/en-us/news/other/trump-warns-iran-is-on-very-dangerous-territory-as-tehran-refuses-to-yield-on-nuclear-work/ar-AA2kuiyz",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-warns-iran-is-on-very-dangerous-territory-as-tehran-refuses-to-yield-on-nuclear-work/ar-AA2kuiyz",
-        "image": "https://d.latintimes.com/en/full/597146/trump-sits-interview-trump-national-doral-golf.jpg?w=736&f=6ced3f1ec527579bcd83209f43f5bd42",
-        "timestamp": 1798476589.0
-    },
-    {
-        "id": "06a7b9934b",
-        "title_fa": "آمریکا دریاچه‌ای ایرانی را بمباراد؛ ایران ادعای تبلیغات کرد",
-        "title_en": "US strikes Iran sea drone; Iran calls US letter calling for direct talks propaganda",
-        "summary": [
-            "نیروهای آمریکایی یک پهپاد دریایی ایرانی را هدف گرفت و نابود کردند.",
-            "ایران نامهٔ آمریکا برای مذاکرات مستقیم را «تبلیغ» نامید."
-        ],
-        "impact": "حمله هوایی می‌تواند ردپای نظامی آمریکا را در خلیج فارس عمیق‌تر کند.",
-        "tag": "دریایی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "UPI on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-us-letter-calling-for-direct-talks-is-propaganda-unprofessional/ar-AA2ktVFt",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-us-letter-calling-for-direct-talks-is-propaganda-unprofessional/ar-AA2ktVFt",
-        "image": "http://www.bing.com/th?id=ONUT.AeRVqboz3yGf3F4hpsAzeg&pid=News",
-        "timestamp": 1798475350.0
-    },
-    {
-        "id": "e194cd12d2",
-        "title_fa": "نقد شدید ترامپ برای فشار ناکافی بر ایران",
-        "title_en": "Iran’s Useful Idiots",
-        "summary": [
-            "نویسنده معتقد است ترامپ باید فشار اقتصادی، دیپلماتیک و نظامی حداکثری بر ایران اعمال می‌کرد.",
-            "به جای مذاکرات طولانی، او پیشنهاد جداسازی کامل ایران از جامعه بین‌المللی می‌دهد.",
-            "متن به صورت انتقادی به سیاست‌های فعلی دولت ترامپ می‌پردازد."
-        ],
-        "impact": "انتقادهای داخلی می‌تواند فشار عمومی برای سیاست سخت‌گیرانه‌تر را افزایش دهد",
-        "tag": "نقد",
-        "urgency": 2,
-        "sentiment": -0.7,
-        "source": "Townhall",
-        "url": "https://townhall.com/columnists/allenwest/2026/12/29/irans-useful-idiots-n2688799",
-        "clean_url": "https://townhall.com/columnists/allenwest/2026/12/29/irans-useful-idiots-n2688799",
-        "image": "http://www.bing.com/th?id=ONUT.FTsA4Hs2ne7TqIjLgz3NHw&pid=News",
-        "timestamp": 1798473660.0
-    },
-    {
-        "id": "6fc43d0710",
-        "title_fa": "سال ۲۰۲۶؛ سقوط آینده رژیم ایران",
-        "title_en": "Iran 2026: The Year the Regime Lost Its Future",
-        "summary": [
-            "اعتراضات سراسری از ۲۸ دسامبر ۲۰۲۵ در تمام استان‌ها گسترش یافت",
-            "نیروهای امنیتی با تیراندازی، هزاران کشته و دستگیری‌های گسترده واکنش نشان دادند",
-            "اینترنت به‌طور کامل قطع شد؛ جامعه در انزوای اطلاعاتی فرو رفت",
-            "سرکوب عمیق‌ترین بحران مشروعیت حکومت را نشان داد"
-        ],
-        "impact": "کاهش شدید توان عملیاتی رژیم و تشدید فشار بین‌المللی",
-        "tag": "اعتراضات",
-        "urgency": 8,
-        "sentiment": -0.85,
-        "source": "Townhall",
-        "url": "https://townhall.com/columnists/struanstevenson/2026/12/29/iran-2026-the-year-the-regime-lost-its-future-n2688797",
-        "clean_url": "https://townhall.com/columnists/struanstevenson/2026/12/29/iran-2026-the-year-the-regime-lost-its-future-n2688797",
-        "image": "http://www.bing.com/th?id=ONUT.6eavt-AevM39VODSkfbxVQ&pid=News",
-        "timestamp": 1798473540.0
-    },
-    {
-        "id": "286c32aa63",
-        "title_fa": "تشدید تنش‌های آمریکا‑ایران‑اسرائیل و پیام‌های روانی",
-        "title_en": "#ISRAELIRANWAR. Middle East: high tensions between Washington, Tehran, and Tel Aviv. Baghaei : Damascus must pay its debts to us.",
-        "summary": [
-            "ایالات متحده و ایران به‌دنبال نامه‌ای درباره مذاکرات مستقیم، ادعاهای متقابل می‌کنند.",
-            "ایران شرایط هفت‌گانه برای بازگشایی تنگه هرمز و مذاکرات مطرح کرده.",
-            "سخنران وزارت خارجه ایران این پیام‌ها را «جنگ روانی» نامید."
-        ],
-        "impact": "احتمال تعلیق مذاکرات و ادامه فشار نظامی-اقتصادی.",
-        "tag": "تنگه‌هرمز",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "AGC Communication",
-        "url": "https://www.agcnews.eu/israeliranwar-middle-east-high-tensions-between-washington-tehran-and-tel-aviv-baghaei-damascus-must-pay-its-debts-to-us/",
-        "clean_url": "https://www.agcnews.eu/israeliranwar-middle-east-high-tensions-between-washington-tehran-and-tel-aviv-baghaei-damascus-must-pay-its-debts-to-us",
-        "image": "http://www.bing.com/th?id=ONUT.XL0lCt0Hm4Hh8c63-PtNfw&pid=News",
-        "timestamp": 1798473540.0
-    },
-    {
-        "id": "250cf17fd6",
-        "title_fa": "دستمزدهای دولتی ۶۰٪ می‌رسند، کمک‌های رفاهی کاهش می‌یابد",
-        "title_en": "Iran promises salary hikes for public employees, pensioners, while cutting welfare assistance",
-        "summary": [
-            "دولت برنامه ۶۰٪ افزایش حقوق و مستمری‌ها را برای ۲۰۲۷‑۲۸ اعلام کرد",
-            "در عین حال بودجه کمک‌های رفاهی به شدت کاهش می‌یابد",
-            "این ترکیب می‌تواند تورم را تشدید کند ولی رضایت عمومی را بالا ببرد"
-        ],
-        "impact": "افزایش هزینه‌های دولت و فشار بر تورم",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Jerusalem Post",
-        "url": "https://www.msn.com/en-us/money/economy/iran-promises-salary-hikes-for-public-employees-pensioners-while-cutting-welfare-assistance/ar-AA2ktIv0",
-        "clean_url": "https://www.msn.com/en-us/money/economy/iran-promises-salary-hikes-for-public-employees-pensioners-while-cutting-welfare-assistance/ar-AA2ktIv0",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktoyZ.img?w=768&amp;h=432&amp;m=6&amp;x=426&amp;y=457&amp;s=110&amp;d=110",
-        "timestamp": 1798466595.0
-    },
-    {
-        "id": "3e24bfa369",
-        "title_fa": "بودجهٔ ایران بدون درآمد نفتی و نرخ ارز ۳ میلیون تومان",
-        "title_en": "Iran is in deep trouble now: its next budget assumes no oil revenue at all, and its currency, the rial, has passed 3 million to the dollar",
-        "summary": [
-            "دولت برنامه بودجه‌ای تنظیم کرده که درآمد نفتی صفر در نظر گرفته شده.",
-            "نرخ ارز به ۳ میلیون تومان برای هر دلار رسیده؛ تورم به اوج رسیده.",
-            "کمبود منابع مالی، امکان پرداخت بدهی‌ها و خدمات عمومی را به خطر می‌اندازد."
-        ],
-        "impact": "بحران مالی عمیق و احتمال فروپاشی خدمات اساسی دولت.",
-        "tag": "ارز",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-is-in-deep-trouble-now-its-next-budget-assumes-no-oil-revenue-at-all-and-its-currency-the-rial-has-passed-3-million-to-the-dollar/ar-AA2ku6NQ",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-is-in-deep-trouble-now-its-next-budget-assumes-no-oil-revenue-at-all-and-its-currency-the-rial-has-passed-3-million-to-the-dollar/ar-AA2ku6NQ",
-        "image": "http://www.bing.com/th?id=ONUT.RbIVNvGrGASUq4m97IWFLw&pid=News",
-        "timestamp": 1798455251.0
-    },
-    {
-        "id": "828ae2d639",
-        "title_fa": "جنگ ایران‑اسرائیل: واقعیت‌ها و پیامدها",
-        "title_en": "Iran-Israel War",
-        "summary": [
-            "تنش‌های نظامی بین ایران و اسرائیل به اوج رسیده",
-            "اسرائیل ادعای «پیروزی کامل» کرده اما در سه جبهه ناکام مانده",
-            "آمریکا بین گزینه‌های دشوار برای واکنش به جنگ گیر کرده",
-            "بلوک‌گذاری مجدد تنگه هرمز خطرات اقتصادی جهانی را افزون می‌کند"
-        ],
-        "impact": "جنگ می‌تواند مسیر انرژی جهانی را به‌هم بزند و اقتصادهای منطقه را تخریب کند",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Foreign Policy",
-        "url": "https://foreignpolicy.com/tag/iran-israel/",
-        "clean_url": "https://foreignpolicy.com/tag/iran-israel",
-        "image": "https://www.bing.com/th?id=ONUT.Vk25-gXsyVnc9GsGunMuXw",
-        "timestamp": 1798454085.8462868
-    },
-    {
-        "id": "530f6ea07a",
-        "title_fa": "پکستان ۲۰۲۶: موفقیت دیپلماتیک و آزمون داخلی",
-        "title_en": "Pakistan 2026: An Assessment — Diplomatic Success Is An Opportunity; Domestic Rejuvenation Is The Test",
-        "summary": [
-            "دولت پاکستان به‌دست‌آوردهای دیپلماتیک جدید دست یافته",
-            "این موفقیت فرصتی برای جذب سرمایه‌گذاری خارجی فراهم می‌کند",
-            "نوسانات داخلی و فساد می‌تواند پیشرفت را تهدید کند",
-            "بهبود خدمات عمومی برای تثبیت دستاوردها ضروری است"
-        ],
-        "impact": "دپلماتیک قوی می‌تواند سرمایه‌گذاری خارجی را جذب کند",
-        "tag": "پکستان",
-        "urgency": 4,
-        "sentiment": 0.3,
-        "source": "The Friday Times",
-        "url": "https://thefridaytimes.com/28-Dec-2026/pakistan-2026-assessment-diplomatic-success-opportunity-domestic-rejuvenation-test",
-        "clean_url": "https://thefridaytimes.com/28-Dec-2026/pakistan-2026-assessment-diplomatic-success-opportunity-domestic-rejuvenation-test",
-        "image": "https://www.bing.com/th?id=ONUT.KuYd2_1xciLA99NmRPpiVg",
-        "timestamp": 1798454085.8457696
-    },
-    {
-        "id": "25f37f9b25",
-        "title_fa": "سوالات کلیدی 2027: جنگ ایران و آینده خاورمیانه",
-        "title_en": "Shribman: Asking the right questions to get answers in 2027",
-        "summary": [
-            "نویسنده به پرسش‌های کلیدی درباره جنگ ایران و آینده خاورمیانه اشاره کرد",
-            "پیش‌بینی می‌کند که بحران‌های جاری تا سال 2027 ادامه داشته باشند",
-            "پیشنهاد می‌کند پرسش‌های درست می‌تواند مسیر تصمیم‌گیری‌ها را روشن کند"
-        ],
-        "impact": "تاکید بر سؤال‌پرسیدن می‌تواند سیاست‌گذاران را به بازنگری استراتژی‌ها وادار کند",
-        "tag": "تحلیل",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "The Salem News",
-        "url": "https://www.salemnews.com/opinion/columns/shribman-asking-the-right-questions-to-get-answers-in-2027/article_6e46e4bf-6436-4b93-bd26-bcefb3a0b6db.html",
-        "clean_url": "https://www.salemnews.com/opinion/columns/shribman-asking-the-right-questions-to-get-answers-in-2027/article_6e46e4bf-6436-4b93-bd26-bcefb3a0b6db.html",
-        "image": "https://www.bing.com/th?id=ONUT.Ni6eczpgOW6Pb3TpXDRSBg",
-        "timestamp": 1798454083.1288786
-    },
-    {
-        "id": "27a491dd9e",
-        "title_fa": "اسرائیل برای صلح با حماس خون می‌پردازد",
-        "title_en": "Israel paying for improbable peace with Hamas in blood | Opinion",
-        "summary": [
-            "نویسنده معتقد است اسرائیل برای صلح با حماس هزینه‌های انسانی می‌پردازد",
-            "این دیدگاه به‌عنوان انتقاد از سیاست‌های نظامی اسرائیل مطرح شد"
-        ],
-        "impact": "انتقاد می‌تواند بحث عمومی درباره راه‌حل‌های دیپلماتیک را تقویت کند",
-        "tag": "تحلیل",
-        "urgency": 2,
-        "sentiment": -0.3,
-        "source": "The Columbus Dispatch on MSN",
-        "url": "https://www.msn.com/en-us/news/other/israel-paying-for-improbable-peace-with-hamas-in-blood-opinion/ar-AA2ksXfD?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-us/news/other/israel-paying-for-improbable-peace-with-hamas-in-blood-opinion/ar-AA2ksXfD",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-        "timestamp": 1798454083.128733
-    },
-    {
-        "id": "72afaef460",
-        "title_fa": "نفت، عامل سقوط اقتصاد جهانی",
-        "title_en": "How oil wrecked the global economy – and there’s no recovery in sight",
-        "summary": [
-            "نفت به عنوان کالای اصلی، تورم جهانی را به اوج رسانده",
-            "کاهش تولید و افزایش قیمت‌ها باعث رکود در بازارهای مالی شد",
-            "پیش‌بینی‌ها نشان می‌دهد تا 2027 هیچ بهبودی قابل توجهی دیده نمی‌شود"
-        ],
-        "impact": "قیمت‌های بالا فشار بر هزینه‌های زندگی و بدهی‌های دولتی را افزایش می‌دهد",
-        "tag": "اقتصاد",
-        "urgency": 4,
-        "sentiment": -0.6,
-        "source": "inews.co.uk on MSN",
-        "url": "https://www.msn.com/en-nz/news/other/how-oil-wrecked-the-global-economy-and-there-s-no-recovery-in-sight/ar-AA2ksZPH?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-nz/news/other/how-oil-wrecked-the-global-economy-and-there-s-no-recovery-in-sight/ar-AA2ksZPH",
-        "image": "https://www.bing.com/th?id=ONUT.1bkkuXvI5smqabOMaae6Qw",
-        "timestamp": 1798454083.1283395
-    },
-    {
-        "id": "3c70c6005d",
-        "title_fa": "حزب‌الله مرگ رئیس ستاد خود را تأیید کرد",
-        "title_en": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike",
-        "summary": [
-            "حزب‌الله اعلام کرد سرهنگ ستاد خود در حمله اسرائیلی کشته شد",
-            "این قتل می‌تواند واکنش نظامی جدیدی در لبنان ایجاد کند"
-        ],
-        "impact": "احتمال تشدید درگیری‌های مرزی بین لبنان و اسرائیل",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "ABC News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-live-updates-hezbollah-confirms-death-of-its-chief-of-staff-in-israeli-strike/ar-AA2k1Cg5",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-hezbollah-confirms-death-of-its-chief-of-staff-in-israeli-strike/ar-AA2k1Cg5",
-        "image": "http://www.bing.com/th?id=ONUT.oWYJ86ZLC9S6uRW2Kzveng&pid=News",
-        "timestamp": 1798450618.0
     }
 ]
